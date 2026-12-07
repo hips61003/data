@@ -305,7 +305,7 @@
 
   <!-- TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-40 bg-[#0a0f1c]/68 backdrop-blur-xl border-b border-white/[0.09]">
-    <div class="max-w-[1120px] mx-auto px-3 sm:px-6 flex items-center justify-between gap-3">
+    <div class="max-w-[1260px] mx-auto px-3 sm:px-6 flex items-center justify-between gap-3">
       <div class="flex items-center gap-5 sm:gap-7 overflow-x-auto">
         <button id="brandBtn" class="flex items-center gap-2.5 py-3 shrink-0 group">
           <div class="relative flex items-center justify-center">
@@ -355,11 +355,11 @@
   </header>
 
   <!-- MAIN CONTENT -->
-  <main id="appMain" class="relative z-10 flex-1 max-w-[1120px] w-full mx-auto px-3 sm:px-6 py-5"></main>
+  <main id="appMain" class="relative z-10 flex-1 max-w-[1260px] w-full mx-auto px-3 sm:px-6 py-5"></main>
 
   <!-- FOOTER -->
   <footer class="relative z-10 border-t border-white/[0.07] bg-[#060910] mt-10">
-    <div class="max-w-[1120px] mx-auto px-4 sm:px-6 py-8">
+    <div class="max-w-[1260px] mx-auto px-4 sm:px-6 py-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-xs text-slate-400">
         <div>
           <div class="font-extrabold text-white text-sm mb-2">Data<span class="text-gold">TFT</span></div>
@@ -737,15 +737,15 @@ function renderItemBadge(itemName, size = 'sm') {
     const fb2Url = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft_item_${rawSlug}.png`;
     return `
       <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-[#0a0e16] ring-1 ring-white/25 overflow-hidden shrink-0 shadow-md" style="background:${m.grad};color:${m.border};">
-        <img src="${mtftComUrl}" data-fb1="${fb2Url}" data-fb2="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'&&this.dataset.fb2){this.dataset.t='2';this.src=this.dataset.fb2;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
-        <span class="hidden w-full h-full items-center justify-center">${m.svg}</span>
+        <img src="${mtftComUrl}" data-fb1="${fb2Url}" data-fb2="https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/${String(itemName || '').toLowerCase().replace(/[^a-z0-9_]/g, '')}.png" data-fb3="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'){this.dataset.t='2';this.src=this.dataset.fb2;}else if(this.dataset.t==='2'&&this.dataset.fb3){this.dataset.t='3';this.src=this.dataset.fb3;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
+        <span class="hidden w-full h-full items-center justify-center text-[8px] font-extrabold text-slate-100">${escapeHtml(label.slice(0,2).toUpperCase())}</span>
         <span class="tooltip-box">${escapeHtml(label)}</span>
       </span>
     `;
   }
   return `
-    <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-[#0a0e16] ring-1 ring-white/25 shrink-0 shadow-md" style="background:${m.grad};color:${m.border};">
-      ${m.svg}
+    <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-[#0a0e16] ring-1 ring-white/25 shrink-0 shadow-md text-[8px] font-extrabold text-slate-100" style="background:${m.grad};">
+      ${escapeHtml(label.slice(0,2).toUpperCase())}
       <span class="tooltip-box">${escapeHtml(label)}</span>
     </span>
   `;
@@ -1565,10 +1565,13 @@ const state = {
   patchVersion: '19.1',
   seasonLabel: 'Mùa 19',
   updatedLabel: 'Cập nhật vừa xong',
+  apiItems: [],
+  apiAugments: [],
+  totalBoards: 0,
   comps: loadStoredComps(),
   pinned: loadPinned(),
   expandedCompId: null,
-  expandedTab: 'quickstart',
+  expandedTab: 'items',
   expandedStage: 'late',
   expandedLevel: 9,
   expandedFlip: false,
@@ -1576,7 +1579,7 @@ const state = {
   detailStage: 'late',
   detailFlip: false,
   filters: {
-    region: 'VN2',
+    region: 'Việt Nam',
     rank: 'Mọi rank',
     tier: 'Mọi bậc',
     playstyle: 'Mọi cách chơi',
@@ -1646,11 +1649,11 @@ function generateTeamCode(comp) {
 }
 
 function getCompStats(comp) {
-  if (state.filters.region === 'VN2' && comp.statsVN2) return comp.statsVN2;
+  if (state.filters.region === 'Việt Nam' && comp.statsVN2) return comp.statsVN2;
   return comp.stats || { avg: null, pick: null, win: null, top4: null };
 }
 function getCompTier(comp) {
-  if (state.filters.region === 'VN2' && comp.tierVN2) return comp.tierVN2;
+  if (state.filters.region === 'Việt Nam' && comp.tierVN2) return comp.tierVN2;
   return comp.tier;
 }
 
@@ -1826,10 +1829,10 @@ const LOCK_SVG = `<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stro
 
 function renderUnitStrip(unit, isFlex = false) {
   return `
-    <div class="flex flex-col items-center w-[58px] shrink-0 transition-opacity duration-150 ${isFlex ? 'opacity-60 hover:opacity-100' : ''}">
+    <div class="flex flex-col items-center w-[48px] shrink-0 transition-opacity duration-150 ${isFlex ? 'opacity-60 hover:opacity-100' : ''}">
       <div class="h-3 flex items-center justify-center mb-0.5">${renderStarsSvg(unit.stars || 2)}</div>
       <div class="relative">
-        ${renderChampAvatar(unit.name, 'w-12 h-12', 'rounded-full')}
+        ${renderChampAvatar(unit.name, 'w-10 h-10', 'rounded-full')}
         ${unit.unlock ? `<span title="Cần mở khóa" class="absolute -top-0.5 -left-0.5 w-[17px] h-[17px] rounded-full bg-[#0a0f1a] border border-amber-400/90 text-amber-300 flex items-center justify-center shadow-md">${LOCK_SVG}</span>` : ''}
         ${unit.slots === 2 ? `<span title="Chiếm 2 ô" class="absolute -top-0.5 -right-1 px-1 rounded bg-purple-600 text-white text-[8px] font-bold shadow">2 Ô</span>` : ''}
       </div>
@@ -1867,7 +1870,7 @@ function renderCompCard(comp) {
         <!-- Regions 2, 3, 4 -->
         <div class="flex-1 min-w-0 px-3 sm:px-3.5 py-2.5 flex flex-col xl:flex-row xl:items-center gap-3">
           <!-- Region 2: Info, Trait Pills & Tags -->
-          <div class="xl:w-[295px] shrink-0 space-y-2">
+          <div class="xl:w-[255px] shrink-0 space-y-1.5">
             <div class="flex items-center gap-1.5 flex-wrap">
               <h3 class="font-bold text-[15px] text-white tracking-tight leading-tight">${escapeHtml(cleanDisplayName(comp.name))}</h3>
               ${comp.trend ? `<span class="text-emerald-400 font-black text-sm leading-none">${escapeHtml(comp.trend)}</span>` : ''}
@@ -1889,10 +1892,10 @@ function renderCompCard(comp) {
           </div>
 
           <!-- Region 3: Core & Flex Circular Champion Strip -->
-          <div class="flex-1 min-w-0 flex items-start gap-3 overflow-x-auto pb-0.5">
+          <div class="flex-1 min-w-0 flex items-start gap-2 overflow-x-auto pb-0.5">
             <div class="shrink-0">
               <div class="text-[10px] font-semibold tracking-wide text-slate-400 mb-1">Tướng chính</div>
-              <div class="flex items-start gap-1">
+              <div class="flex items-start gap-0.5">
                 ${(comp.core || []).map(u => renderUnitStrip(u, false)).join('')}
               </div>
             </div>
@@ -1900,7 +1903,7 @@ function renderCompCard(comp) {
               <div class="w-px self-stretch bg-white/[0.07] my-1 shrink-0"></div>
               <div class="shrink-0">
                 <div class="text-[10px] font-semibold tracking-wide text-slate-500 mb-1">Có thể thay</div>
-                <div class="flex items-start gap-1">
+                <div class="flex items-start gap-0.5">
                   ${(comp.flex || []).map(u => renderUnitStrip(u, true)).join('')}
                 </div>
               </div>
@@ -1908,7 +1911,7 @@ function renderCompCard(comp) {
           </div>
 
           <!-- Region 4: Stats & Action Buttons -->
-          <div class="flex xl:flex-col items-center xl:items-end justify-between gap-2.5 pt-2.5 xl:pt-0 border-t xl:border-t-0 border-white/[0.07] shrink-0 xl:w-[225px]">
+          <div class="flex xl:flex-col items-center xl:items-end justify-between gap-2.5 pt-2.5 xl:pt-0 border-t xl:border-t-0 border-white/[0.07] shrink-0 xl:w-[205px]">
             <div class="grid grid-cols-4 gap-2 text-center w-full max-w-[235px] tabular">
               <div>
                 <div class="text-[10px] text-slate-400">TB</div>
@@ -2113,7 +2116,6 @@ function renderExpandedPanel(comp) {
     <div class="relative z-10 border-t border-white/[0.08] bg-[#0c111d]/95 px-4 pb-4 pt-2">
       <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.07] mb-3.5">
         <div class="flex items-center gap-1 overflow-x-auto">
-          <button data-exp-tab="quickstart" class="sub-tab ${tab === 'quickstart' ? 'active' : ''}">Bắt đầu nhanh</button>
           <button data-exp-tab="items" class="sub-tab ${tab === 'items' ? 'active' : ''}">Trang bị</button>
           <button data-exp-tab="positioning" class="sub-tab ${tab === 'positioning' ? 'active' : ''}">Gợi ý xếp vị trí</button>
           <button data-exp-tab="gold" class="sub-tab ${tab === 'gold' ? 'active' : ''}">Tiêu vàng</button>
@@ -2196,7 +2198,7 @@ function renderCompsView() {
         </div>
         <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs text-slate-300 self-start sm:self-auto">
           <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
-          <span>Bản ${escapeHtml(state.patchVersion)} · ${escapeHtml(state.updatedLabel)}</span>
+          <span>Bản ${escapeHtml(state.patchVersion)} · ${escapeHtml(state.updatedLabel)}${state.totalBoards ? ' · ' + state.totalBoards.toLocaleString('vi-VN') + ' bàn đấu (72h)' : ''}</span>
         </div>
       </div>
 
@@ -2207,9 +2209,14 @@ function renderCompsView() {
       <div class="glass-bar rounded-2xl p-2.5 flex flex-wrap items-center justify-between gap-2">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-slate-400 p-1 hidden sm:inline-flex"><i data-lucide="sliders-horizontal" class="w-4 h-4"></i></span>
-          <select id="filterRegion" class="filter-select">
-            ${['Toàn cầu', 'VN2', 'KR', 'NA'].map(v => `<option value="${v}" ${f.region === v ? 'selected' : ''}>${v}</option>`).join('')}
-          </select>
+          <div class="inline-flex items-center gap-1.5 bg-[#0a0f19] border border-white/[0.09] rounded-[9px] pl-2.5 pr-1">
+            ${f.region === 'Việt Nam'
+              ? `<svg width="16" height="11" viewBox="0 0 30 20" class="rounded-[2px] shrink-0"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.8,9.5 22.6,9.5 17.9,12.9 19.7,18.4 15,15 10.3,18.4 12.1,12.9 7.4,9.5 13.2,9.5" fill="#ffff00"/></svg>`
+              : `<i data-lucide="globe" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>`}
+            <select id="filterRegion" class="bg-transparent text-slate-100 text-[13px] font-medium py-1.5 pr-6 pl-0.5 appearance-none cursor-pointer focus:outline-none" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E&quot;);background-repeat:no-repeat;background-position:right 4px center;">
+              ${['Việt Nam', 'Toàn cầu', 'KR', 'NA'].map(v => `<option class="bg-[#0f172a] text-white" value="${v}" ${f.region === v ? 'selected' : ''}>${v}</option>`).join('')}
+            </select>
+          </div>
           <select id="filterRank" class="filter-select">
             ${['Mọi rank', 'Thách Đấu', 'Đại Cao Thủ+', 'Cao Thủ+', 'Kim Cương+', 'Lục Bảo+', 'Bạch Kim+', 'Vàng+', 'Bạc+', 'Đồng+'].map(v => `<option value="${v}" ${f.rank === v ? 'selected' : ''}>${v}</option>`).join('')}
           </select>
@@ -2435,9 +2442,24 @@ const AUG_CAT_SVG = {
   'Tộc/Hệ': `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 20 7 20 17 12 22 4 17 4 7"/><circle cx="12" cy="12" r="3"/></svg>`
 };
 
+const AUG_EN_SLUG = {
+  've-kim-cuong': 'prismaticticket', 'cay-toc-he': 'thetraittree', 'linh-hoat': 'flexible',
+  'hang-o-baron': 'baronslair', 'tat-tay-bac-dong-2': 'bronzeforlife2', 'giu-vung-hang-ngu': 'holdtheline',
+  'linh-thu-vao-bep': 'tacticianskitchen', 'chi-mot-con-duong-3': 'verticality3', 'thang-cap': 'levelup',
+  'qua-sinh-nhat': 'birthdaypresent', 'dau-tu-plus': 'investedplus', 'kham-bao-thach-2': 'jeweledlotus2',
+  'bang-trom-2': 'bandofthieves2', 'thua-co-tinh-toan': 'calculatedloss', 'cam-re-phan-tan': 'spreadingroots',
+  'tang-truong-bung-no': 'explosivegrowth', 'urf': 'urf', 'xuc-xac-hoanh-trang': 'epicroldown',
+  'chi-mot-con-duong-2': 'verticality2', 'hop-pandora-2': 'pandorasitems2', 'lo-ren-than-thoai': 'portableforge',
+  'khu-giao-dich': 'tradesector', 'cau-hoi-phuc-2': 'harmacist2', 'hang-cho-pandora': 'pandorasbench',
+  'phan-nhanh': 'branchingout', 'xuc-xac-vo-tan': 'rollingfordays', 'chi-mot-con-duong-1': 'verticality1',
+  'dai-tiec-trang-bi': 'componentbuffet', 'huong-den-hoi-ket': 'lategamespecialist', 'hop-pandora-1': 'pandorasitems',
+  'bang-trom-1': 'bandofthieves', 'kien-nhan-duc-tinh': 'patienceisavirtue', 'tap-trung-hoa-luc': 'focusedfire',
+  'cau-hoi-phuc-1': 'harmacist1'
+};
+
 function renderAugmentIcon(aug, st) {
   const svg = AUG_CAT_SVG[aug.cat] || AUG_CAT_SVG['Giao tranh'];
-  const slug = (aug.iconSlug || aug.id || '').replace(/-/g, '');
+  const slug = AUG_EN_SLUG[aug.id] || (aug.iconSlug || aug.id || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const imgUrl = `https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/${slug}.png`;
   return `
     <span class="w-9 h-10 shrink-0 p-[2px] flex items-center justify-center relative" style="clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);${st.hex}">
@@ -2675,15 +2697,19 @@ function renderDataView() {
         </div>
       ` : `
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
-          ${items.map(it => {
-            const m = getItemMeta(it);
+          ${(state.apiItems.length ? state.apiItems.filter(x => !q || cleanDisplayName(x.name).toLowerCase().includes(q)) : items.map(it => ({ id: it, name: it, avg: null, top4: null, games: null }))).map(it => {
+            const disp = cleanDisplayName(it.name);
+            const m = getItemMeta(disp);
             return `
-              <button data-quick-search-champ="${escapeHtml(it)}" class="p-3 rounded-2xl glass-bar hover:border-sky-400/50 flex items-center gap-3 text-left transition">
-                ${renderItemBadge(it, 'md')}
-                <div class="min-w-0">
-                  <div class="text-xs font-bold text-white truncate">${escapeHtml(it)}</div>
-                  <div class="text-[10px] text-slate-400">${escapeHtml(m.cat)}</div>
+              <button data-quick-search-champ="${escapeHtml(disp)}" class="p-3 rounded-xl glass-bar hover:border-sky-400/50 flex items-center justify-between gap-2.5 text-left transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  ${renderItemBadge(it.id || it.name, 'md')}
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-white truncate">${escapeHtml(disp)}</div>
+                    <div class="text-[10px] text-slate-400">${it.games ? `${it.games} trận · Top 4 ${it.top4}%` : escapeHtml(m.cat)}</div>
+                  </div>
                 </div>
+                ${it.avg ? `<span class="text-xs font-extrabold text-amber-300 tabular shrink-0">TB ${it.avg.toFixed(2)}</span>` : ''}
               </button>
             `;
           }).join('')}
@@ -2806,7 +2832,7 @@ function attachViewListeners() {
   const resetBtn = document.getElementById('resetFiltersBtn');
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
-      state.filters = { region: 'Toàn cầu', rank: 'Mọi rank', tier: 'Mọi bậc', playstyle: 'Mọi cách chơi', trait: 'Tộc/Hệ', sort: 'tier', sortDir: 'asc', search: '' };
+      state.filters = { region: 'Việt Nam', rank: 'Mọi rank', tier: 'Mọi bậc', playstyle: 'Mọi cách chơi', trait: 'Tộc/Hệ', sort: 'tier', sortDir: 'asc', search: '' };
       renderApp();
     });
   }
@@ -2815,7 +2841,7 @@ function attachViewListeners() {
     el.addEventListener('click', () => {
       const id = el.dataset.toggleComp;
       state.expandedCompId = state.expandedCompId === id ? null : id;
-      state.expandedTab = 'quickstart';
+      state.expandedTab = 'items';
       state.expandedStage = 'late';
       renderApp();
     });
@@ -2864,7 +2890,7 @@ function attachViewListeners() {
     el.addEventListener('click', () => {
       const id = el.dataset.jumpComp;
       state.expandedCompId = id;
-      state.expandedTab = 'quickstart';
+      state.expandedTab = 'items';
       state.expandedLevel = 9;
       renderApp();
       const card = document.querySelector(`[data-comp-card="${id}"]`);
@@ -3185,6 +3211,9 @@ renderApp();
     if (!res.ok) return;
     const data = await res.json();
     const list = Array.isArray(data) ? data : (Array.isArray(data.comps) ? data.comps : []);
+    if (!Array.isArray(data) && Array.isArray(data.items)) state.apiItems = data.items;
+    if (!Array.isArray(data) && Array.isArray(data.augments)) state.apiAugments = data.augments;
+    if (!Array.isArray(data) && data.totalBoards) state.totalBoards = Number(data.totalBoards) || 0;
     if (list.length > 0) {
       state.comps = list;
       const detectedPatch = (!Array.isArray(data) && data.patch) || (list[0] && list[0].patch);
