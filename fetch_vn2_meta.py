@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Fetch high-elo VN2 TFT matches from Riot API and generate comps.json for DataTFT."""
 
+import datetime
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -46,7 +48,6 @@ def riot_get(url: str):
 
 
 def fetch_high_elo_entries():
-    # Try apex tiers first (dict with "entries" list)
     for tier in ("challenger", "grandmaster", "master"):
         res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/{tier}")
         entries = res.get("entries", []) if isinstance(res, dict) else []
@@ -55,7 +56,6 @@ def fetch_high_elo_entries():
             return entries
         time.sleep(0.15)
 
-    # Early-season fallback: Diamond / Emerald / Platinum I (returns a list directly)
     for tier in ("DIAMOND", "EMERALD", "PLATINUM"):
         res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/entries/{tier}/I?page=1")
         if isinstance(res, list) and len(res) > 0:
@@ -66,9 +66,20 @@ def fetch_high_elo_entries():
     return []
 
 
+def parse_patch(info: dict) -> str:
+    set_num = info.get("tft_set_number")
+    ver = str(info.get("game_version", ""))
+    m = re.search(r"(\d+)\.(\d+)", ver)
+    if set_num and m:
+        return f"{set_num}.{m.group(2)}"
+    if m:
+        return f"{m.group(1)}.{m.group(2)}"
+    return f"{set_num}.1" if set_num else "19.1"
+
+
 def clean_name(raw_id: str) -> str:
     name = raw_id
-    for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_"):
+    for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_Augment_", "TFT_"):
         if name.startswith(prefix):
             name = name[len(prefix):]
     return name.replace("_", " ").strip()
@@ -129,16 +140,20 @@ def main():
         "units": Counter(),
         "unit_stars": defaultdict(list),
         "unit_items": defaultdict(Counter),
+        "augments": Counter(),
         "levels": [],
     })
     total_boards = 0
+    detected_patch = "19.1"
 
     for mid in list(match_ids)[:80]:
         match = riot_get(f"{REGIONAL_HOST}/tft/match/v1/matches/{mid}")
         time.sleep(0.18)
         if not match or "info" not in match:
             continue
-        for p in match["info"].get("participants", []):
+        info = match["info"]
+        detected_patch = parse_patch(info)
+        for p in info.get("participants", []):
             units = p.get("units", [])
             traits = [t for t in p.get("traits", []) if t.get("style", 0) > 0]
             if not units or not traits:
@@ -154,6 +169,8 @@ def main():
             c = clusters[sig]
             c["placements"].append(p.get("placement", 4))
             c["levels"].append(p.get("level", 8))
+            for aug in p.get("augments", []):
+                c["augments"][clean_name(aug)] += 1
             for t in traits:
                 c["traits"][f"{clean_name(t['name'])} {t.get('num_units', 1)}"] += 1
             for u in units:
@@ -163,7 +180,7 @@ def main():
                 for it in u.get("itemNames", []):
                     c["unit_items"][uname][clean_name(it)] += 1
 
-    print(f"4/4 Aggregating {total_boards} boards into {OUTPUT_PATH}...")
+    print(f"4/4 Aggregating {total_boards} boards (Patch {detected_patch}) into {OUTPUT_PATH}...")
     comps_out = []
     for sig, data in clusters.items():
         n = len(data["placements"])
@@ -194,10 +211,12 @@ def main():
             (core if idx < 4 or rate >= 80 else flex).append(u_obj)
 
         top_traits = [t for t, _ in data["traits"].most_common(8)]
-        slug = sig.lower().replace(" ", "-")
+        top_augs = [a for a, _ in data["augments"].most_common(3)]
+        slug = re.sub(r"[^a-z0-9]+", "-", sig.lower()).strip("-")
         comps_out.append({
             "id": f"vn2-{slug}",
             "name": sig,
+            "patch": detected_patch,
             "tier": assign_tier(avg, pick),
             "playstyle": playstyle,
             "difficulty": "Khó" if playstyle == "Fast 9" else "Trung bình",
@@ -208,19 +227,27 @@ def main():
             "traits": top_traits,
             "core": core,
             "flex": flex,
+            "augments": top_augs or ["Lõi Kinh Tế", "Huy Hiệu Tộc/Hệ", "Cầu Hồi Phục"],
             "carousel": [],
             "leveling": [
                 {"stage": "2-1", "lvl": 4, "gold": "10+v", "hp": "90+ máu", "note": "Lên cấp giữ máu đầu trận"},
                 {"stage": "3-2", "lvl": 6, "gold": "50v", "hp": "70+ máu", "note": "Tích lợi tức 50 vàng"},
                 {"stage": "4-2", "lvl": 8, "gold": "30+v", "hp": "55+ máu", "note": "Roll ổn định khung bài chính"},
             ],
-            "tips": f"Tổng hợp tự động từ {n} trận rank cao máy chủ VN2 qua Riot API.",
+            "tips": f"Tổng hợp tự động từ {n} trận rank cao máy chủ VN2 (Bản {detected_patch}).",
         })
 
     comps_out.sort(key=lambda c: c["statsVN2"]["avg"])
+    vn_tz = datetime.timezone(datetime.timedelta(hours=7))
+    updated_str = datetime.datetime.now(vn_tz).strftime("%H:%M %d/%m")
+    payload = {
+        "patch": detected_patch,
+        "updatedAt": updated_str,
+        "comps": comps_out[:25],
+    }
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(comps_out[:25], f, ensure_ascii=False, indent=2)
-    print(f"Saved {len(comps_out[:25])} VN2 comps to {OUTPUT_PATH}")
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print(f"Saved {len(comps_out[:25])} VN2 comps (Patch {detected_patch}) to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
