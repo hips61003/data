@@ -17,7 +17,7 @@ REGIONAL_HOST = "https://sea.api.riotgames.com"  # VN2 uses SEA regional routing
 
 MAX_PLAYERS = int(os.environ.get("MAX_PLAYERS", "25"))
 MATCHES_PER_PLAYER = int(os.environ.get("MATCHES_PER_PLAYER", "5"))
-MIN_COMP_SAMPLES = int(os.environ.get("MIN_COMP_SAMPLES", "3"))
+MIN_COMP_SAMPLES = int(os.environ.get("MIN_COMP_SAMPLES", "5"))
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "comps.json")
 
 
@@ -171,7 +171,7 @@ def main():
     total_boards = 0
     detected_patch = "19.1"
 
-    for mid in list(match_ids)[:80]:
+    for mid in list(match_ids)[:120]:
         match = riot_get(f"{REGIONAL_HOST}/tft/match/v1/matches/{mid}")
         time.sleep(0.18)
         if not match or "info" not in match:
@@ -220,21 +220,24 @@ def main():
         avg_lvl = sum(data["levels"]) / n
         playstyle = "Fast 9" if avg_lvl >= 8.7 else "Fast 8" if avg_lvl >= 7.8 else "Cấp 7" if avg_lvl >= 6.8 else "Cấp 6"
 
-        top_units = data["units"].most_common(9)
+        # Sort units so item-holders come first in Core (max 4), remaining go to Flex (max 5)
+        raw_top = data["units"].most_common(9)
+        raw_top.sort(key=lambda pair: (len(data["unit_items"][pair[0]]), pair[1]), reverse=True)
         core, flex = [], []
-        for idx, (uname, cnt) in enumerate(top_units):
+        for idx, (uname, cnt) in enumerate(raw_top):
             rate = int(round((cnt / n) * 100))
             stars = max(set(data["unit_stars"][uname]), key=data["unit_stars"][uname].count)
             items = [it for it, _ in data["unit_items"][uname].most_common(3)]
+            is_core = idx < 4
             u_obj = {
                 "name": uname,
                 "stars": stars,
-                "items": items if idx < 4 else [],
+                "items": items if is_core else [],
                 "row": 0 if idx % 2 == 0 else 3,
                 "col": idx % 7,
                 "rate": rate,
             }
-            (core if idx < 4 or rate >= 80 else flex).append(u_obj)
+            (core if is_core else flex).append(u_obj)
 
         top_traits = [t for t, _ in data["traits"].most_common(8)]
         top_augs = [a for a, _ in data["augments"].most_common(3)]
