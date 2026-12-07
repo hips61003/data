@@ -25,10 +25,10 @@ jobs:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
         run: python3 fetch_vn2_meta.py
 
-      - name: Commit and push comps.json
+      - name: Commit and push comps.json & rolling cache
         run: |
           git config user.name "DataTFT Bot"
           git config user.email "actions@github.com"
-          git add comps.json
-          git diff --staged --quiet || git commit -m "chore: update VN2 meta comps.json"
+          git add comps.json history_matches.json
+          git diff --staged --quiet || git commit -m "chore: update VN meta comps.json (72h rolling)"
           git push
