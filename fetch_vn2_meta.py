@@ -20,18 +20,24 @@ OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "comps.json")
 
 
 def riot_get(url: str):
-    req = urllib.request.Request(url, headers={"X-Riot-Token": API_KEY})
+    headers = {
+        "X-Riot-Token": API_KEY,
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Accept": "application/json",
+    }
+    req = urllib.request.Request(url, headers=headers)
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="ignore")
             if e.code == 429:
                 wait = int(e.headers.get("Retry-After", "5"))
                 print(f"[429] Rate limited, sleeping {wait}s...")
                 time.sleep(wait + 1)
                 continue
-            print(f"[HTTP {e.code}] {url}")
+            print(f"[HTTP {e.code}] {url} -> {body[:250]}")
             return None
         except Exception as exc:
             print(f"[ERR] {url}: {exc}")
@@ -40,7 +46,6 @@ def riot_get(url: str):
 
 
 def clean_name(raw_id: str) -> str:
-    # Strip TFT19_ / TFT_Item_ prefixes cleanly
     name = raw_id
     for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_"):
         if name.startswith(prefix):
@@ -67,10 +72,17 @@ def main():
         print("Missing RIOT_API_KEY environment variable.", file=sys.stderr)
         sys.exit(1)
 
-    print("1/4 Fetching VN2 Challenger ladder...")
-    ladder = riot_get(f"{PLATFORM_HOST}/tft/league/v1/challenger?queue=RANKED_TFT")
+    if not API_KEY.startswith("RGAPI-"):
+        print(f"Warning: RIOT_API_KEY does not start with 'RGAPI-' (len={len(API_KEY)}).")
+
+    print("1/4 Fetching VN2 Challenger / Grandmaster / Master ladder...")
+    ladder = (
+        riot_get(f"{PLATFORM_HOST}/tft/league/v1/challenger")
+        or riot_get(f"{PLATFORM_HOST}/tft/league/v1/grandmaster")
+        or riot_get(f"{PLATFORM_HOST}/tft/league/v1/master")
+    )
     if not ladder or not ladder.get("entries"):
-        print("Could not fetch VN2 Challenger ladder.", file=sys.stderr)
+        print("Could not fetch VN2 high-elo ladder.", file=sys.stderr)
         sys.exit(1)
 
     entries = sorted(ladder["entries"], key=lambda x: x.get("leaguePoints", 0), reverse=True)[:MAX_PLAYERS]
@@ -116,7 +128,6 @@ def main():
                 continue
             total_boards += 1
 
-            # Build comp signature: top active trait + top carry unit
             top_trait = max(traits, key=lambda t: (t.get("style", 0), t.get("num_units", 0)))
             carry = max(units, key=lambda u: (len(u.get("itemNames", [])), u.get("rarity", 0), u.get("tier", 1)))
             t_name = clean_name(top_trait["name"])
