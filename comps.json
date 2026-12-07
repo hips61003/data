@@ -1,0 +1,2454 @@
+[
+  {
+    "id": "vn2-da-jazz19-da-smeech19",
+    "name": "DA Jazz19 DA Smeech19",
+    "tier": "S+",
+    "playstyle": "Fast 9",
+    "difficulty": "Khó",
+    "gold": 96,
+    "splashChamp": "DA Annie19",
+    "stats": {
+      "avg": 2.5,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 100.0
+    },
+    "statsVN2": {
+      "avg": 2.5,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 100.0
+    },
+    "traits": [
+      "DA Arcanist19 2",
+      "DA Hitmaker19 2",
+      "DA Encore19 2",
+      "DA Juggernaut19 2",
+      "DA Illbeats19 2",
+      "DA IonicSpark19 3",
+      "DA Jazz19 3",
+      "DA Frontman19 2"
+    ],
+    "core": [
+      {
+        "name": "DA Annie19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Lucian19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Jinx19",
+        "stars": 2,
+        "items": [
+          "DA Deathblade",
+          "DA GuinsoosRageblade",
+          "DA InfinityEdgeRadiant"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Braum19",
+        "stars": 1,
+        "items": [
+          "DA Crownguard",
+          "DA Heartsteel19 Emblem",
+          "DA SunfireCape"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Yuumi19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Shyvana19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA Galio19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      },
+      {
+        "name": "DA Smeech19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Mel19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 75
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-virtuosos19-da-vladimir19",
+    "name": "DA Virtuosos19 DA Vladimir19",
+    "tier": "S+",
+    "playstyle": "Fast 9",
+    "difficulty": "Khó",
+    "gold": 96,
+    "splashChamp": "DA Nasus19",
+    "stats": {
+      "avg": 2.67,
+      "pick": 3.1,
+      "win": 16.7,
+      "top4": 83.3
+    },
+    "statsVN2": {
+      "avg": 2.67,
+      "pick": 3.1,
+      "win": 16.7,
+      "top4": 83.3
+    },
+    "traits": [
+      "DA Arcanist19 2",
+      "DA Bodyguard19 2",
+      "DA Frontman19 2",
+      "DA Encore19 2",
+      "DA RnB19 1",
+      "DA Mosher19 2",
+      "DA Heartsteel19 1",
+      "DA Jazz19 3"
+    ],
+    "core": [
+      {
+        "name": "DA Nasus19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Thresh19",
+        "stars": 2,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA SpiritVisage",
+          "DA ProtectorsVow"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Mel19",
+        "stars": 2,
+        "items": [
+          "DA VoidStaff",
+          "DA Morellonomicon",
+          "DA Mosher19 Emblem"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Galio19",
+        "stars": 2,
+        "items": [
+          "DA Evenshroud",
+          "DA Mosher19 Emblem",
+          "DA Component GiantsBelt"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Vladimir19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Lucian19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 83
+      },
+      {
+        "name": "DA Jhin19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 83
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA KSante19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 67
+      },
+      {
+        "name": "DA Smeech19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 67
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 6 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-garen19-uniquetrait-da-nidalee19",
+    "name": "DA Garen19 UniqueTrait DA Nidalee19",
+    "tier": "S+",
+    "playstyle": "Fast 9",
+    "difficulty": "Khó",
+    "gold": 96,
+    "splashChamp": "DA Leona19",
+    "stats": {
+      "avg": 2.67,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "statsVN2": {
+      "avg": 2.67,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA Garen19 UniqueTrait 1",
+      "DA Nidalee19 UniqueTrait 1",
+      "DA Choreographer19 3",
+      "DA Manager19 2",
+      "DA Mosher19 2",
+      "DA Prodigy19 2",
+      "DA Malzahar19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Leona19",
+        "stars": 2,
+        "items": [
+          "DA SteraksGage",
+          "DA AdaptiveHelm",
+          "DA GargoyleStoneplate"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Nidalee19",
+        "stars": 2,
+        "items": [
+          "DA JeweledGauntlet",
+          "DA Bloodthirster",
+          "DA BlueBuff"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA SteraksGage",
+          "DA WarmogsArmor"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA 19 Ahri",
+        "stars": 2,
+        "items": [
+          "DA Mosher19 Emblem",
+          "DA SpearOfShojin",
+          "DA JeweledGauntlet"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 67
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Malzahar19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 67
+      },
+      {
+        "name": "DA Alune19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 67
+      },
+      {
+        "name": "DA KSante19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 67
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 67
+      },
+      {
+        "name": "DA Lillia19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 33
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-kda19-da-akalikda19",
+    "name": "DA KDA19 DA AkaliKDA19",
+    "tier": "S+",
+    "playstyle": "Cấp 7",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Neeko19",
+    "stats": {
+      "avg": 3.33,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "statsVN2": {
+      "avg": 3.33,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "traits": [
+      "DA Juggernaut19 2",
+      "DA Seraphine19 SuperstarTrait 1",
+      "DA Prodigy19 2",
+      "DA KDA19 15",
+      "DA Bodyguard19 2",
+      "DA KDA19 18",
+      "DA Bodyguard19 3",
+      "DA KDA19 17"
+    ],
+    "core": [
+      {
+        "name": "DA Neeko19",
+        "stars": 3,
+        "items": [
+          "DA JeweledGauntlet",
+          "DA RabadonsDeathcap",
+          "DA VoidStaff"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Gragas19",
+        "stars": 3,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA SpiritVisage",
+          "DA Crownguard"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Lillia19",
+        "stars": 3,
+        "items": [
+          "DA Component GiantsBelt",
+          "DA BrambleVest",
+          "DA Component TearOfTheGoddess"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Seraphine19 Indie",
+        "stars": 3,
+        "items": [
+          "DA KDA19 Emblem",
+          "DA Morellonomicon",
+          "DA VoidStaff"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Ekko19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA AkaliKDA19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA Evelynn19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Leona19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 67
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-glitterbomb19-da-teemo19",
+    "name": "DA GlitterBomb19 DA Teemo19",
+    "tier": "S+",
+    "playstyle": "Fast 9",
+    "difficulty": "Khó",
+    "gold": 96,
+    "splashChamp": "DA Ziggs19",
+    "stats": {
+      "avg": 3.5,
+      "pick": 2.1,
+      "win": 50.0,
+      "top4": 50.0
+    },
+    "statsVN2": {
+      "avg": 3.5,
+      "pick": 2.1,
+      "win": 50.0,
+      "top4": 50.0
+    },
+    "traits": [
+      "DA Arcanist19 2",
+      "DA Frontman19 2",
+      "DA GlitterBomb19 5",
+      "DA Teemo19 UniqueTrait 1",
+      "DA Swiftstriker19 2",
+      "DA Hitmaker19 2",
+      "DA Choreographer19 3",
+      "DA Garen19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Ziggs19",
+        "stars": 3,
+        "items": [
+          "DA JeweledGauntlet",
+          "DA StrikersFlail",
+          "DA GuinsoosRageblade"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Kobuko19",
+        "stars": 3,
+        "items": [
+          "DA WarmogsArmor",
+          "DA GargoyleStoneplate",
+          "DA Crownguard"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Lulu19",
+        "stars": 2,
+        "items": [
+          "DA ZekesHerald",
+          "DA Arcanist19 Emblem",
+          "DA ThiefsGloves"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Tristana19",
+        "stars": 3,
+        "items": [
+          "DA InfinityEdge",
+          "DA Quicksilver",
+          "DA GuinsoosRageblade"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Teemo19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Swain19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 75
+      },
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 50
+      },
+      {
+        "name": "DA Nidalee19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 50
+      },
+      {
+        "name": "DA Nunu19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 25
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-trickshot19-da-twistedfate19",
+    "name": "DA Trickshot19 DA TwistedFate19",
+    "tier": "S+",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Braum19",
+    "stats": {
+      "avg": 3.67,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "statsVN2": {
+      "avg": 3.67,
+      "pick": 1.6,
+      "win": 33.3,
+      "top4": 66.7
+    },
+    "traits": [
+      "DA Illbeats19 2",
+      "DA Trickshot19 4",
+      "DA TwistedFate19 UniqueTrait 1",
+      "DA Juggernaut19 4",
+      "DA Pentakill19 3",
+      "DA Juggernaut19 2",
+      "DA KDA19 4",
+      "DA Amumu19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Braum19",
+        "stars": 2,
+        "items": [
+          "DA IonicSpark",
+          "DA Evenshroud"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Draven19",
+        "stars": 2,
+        "items": [
+          "DA SpearOfShojin",
+          "DA InfinityEdge",
+          "DA LastWhisper"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA TwistedFate19",
+        "stars": 1,
+        "items": [
+          "DA ThiefsGloves",
+          "DA WarmogsArmor",
+          "DA Morellonomicon"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Vayne19",
+        "stars": 2,
+        "items": [
+          "DA GuinsoosRageblade",
+          "DA KrakensFury",
+          "DA Artifact GamblersBlade"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Olaf19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 67
+      },
+      {
+        "name": "DA Yorick19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 67
+      },
+      {
+        "name": "DA Zac19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 67
+      },
+      {
+        "name": "DA Gnar19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 67
+      },
+      {
+        "name": "DA Amumu19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 33
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-truedamage19-da-akali-truedamage19",
+    "name": "DA TrueDamage19 DA Akali TrueDamage19",
+    "tier": "S",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Senna19",
+    "stats": {
+      "avg": 4.0,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 33.3
+    },
+    "statsVN2": {
+      "avg": 4.0,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 33.3
+    },
+    "traits": [
+      "DA Hitmaker19 2",
+      "DA TrueDamage19 5",
+      "DA Akali TrueDamage19 UniqueTrait 1",
+      "DA Amumu19 UniqueTrait 1",
+      "DA Juggernaut19 2",
+      "DA Heartsteel19 1",
+      "DA Mosher19 2",
+      "DA MissFortune19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Senna19",
+        "stars": 3,
+        "items": [
+          "DA SpearOfShojin",
+          "DA InfinityEdge",
+          "DA NashorsTooth"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Ekko19",
+        "stars": 2,
+        "items": [
+          "DA Evenshroud",
+          "DA ThiefsGloves",
+          "DA Crownguard"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Yasuo19",
+        "stars": 2,
+        "items": [
+          "DA InfinityEdge",
+          "DA ThiefsGloves",
+          "DA SteraksGage"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Akali TrueDamage19",
+        "stars": 1,
+        "items": [
+          "DA ThiefsGloves",
+          "DA BlueBuff",
+          "DA EdgeOfNight"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Amumu19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 67
+      },
+      {
+        "name": "DA Qiyana19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 33
+      },
+      {
+        "name": "DA Jinx19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 33
+      },
+      {
+        "name": "DA Kennen19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 33
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 33
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-kda19-da-evelynn19",
+    "name": "DA KDA19 DA Evelynn19",
+    "tier": "A",
+    "playstyle": "Cấp 7",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Evelynn19",
+    "stats": {
+      "avg": 4.33,
+      "pick": 3.1,
+      "win": 16.7,
+      "top4": 33.3
+    },
+    "statsVN2": {
+      "avg": 4.33,
+      "pick": 3.1,
+      "win": 16.7,
+      "top4": 33.3
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA Juggernaut19 2",
+      "DA Prodigy19 2",
+      "DA TrueDamage19 3",
+      "DA Seraphine19 SuperstarTrait 1",
+      "DA Renegade19 4",
+      "DA Heartsteel19 1",
+      "DA Renegade19 2"
+    ],
+    "core": [
+      {
+        "name": "DA Evelynn19",
+        "stars": 3,
+        "items": [
+          "DA StrikersFlail",
+          "DA HandOfJustice",
+          "DA GiantSlayer"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Gragas19",
+        "stars": 3,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA WarmogsArmor",
+          "DA SpiritVisage"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Ekko19",
+        "stars": 2,
+        "items": [
+          "DA TacticiansCape",
+          "DA TacticiansShield"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Lillia19",
+        "stars": 3,
+        "items": [
+          "DA DragonsClaw",
+          "DA GargoyleStoneplate",
+          "DA Renegade19 Emblem"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 67
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Qiyana19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 50
+      },
+      {
+        "name": "DA Kennen19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 50
+      },
+      {
+        "name": "DA Neeko19",
+        "stars": 3,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 50
+      },
+      {
+        "name": "DA Seraphine19 Indie",
+        "stars": 3,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 50
+      },
+      {
+        "name": "DA Leona19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 50
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 6 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-manager19-da-alune19",
+    "name": "DA Manager19 DA Alune19",
+    "tier": "A",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Alune19",
+    "stats": {
+      "avg": 4.33,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 66.7
+    },
+    "statsVN2": {
+      "avg": 4.33,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 66.7
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA Heartsteel19 3",
+      "DA Manager19 3",
+      "DA Prodigy19 2",
+      "DA Garen19 UniqueTrait 1",
+      "DA DrMundo19 UniqueTrait 1",
+      "DA Choreographer19 3",
+      "DA Malzahar19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Alune19",
+        "stars": 2,
+        "items": [
+          "DA SpearOfShojin",
+          "DA GiantSlayer Radiant",
+          "DA JeweledGauntlet"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 2,
+        "items": [
+          "DA Component SparringGloves",
+          "DA StrikersFlail",
+          "DA InfinityEdge"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA DrMundo19",
+        "stars": 1,
+        "items": [
+          "DA BrambleVest",
+          "DA SpiritVisage"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [
+          "DA SteraksGage",
+          "DA GargoyleStoneplate",
+          "DA Crownguard"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA KSante19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA 19 Ahri",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA Leona19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Malzahar19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 67
+      },
+      {
+        "name": "DA Nidalee19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 33
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-ionicspark19-da-jinx19",
+    "name": "DA IonicSpark19 DA Jinx19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Galio19",
+    "stats": {
+      "avg": 5.0,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "statsVN2": {
+      "avg": 5.0,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "traits": [
+      "DA Arcanist19 2",
+      "DA Hitmaker19 2",
+      "DA Frontman19 2",
+      "DA Encore19 2",
+      "DA Juggernaut19 2",
+      "DA Illbeats19 2",
+      "DA IonicSpark19 3",
+      "DA Jazz19 2"
+    ],
+    "core": [
+      {
+        "name": "DA Galio19",
+        "stars": 1,
+        "items": [
+          "DA SteraksGage",
+          "DA SunfireCape",
+          "DA Evenshroud"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Annie19",
+        "stars": 2,
+        "items": [
+          "DA ThiefsGloves",
+          "DA Crownguard",
+          "DA GargoyleStoneplate"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Jinx19",
+        "stars": 2,
+        "items": [
+          "DA InfinityEdge",
+          "DA GuinsoosRageblade",
+          "DA LastWhisper"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Lucian19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Braum19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Mel19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA Shyvana19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      },
+      {
+        "name": "DA Yuumi19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 100
+      }
+    ],
+    "flex": [],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-garen19-uniquetrait-da-garen19",
+    "name": "DA Garen19 UniqueTrait DA Garen19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Garen19",
+    "stats": {
+      "avg": 5.25,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "statsVN2": {
+      "avg": 5.25,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA Manager19 2",
+      "DA Garen19 UniqueTrait 1",
+      "DA Choreographer19 3",
+      "DA Heartsteel19 3",
+      "DA KDA19 4",
+      "DA Prodigy19 2",
+      "DA Malzahar19 UniqueTrait 1"
+    ],
+    "core": [
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [
+          "DA SteraksGage",
+          "DA GargoyleStoneplate",
+          "DA DragonsClaw"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Leona19",
+        "stars": 2,
+        "items": [
+          "DA WarmogsArmor",
+          "DA SpiritVisage",
+          "DA DragonsClaw"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Alune19",
+        "stars": 1,
+        "items": [
+          "DA VoidStaff",
+          "DA Morellonomicon",
+          "DA BlueBuff"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA 19 Ahri",
+        "stars": 2,
+        "items": [
+          "DA SpearOfShojin",
+          "DA JeweledGauntlet",
+          "DA RabadonsDeathcap"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA KSante19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 75
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 75
+      },
+      {
+        "name": "DA Malzahar19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 75
+      },
+      {
+        "name": "DA Viego19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 50
+      },
+      {
+        "name": "DA Nidalee19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 25
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-edm19-da-zeri19",
+    "name": "DA EDM19 DA Zeri19",
+    "tier": "D",
+    "playstyle": "Fast 9",
+    "difficulty": "Khó",
+    "gold": 96,
+    "splashChamp": "DA Jax19",
+    "stats": {
+      "avg": 5.25,
+      "pick": 2.1,
+      "win": 25.0,
+      "top4": 25.0
+    },
+    "statsVN2": {
+      "avg": 5.25,
+      "pick": 2.1,
+      "win": 25.0,
+      "top4": 25.0
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA EDM19 2",
+      "DA Manager19 2",
+      "DA Jazz19 2",
+      "DA Zeri19 UniqueTrait 1",
+      "DA DrMundo19 UniqueTrait 1",
+      "DA Frontman19 2",
+      "DA Swiftstriker19 3"
+    ],
+    "core": [
+      {
+        "name": "DA Jax19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Zeri19",
+        "stars": 2,
+        "items": [
+          "DA InfinityEdge",
+          "DA LastWhisper",
+          "DA SpearOfShojin"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Galio19",
+        "stars": 2,
+        "items": [
+          "DA IonicSpark19 Emblem",
+          "DA Crownguard",
+          "DA BrambleVest"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA DrMundo19",
+        "stars": 1,
+        "items": [
+          "DA WarmogsArmor",
+          "DA SpiritVisage"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Vi19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Leona19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Nunu19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 75
+      },
+      {
+        "name": "DA Smeech19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 50
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 50
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-swiftstriker19-da-kayle19",
+    "name": "DA Swiftstriker19 DA Kayle19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Galio19",
+    "stats": {
+      "avg": 5.4,
+      "pick": 2.6,
+      "win": 0.0,
+      "top4": 40.0
+    },
+    "statsVN2": {
+      "avg": 5.4,
+      "pick": 2.6,
+      "win": 0.0,
+      "top4": 40.0
+    },
+    "traits": [
+      "DA Arcanist19 2",
+      "DA Frontman19 2",
+      "DA DemonVision19 3",
+      "DA Juggernaut19 2",
+      "DA Pentakill19 3",
+      "DA Swiftstriker19 3",
+      "DA Jazz19 2",
+      "DA RnB19 1"
+    ],
+    "core": [
+      {
+        "name": "DA Galio19",
+        "stars": 2,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA ProtectorsVow",
+          "DA SpiritVisage"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Olaf19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Swain19",
+        "stars": 2,
+        "items": [
+          "DA IonicSpark",
+          "DA SteraksGage",
+          "DA ThiefsGloves"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Kayle19",
+        "stars": 2,
+        "items": [
+          "DA RedBuff",
+          "DA JeweledGauntlet",
+          "DA StrikersFlail"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Locke19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Yorick19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA Bard19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      },
+      {
+        "name": "DA Mel19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 100
+      }
+    ],
+    "flex": [],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 5 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-garen19-uniquetrait-da-19-ahri",
+    "name": "DA Garen19 UniqueTrait DA 19 Ahri",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Garen19",
+    "stats": {
+      "avg": 5.57,
+      "pick": 3.7,
+      "win": 0.0,
+      "top4": 42.9
+    },
+    "statsVN2": {
+      "avg": 5.57,
+      "pick": 3.7,
+      "win": 0.0,
+      "top4": 42.9
+    },
+    "traits": [
+      "DA Garen19 UniqueTrait 1",
+      "DA Bodyguard19 2",
+      "DA KDA19 4",
+      "DA Heartsteel19 3",
+      "DA Manager19 2",
+      "DA Prodigy19 2",
+      "DA Malzahar19 UniqueTrait 1",
+      "DA Choreographer19 3"
+    ],
+    "core": [
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA SteraksGage",
+          "DA TitansResolve"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 129
+      },
+      {
+        "name": "DA 19 Ahri",
+        "stars": 2,
+        "items": [
+          "DA RabadonsDeathcap",
+          "DA JeweledGauntlet",
+          "DA SpearOfShojin"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA KSante19",
+        "stars": 1,
+        "items": [
+          "DA Mosher19 Emblem",
+          "DA Component NegatronCloak",
+          "DA SpiritVisage"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 86
+      },
+      {
+        "name": "DA Leona19",
+        "stars": 2,
+        "items": [
+          "DA GargoyleStoneplate",
+          "DA SteraksGage",
+          "DA SunfireCape"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 86
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Malzahar19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 57
+      },
+      {
+        "name": "DA Alune19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 57
+      },
+      {
+        "name": "DA Viego19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 57
+      },
+      {
+        "name": "DA Yone19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 57
+      },
+      {
+        "name": "DA Galio19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 29
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 7 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-twistedfate19-uniquetrait-da-vayne19",
+    "name": "DA TwistedFate19 UniqueTrait DA Vayne19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Olaf19",
+    "stats": {
+      "avg": 5.8,
+      "pick": 2.6,
+      "win": 0.0,
+      "top4": 20.0
+    },
+    "statsVN2": {
+      "avg": 5.8,
+      "pick": 2.6,
+      "win": 0.0,
+      "top4": 20.0
+    },
+    "traits": [
+      "DA OceanSong19 3",
+      "DA TwistedFate19 UniqueTrait 1",
+      "DA Trickshot19 2",
+      "DA Renegade19 2",
+      "DA DemonVision19 3",
+      "DA Juggernaut19 4",
+      "DA Renegade19 3",
+      "DA DemonVision19 4"
+    ],
+    "core": [
+      {
+        "name": "DA Olaf19",
+        "stars": 2,
+        "items": [
+          "DA TacticiansCape"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Vayne19",
+        "stars": 2,
+        "items": [
+          "DA GuinsoosRageblade",
+          "DA LastWhisper",
+          "DA Renegade19 Emblem"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Zac19",
+        "stars": 2,
+        "items": [
+          "DA Crownguard",
+          "DA GargoyleStoneplate",
+          "DA SunfireCape"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Pyke19",
+        "stars": 1,
+        "items": [
+          "DA StrikersFlail",
+          "DA EdgeOfNight",
+          "DA Manager19 Emblem"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA Graves19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Yorick19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      },
+      {
+        "name": "DA TwistedFate19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 100
+      },
+      {
+        "name": "DA Taric19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 80
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Gnar19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 20
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 5 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-garen19-uniquetrait-da-alune19",
+    "name": "DA Garen19 UniqueTrait DA Alune19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Leona19",
+    "stats": {
+      "avg": 6.0,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "statsVN2": {
+      "avg": 6.0,
+      "pick": 2.1,
+      "win": 0.0,
+      "top4": 25.0
+    },
+    "traits": [
+      "DA Bodyguard19 2",
+      "DA Heartsteel19 3",
+      "DA Manager19 2",
+      "DA Prodigy19 2",
+      "DA Garen19 UniqueTrait 1",
+      "DA Malzahar19 UniqueTrait 1",
+      "DA Choreographer19 3",
+      "DA KDA19 4"
+    ],
+    "core": [
+      {
+        "name": "DA Leona19",
+        "stars": 1,
+        "items": [
+          "DA SunfireCape",
+          "DA AdaptiveHelm",
+          "DA Component NegatronCloak"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 125
+      },
+      {
+        "name": "DA Malzahar19",
+        "stars": 1,
+        "items": [
+          "DA Component NeedlesslyLargeRod"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA KSante19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Alune19",
+        "stars": 2,
+        "items": [
+          "DA VoidStaff",
+          "DA JeweledGauntlet",
+          "DA HextechGunblade"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      },
+      {
+        "name": "DA 19 Ahri",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 100
+      },
+      {
+        "name": "DA Garen19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Yone19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 75
+      },
+      {
+        "name": "DA Viego19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 75
+      },
+      {
+        "name": "DA Aphelios19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 25
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 qua Riot API."
+  },
+  {
+    "id": "vn2-da-ionicspark19-da-gwen19",
+    "name": "DA IonicSpark19 DA Gwen19",
+    "tier": "D",
+    "playstyle": "Fast 8",
+    "difficulty": "Trung bình",
+    "gold": 84,
+    "splashChamp": "DA Elise19",
+    "stats": {
+      "avg": 6.33,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 33.3
+    },
+    "statsVN2": {
+      "avg": 6.33,
+      "pick": 1.6,
+      "win": 0.0,
+      "top4": 33.3
+    },
+    "traits": [
+      "DA Hitmaker19 2",
+      "DA Frontman19 2",
+      "DA IonicSpark19 7",
+      "DA Gwen19 UniqueTrait 1",
+      "DA Bodyguard19 2",
+      "DA Heavenscale19 2",
+      "DA Manager19 2",
+      "DA Prodigy19 3"
+    ],
+    "core": [
+      {
+        "name": "DA Elise19",
+        "stars": 2,
+        "items": [
+          "DA AdaptiveHelm"
+        ],
+        "row": 0,
+        "col": 0,
+        "rate": 100
+      },
+      {
+        "name": "DA Jinx19",
+        "stars": 2,
+        "items": [
+          "DA LastWhisper",
+          "DA InfinityEdge",
+          "DA GuinsoosRageblade"
+        ],
+        "row": 3,
+        "col": 1,
+        "rate": 100
+      },
+      {
+        "name": "DA Shyvana19",
+        "stars": 2,
+        "items": [
+          "DA SpiritVisage",
+          "DA GargoyleStoneplate",
+          "DA WarmogsArmor"
+        ],
+        "row": 0,
+        "col": 2,
+        "rate": 100
+      },
+      {
+        "name": "DA Gwen19",
+        "stars": 1,
+        "items": [
+          "DA Morellonomicon",
+          "DA ThiefsGloves",
+          "DA Crownguard"
+        ],
+        "row": 3,
+        "col": 3,
+        "rate": 100
+      }
+    ],
+    "flex": [
+      {
+        "name": "DA Annie19",
+        "stars": 1,
+        "items": [],
+        "row": 0,
+        "col": 4,
+        "rate": 67
+      },
+      {
+        "name": "DA Yunara19",
+        "stars": 2,
+        "items": [],
+        "row": 3,
+        "col": 5,
+        "rate": 33
+      },
+      {
+        "name": "DA Lucian19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 6,
+        "rate": 33
+      },
+      {
+        "name": "DA Aurora19",
+        "stars": 1,
+        "items": [],
+        "row": 3,
+        "col": 0,
+        "rate": 33
+      },
+      {
+        "name": "DA Tibbers19",
+        "stars": 2,
+        "items": [],
+        "row": 0,
+        "col": 1,
+        "rate": 33
+      }
+    ],
+    "carousel": [],
+    "leveling": [
+      {
+        "stage": "2-1",
+        "lvl": 4,
+        "gold": "10+v",
+        "hp": "90+ máu",
+        "note": "Lên cấp giữ máu đầu trận"
+      },
+      {
+        "stage": "3-2",
+        "lvl": 6,
+        "gold": "50v",
+        "hp": "70+ máu",
+        "note": "Tích lợi tức 50 vàng"
+      },
+      {
+        "stage": "4-2",
+        "lvl": 8,
+        "gold": "30+v",
+        "hp": "55+ máu",
+        "note": "Roll ổn định khung bài chính"
+      }
+    ],
+    "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 qua Riot API."
+  }
+]
