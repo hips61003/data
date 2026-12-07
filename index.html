@@ -68,41 +68,42 @@
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px rgba(0, 0, 0, 0.32);
     }
 
-    /* Ultra-clean, desaturated matte esports Tier Strips */
+    /* MetaTFT.com-style left accent border + compact square tier badge */
+    .tier-border-Splus, .tier-border-S { border-left: 3px solid #e06c75 !important; }
+    .tier-border-A { border-left: 3px solid #dc924a !important; }
+    .tier-border-B { border-left: 3px solid #ccb45a !important; }
+    .tier-border-C { border-left: 3px solid #63a683 !important; }
+    .tier-border-D { border-left: 3px solid #556070 !important; }
+    .tier-border-DI { border-left: 3px solid #8f6ec8 !important; }
+
+    /* Ultra-clean, desaturated matte esports Tier Badges */
     .tier-strip-Splus {
       background: linear-gradient(180deg, #dbeafe 0%, #93c5fd 55%, #60a5fa 100%);
       color: #0b1220;
-      border-right: 1px solid rgba(0, 0, 0, 0.28);
     }
     .tier-strip-S {
       background: #e06c75;
       color: #140b0e;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-A {
       background: #dc924a;
       color: #160e05;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-B {
       background: #ccb45a;
       color: #171305;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-C {
       background: #63a683;
       color: #091710;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-D {
       background: #556070;
       color: #e2e8f0;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-DI {
       background: #8f6ec8;
       color: #f8f5ff;
-      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
 
     /* Metallic Gradient Cost Rings for Circular Champion Portraits */
@@ -828,7 +829,7 @@ const DEFAULT_COMPS = [
   {
     id: 's19-ionic-gwen-zeri',
     name: 'Ionic Spark Gwen Zeri',
-    tier: 'S+',
+    tier: 'S',
     recommended: true,
     trend: 'down',
     playstyle: 'Fast 9',
@@ -864,7 +865,7 @@ const DEFAULT_COMPS = [
   {
     id: 's19-pentakill19-demonvision19-kayle19',
     name: 'Pentakill Rock Kayle',
-    tier: 'S+',
+    tier: 'S',
     recommended: false,
     hot: true,
     trend: 'up2',
@@ -926,7 +927,7 @@ const DEFAULT_COMPS = [
   {
     id: 's19-classical-jhin-vladimir',
     name: 'Cổ Điển Jhin Vladimir',
-    tier: 'S+',
+    tier: 'S',
     recommended: false,
     hot: true,
     trend: 'up',
@@ -1879,13 +1880,15 @@ function renderCompCard(comp) {
   const top4Pct = st && st.top4 !== null ? Math.min(100, Math.max(0, st.top4)) : 0;
 
   return `
-    <div class="comp-card rounded-lg ${isExpanded ? 'expanded' : ''}" data-comp-card="${comp.id}">
+    <div class="comp-card rounded-lg tier-border-${tierNow === 'S+' ? 'S' : tierNow === 'DỊ' ? 'DI' : tierNow} ${isExpanded ? 'expanded' : ''}" data-comp-card="${comp.id}">
       ${splash ? `<div class="comp-splash" style="background-image:url('${splash}')"></div>` : ''}
 
       <div class="relative z-10 flex items-stretch cursor-pointer" data-toggle-comp="${comp.id}">
-        <!-- Region 1: Full-height Vertical Tier Strip -->
-        <div class="w-7 sm:w-8 shrink-0 flex flex-col items-center justify-center font-extrabold select-none ${getTierStripClass(tierNow)}">
-          ${tierNow === 'S+' ? `<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor" class="mb-0.5 opacity-80"><polygon points="12 2 22 12 12 22 2 12"/></svg><span class="text-[12px] leading-none tracking-tight">S+</span>` : `<span class="text-[13px] leading-none">${escapeHtml(tierNow)}</span>`}
+        <!-- Region 1: MetaTFT.com-style Compact Square Tier Badge -->
+        <div class="pl-3 pr-1 flex items-center justify-center shrink-0 select-none">
+          <div class="w-7 h-7 rounded-md flex items-center justify-center font-extrabold text-[13px] leading-none shadow-sm ${getTierStripClass(tierNow === 'S+' ? 'S' : tierNow)}">
+            ${escapeHtml(tierNow === 'S+' ? 'S' : tierNow)}
+          </div>
         </div>
 
         <!-- Regions 2, 3, 4 -->
@@ -2231,7 +2234,7 @@ function renderCompsView() {
             ${['Mọi rank', 'Thách Đấu', 'Đại Cao Thủ+', 'Cao Thủ+', 'Kim Cương+', 'Lục Bảo+', 'Bạch Kim+', 'Vàng+', 'Bạc+', 'Đồng+'].map(v => `<option value="${v}" ${f.rank === v ? 'selected' : ''}>${v}</option>`).join('')}
           </select>
           <select id="filterTier" class="filter-select">
-            ${['Mọi bậc', 'S+', 'S', 'A', 'B', 'C', 'D'].map(v => `<option value="${v}" ${f.tier === v ? 'selected' : ''}>${v}</option>`).join('')}
+            ${['Mọi bậc', 'S', 'A', 'B', 'C', 'D'].map(v => `<option value="${v}" ${f.tier === v ? 'selected' : ''}>${v}</option>`).join('')}
           </select>
           <select id="filterPlaystyle" class="filter-select">
             ${['Mọi cách chơi', 'Fast 9', 'Fast 8', 'Cấp 7', 'Cấp 6', 'Cấp 5'].map(v => `<option value="${v}" ${f.playstyle === v ? 'selected' : ''}>${v}</option>`).join('')}
