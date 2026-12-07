@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Fetch high-elo VN2 TFT matches from Riot API and generate comps.json for DataTFT."""
+
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import Counter, defaultdict
+
+API_KEY = os.environ.get("RIOT_API_KEY", "").strip()
+PLATFORM_HOST = "https://vn2.api.riotgames.com"
+REGIONAL_HOST = "https://sea.api.riotgames.com"  # VN2 uses SEA regional routing
+
+MAX_PLAYERS = int(os.environ.get("MAX_PLAYERS", "25"))
+MATCHES_PER_PLAYER = int(os.environ.get("MATCHES_PER_PLAYER", "5"))
+MIN_COMP_SAMPLES = int(os.environ.get("MIN_COMP_SAMPLES", "3"))
+OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "comps.json")
+
+
+def riot_get(url: str):
+    req = urllib.request.Request(url, headers={"X-Riot-Token": API_KEY})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                wait = int(e.headers.get("Retry-After", "5"))
+                print(f"[429] Rate limited, sleeping {wait}s...")
+                time.sleep(wait + 1)
+                continue
+            print(f"[HTTP {e.code}] {url}")
+            return None
+        except Exception as exc:
+            print(f"[ERR] {url}: {exc}")
+            time.sleep(1.5)
+    return None
+
+
+def clean_name(raw_id: str) -> str:
+    # Strip TFT19_ / TFT_Item_ prefixes cleanly
+    name = raw_id
+    for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_"):
+        if name.startswith(prefix):
+            name = name[len(prefix):]
+    return name.replace("_", " ").strip()
+
+
+def assign_tier(avg_place: float, pick_rate: float) -> str:
+    if avg_place <= 3.85 and pick_rate >= 1.5:
+        return "S+"
+    if avg_place <= 4.10:
+        return "S"
+    if avg_place <= 4.35:
+        return "A"
+    if avg_place <= 4.60:
+        return "B"
+    if avg_place <= 4.90:
+        return "C"
+    return "D"
+
+
+def main():
+    if not API_KEY:
+        print("Missing RIOT_API_KEY environment variable.", file=sys.stderr)
+        sys.exit(1)
+
+    print("1/4 Fetching VN2 Challenger ladder...")
+    ladder = riot_get(f"{PLATFORM_HOST}/tft/league/v1/challenger?queue=RANKED_TFT")
+    if not ladder or not ladder.get("entries"):
+        print("Could not fetch VN2 Challenger ladder.", file=sys.stderr)
+        sys.exit(1)
+
+    entries = sorted(ladder["entries"], key=lambda x: x.get("leaguePoints", 0), reverse=True)[:MAX_PLAYERS]
+    match_ids = set()
+
+    print(f"2/4 Collecting match IDs for top {len(entries)} VN2 players...")
+    for entry in entries:
+        puuid = entry.get("puuid")
+        if not puuid:
+            summ_id = entry.get("summonerId")
+            if summ_id:
+                summ = riot_get(f"{PLATFORM_HOST}/tft/summoner/v1/summoners/{summ_id}")
+                puuid = summ.get("puuid") if summ else None
+                time.sleep(0.15)
+        if not puuid:
+            continue
+
+        ids = riot_get(f"{REGIONAL_HOST}/tft/match/v1/matches/by-puuid/{puuid}/ids?count={MATCHES_PER_PLAYER}")
+        if ids:
+            match_ids.update(ids)
+        time.sleep(0.2)
+
+    print(f"3/4 Fetching {len(match_ids)} unique matches...")
+    clusters = defaultdict(lambda: {
+        "placements": [],
+        "traits": Counter(),
+        "units": Counter(),
+        "unit_stars": defaultdict(list),
+        "unit_items": defaultdict(Counter),
+        "levels": [],
+    })
+    total_boards = 0
+
+    for mid in list(match_ids)[:80]:
+        match = riot_get(f"{REGIONAL_HOST}/tft/match/v1/matches/{mid}")
+        time.sleep(0.18)
+        if not match or "info" not in match:
+            continue
+        for p in match["info"].get("participants", []):
+            units = p.get("units", [])
+            traits = [t for t in p.get("traits", []) if t.get("style", 0) > 0]
+            if not units or not traits:
+                continue
+            total_boards += 1
+
+            # Build comp signature: top active trait + top carry unit
+            top_trait = max(traits, key=lambda t: (t.get("style", 0), t.get("num_units", 0)))
+            carry = max(units, key=lambda u: (len(u.get("itemNames", [])), u.get("rarity", 0), u.get("tier", 1)))
+            t_name = clean_name(top_trait["name"])
+            c_name = clean_name(carry["character_id"])
+            sig = f"{t_name} {c_name}"
+
+            c = clusters[sig]
+            c["placements"].append(p.get("placement", 4))
+            c["levels"].append(p.get("level", 8))
+            for t in traits:
+                c["traits"][f"{clean_name(t['name'])} {t.get('num_units', 1)}"] += 1
+            for u in units:
+                uname = clean_name(u["character_id"])
+                c["units"][uname] += 1
+                c["unit_stars"][uname].append(u.get("tier", 1))
+                for it in u.get("itemNames", []):
+                    c["unit_items"][uname][clean_name(it)] += 1
+
+    print(f"4/4 Aggregating {total_boards} boards into {OUTPUT_PATH}...")
+    comps_out = []
+    for sig, data in clusters.items():
+        n = len(data["placements"])
+        if n < MIN_COMP_SAMPLES:
+            continue
+
+        avg = round(sum(data["placements"]) / n, 2)
+        pick = round((n / max(total_boards, 1)) * 100, 1)
+        win = round((sum(1 for x in data["placements"] if x == 1) / n) * 100, 1)
+        top4 = round((sum(1 for x in data["placements"] if x <= 4) / n) * 100, 1)
+        avg_lvl = sum(data["levels"]) / n
+        playstyle = "Fast 9" if avg_lvl >= 8.7 else "Fast 8" if avg_lvl >= 7.8 else "Cấp 7" if avg_lvl >= 6.8 else "Cấp 6"
+
+        top_units = data["units"].most_common(9)
+        core, flex = [], []
+        for idx, (uname, cnt) in enumerate(top_units):
+            rate = int(round((cnt / n) * 100))
+            stars = max(set(data["unit_stars"][uname]), key=data["unit_stars"][uname].count)
+            items = [it for it, _ in data["unit_items"][uname].most_common(3)]
+            u_obj = {
+                "name": uname,
+                "stars": stars,
+                "items": items if idx < 4 else [],
+                "row": 0 if idx % 2 == 0 else 3,
+                "col": idx % 7,
+                "rate": rate,
+            }
+            (core if idx < 4 or rate >= 80 else flex).append(u_obj)
+
+        top_traits = [t for t, _ in data["traits"].most_common(8)]
+        slug = sig.lower().replace(" ", "-")
+        comps_out.append({
+            "id": f"vn2-{slug}",
+            "name": sig,
+            "tier": assign_tier(avg, pick),
+            "playstyle": playstyle,
+            "difficulty": "Khó" if playstyle == "Fast 9" else "Trung bình",
+            "gold": 96 if playstyle == "Fast 9" else 84,
+            "splashChamp": core[0]["name"] if core else "",
+            "stats": {"avg": avg, "pick": pick, "win": win, "top4": top4},
+            "statsVN2": {"avg": avg, "pick": pick, "win": win, "top4": top4},
+            "traits": top_traits,
+            "core": core,
+            "flex": flex,
+            "carousel": [],
+            "leveling": [
+                {"stage": "2-1", "lvl": 4, "gold": "10+v", "hp": "90+ máu", "note": "Lên cấp giữ máu đầu trận"},
+                {"stage": "3-2", "lvl": 6, "gold": "50v", "hp": "70+ máu", "note": "Tích lợi tức 50 vàng"},
+                {"stage": "4-2", "lvl": 8, "gold": "30+v", "hp": "55+ máu", "note": "Roll ổn định khung bài chính"},
+            ],
+            "tips": f"Tổng hợp tự động từ {n} trận rank cao máy chủ VN2 qua Riot API.",
+        })
+
+    comps_out.sort(key=lambda c: c["statsVN2"]["avg"])
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(comps_out[:25], f, ensure_ascii=False, indent=2)
+    print(f"Saved {len(comps_out[:25])} VN2 comps to {OUTPUT_PATH}")
+
+
+if __name__ == "__main__":
+    main()

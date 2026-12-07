@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MetaTFT - Đội Hình Meta TFT &amp; ĐTCL Mùa 19 Mạnh Nhất (19.1)</title>
+  <title>DataTFT - Đội Hình Meta TFT &amp; ĐTCL Mùa 19 Mạnh Nhất (19.1)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -68,36 +68,41 @@
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 24px rgba(0, 0, 0, 0.32);
     }
 
-    /* Full-height Tier Strip with soft sheen */
+    /* Ultra-clean, desaturated matte esports Tier Strips */
     .tier-strip-Splus {
-      background: linear-gradient(180deg, #93e5ff 0%, #38bdf8 52%, #0284c7 100%);
-      color: #041523;
-      box-shadow: inset -1px 0 0 rgba(255,255,255,0.28);
+      background: linear-gradient(180deg, #dbeafe 0%, #93c5fd 55%, #60a5fa 100%);
+      color: #0b1220;
+      border-right: 1px solid rgba(0, 0, 0, 0.28);
     }
     .tier-strip-S {
-      background: linear-gradient(180deg, #fda4af 0%, #fb7185 45%, #e11d48 100%);
-      color: #1f040b;
-      box-shadow: inset -1px 0 0 rgba(255,255,255,0.22);
+      background: #e06c75;
+      color: #140b0e;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-A {
-      background: linear-gradient(180deg, #fcd34d 0%, #fb923c 50%, #ea580c 100%);
-      color: #1e0b02;
+      background: #dc924a;
+      color: #160e05;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-B {
-      background: linear-gradient(180deg, #fef08a 0%, #eab308 100%);
-      color: #1c1502;
+      background: #ccb45a;
+      color: #171305;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-C {
-      background: linear-gradient(180deg, #86efac 0%, #22c55e 100%);
-      color: #05200e;
+      background: #63a683;
+      color: #091710;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-D {
-      background: linear-gradient(180deg, #94a3b8 0%, #475569 100%);
-      color: #f8fafc;
+      background: #556070;
+      color: #e2e8f0;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
     .tier-strip-DI {
-      background: linear-gradient(180deg, #d8b4fe 0%, #9333ea 100%);
-      color: #ffffff;
+      background: #8f6ec8;
+      color: #f8f5ff;
+      border-right: 1px solid rgba(0, 0, 0, 0.25);
     }
 
     /* Metallic Gradient Cost Rings for Circular Champion Portraits */
@@ -312,10 +317,10 @@
                 </linearGradient>
               </defs>
               <polygon points="16,2 28,9 28,23 16,30 4,23 4,9" fill="#0d1424" stroke="url(#mtftGrad)" stroke-width="2.4"/>
-              <path d="M10 21V11L16 16.5L22 11V21" stroke="url(#mtftGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M11 10.5H16C19.2 10.5 21.5 12.8 21.5 16C21.5 19.2 19.2 21.5 16 21.5H11V10.5Z" stroke="url(#mtftGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
-          <span class="font-black tracking-tight text-white text-[15px]">META<span class="text-gold">TFT</span></span>
+          <span class="font-black tracking-tight text-white text-[15px]">DATA<span class="text-gold">TFT</span></span>
           <span class="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-md bg-white/[0.05] text-slate-300 border border-white/[0.08]">
             Mùa 19 <span class="text-sky-400 font-bold">19.1</span>
           </span>
@@ -323,6 +328,7 @@
 
         <nav class="flex items-center gap-5 sm:gap-6" id="mainNav">
           <button class="nav-tab active" data-view="comps">Đội Hình</button>
+          <button class="nav-tab" data-view="augments">Lõi</button>
           <button class="nav-tab" data-view="stats">Thống Kê</button>
           <button class="nav-tab" data-view="data">Dữ Liệu</button>
           <button class="nav-tab" data-view="builder">Công Cụ</button>
@@ -356,7 +362,7 @@
     <div class="max-w-[1120px] mx-auto px-4 sm:px-6 py-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-xs text-slate-400">
         <div>
-          <div class="font-extrabold text-white text-sm mb-2">MetaTFT<span class="text-gold">.cc</span></div>
+          <div class="font-extrabold text-white text-sm mb-2">Data<span class="text-gold">TFT</span></div>
           <p class="leading-relaxed">Đội hình mạnh, đồ chuẩn, lõi hay — cập nhật theo từng bản ĐTCL Mùa 19 (Patch 19.1).</p>
         </div>
         <div>
@@ -370,6 +376,7 @@
           <div class="font-semibold text-slate-200 mb-2">Dữ liệu &amp; Công cụ</div>
           <ul class="space-y-1.5">
             <li><button class="hover:text-sky-400 transition" data-footer-view="data">Tướng &amp; Trang bị Mùa 19</button></li>
+            <li><button class="hover:text-sky-400 transition" data-footer-view="augments">Lõi Công Nghệ Mùa 19</button></li>
             <li><button class="hover:text-sky-400 transition" data-footer-view="builder">Xếp đội hình (7x4)</button></li>
           </ul>
         </div>
@@ -382,7 +389,7 @@
         </div>
       </div>
       <div class="mt-6 pt-5 border-t border-white/[0.06] text-[11px] text-slate-500 leading-relaxed">
-        © 2026 MetaTFT.cc · MetaTFT.cc không được Riot Games bảo trợ và không phản ánh quan điểm hay ý kiến của Riot Games. League of Legends™ và Đấu Trường Chân Lý là nhãn hiệu đã đăng ký của Riot Games, Inc.
+        © 2026 DataTFT · DataTFT không được Riot Games bảo trợ và không phản ánh quan điểm hay ý kiến của Riot Games. League of Legends™ và Đấu Trường Chân Lý là nhãn hiệu đã đăng ký của Riot Games, Inc.
       </div>
     </div>
   </footer>
@@ -1331,6 +1338,55 @@ const DEFAULT_COMPS = [
   }
 ];
 
+const AUGMENTS_DATA = [
+  // KIM CƯƠNG (Prismatic)
+  { id: 've-kim-cuong', name: 'Vé Kim Cương', rarity: 'Kim Cương', tier: 'S', cat: 'Kinh tế', stages: ['2-1', '3-2'], desc: 'Mỗi khi cửa hàng được đổi lại, bạn có 45% tỉ lệ nhận được thêm 1 lượt đổi miễn phí.' },
+  { id: 'cay-toc-he', name: 'Cây Tộc/Hệ', rarity: 'Kim Cương', tier: 'S', cat: 'Trang bị', stages: ['2-1'], desc: 'Nhận 3 Ấn ngẫu nhiên và 2 vàng.' },
+  { id: 'linh-hoat', name: 'Linh Hoạt', rarity: 'Kim Cương', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận 18 Máu với mỗi Ấn mà họ đang mang.' },
+  { id: 'hang-o-baron', name: 'Hang Ổ Baron', rarity: 'Kim Cương', tier: 'S', cat: 'Trang bị', stages: ['3-2', '4-2'], desc: 'Nhận 1 trang bị Đỡ Đòn ngẫu nhiên. Sau 8 giây giao tranh, đội của bạn nhận thêm 4% Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây cho đến hết giao tranh.' },
+  { id: 'tat-tay-bac-dong-2', name: 'Tất Tay Bậc Đồng II', rarity: 'Kim Cương', tier: 'S', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Đội của bạn nhận 2.5% Khuếch Đại Sát Thương và 2.5 Giáp & Kháng Phép cho mỗi tộc/hệ bậc Đồng.' },
+  { id: 'giu-vung-hang-ngu', name: 'Giữ Vững Hàng Ngũ', rarity: 'Kim Cương', tier: 'S', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Các đồng minh ở 2 hàng sau nhận 11% Sức Mạnh Phép Thuật và 11% Sức Mạnh Công Kích với mỗi đồng minh bắt đầu giao tranh ở hàng trên.' },
+  { id: 'linh-thu-vao-bep', name: 'Linh Thú Vào Bếp', rarity: 'Kim Cương', tier: 'S', cat: 'Trang bị', stages: ['2-1'], desc: 'Nhận 1 Ấn ngẫu nhiên. Sau 3 vòng đấu, nhận 1 Áo Choàng Chiến Thuật.' },
+  { id: 'chi-mot-con-duong-3', name: 'Chỉ Một Con Đường III', rarity: 'Kim Cương', tier: 'S', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Các Tướng nhận được 3.5% Sức Mạnh Công Kích, 3.5% Sức Mạnh Phép Thuật, 3 Giáp và 3 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.' },
+  { id: 'thang-cap', name: 'Thăng Cấp!', rarity: 'Kim Cương', tier: 'A', cat: 'Kinh tế', stages: ['2-1'], desc: 'Khi bạn mua XP, nhận thêm 2 XP. Ngay lập tức nhận 10 XP.' },
+  { id: 'qua-sinh-nhat', name: 'Quà Sinh Nhật', rarity: 'Kim Cương', tier: 'A', cat: 'Kinh tế', stages: ['2-1'], desc: 'Nhận một tướng 2 sao và 1 vàng mỗi lần bạn lên cấp. Bậc của tướng sẽ là cấp của bạn trừ 4 (tối đa: 5 vàng).' },
+  { id: 'dau-tu-plus', name: 'Đầu Tư+', rarity: 'Kim Cương', tier: 'A', cat: 'Kinh tế', stages: ['3-2'], desc: 'Nhận 26 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng).' },
+  { id: 'kham-bao-thach-2', name: 'Khảm Bảo Thạch II', rarity: 'Kim Cương', tier: 'A', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Đội của bạn nhận 25% Tỉ Lệ Chí Mạng, 10% Sát Thương Chí Mạng và Chuẩn Xác (kỹ năng có thể chí mạng).' },
+  { id: 'bang-trom-2', name: 'Băng Trộm II', rarity: 'Kim Cương', tier: 'A', cat: 'Trang bị', stages: ['2-1'], desc: 'Nhận 2 Găng Đạo Tặc. Sau 5 giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc.' },
+  { id: 'vuong-mien-pentakill', name: 'Vương Miện Pentakill', rarity: 'Kim Cương', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn Pentakill, 1 Cung Gỗ và 1 Gnar.' },
+  { id: 'vuong-mien-ionic-spark', name: 'Vương Miện Ionic Spark', rarity: 'Kim Cương', tier: 'A', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn Ionic Spark, 1 Áo Choàng Bạc và 1 Elise.' },
+  { id: 'vuong-mien-co-dien', name: 'Vương Miện Cổ Điển', rarity: 'Kim Cương', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn Cổ Điển, 1 Thú Tượng Thạch Giáp và 1 Nasus.' },
+
+  // VÀNG (Gold)
+  { id: 'thua-co-tinh-toan', name: 'Thua Có Tính Toán', rarity: 'Vàng', tier: 'S', cat: 'Kinh tế', stages: ['2-1'], desc: 'Sau khi thua giao tranh, nhận 2 vàng và 1 lượt đổi Cửa Hàng miễn phí.' },
+  { id: 'cam-re-phan-tan', name: 'Cắm Rễ Phân Tán', rarity: 'Vàng', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn ngẫu nhiên. Sau 3 giao tranh, nhận thêm 1 Ấn nữa.' },
+  { id: 'tang-truong-bung-no', name: 'Tăng Trưởng Bùng Nổ', rarity: 'Vàng', tier: 'S', cat: 'Kinh tế', stages: ['3-2'], desc: 'Nhận 7 XP ngay bây giờ và khi bắt đầu 3 vòng đấu tiếp theo.' },
+  { id: 'urf', name: 'U.R.F', rarity: 'Vàng', tier: 'S', cat: 'Trang bị', stages: ['2-1', '3-2', '4-2'], desc: 'Nhận 1 Xẻng Vàng. Xẻng Vàng và Chảo Vàng nhận thêm 20% Tốc Độ Đánh và 3 Hồi Năng Lượng.' },
+  { id: 'xuc-xac-hoanh-trang', name: 'Xúc Xắc Hoành Tráng', rarity: 'Vàng', tier: 'S', cat: 'Kinh tế', stages: ['3-2'], desc: 'Khi đạt Cấp 8, nhận 20 lượt đổi Cửa Hàng.' },
+  { id: 'chi-mot-con-duong-2', name: 'Chỉ Một Con Đường II', rarity: 'Vàng', tier: 'S', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Các Tướng nhận được 2% Sức Mạnh Công Kích, 2% Sức Mạnh Phép Thuật, 2 Giáp và 2 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.' },
+  { id: 'hop-pandora-2', name: 'Hộp Pandora II', rarity: 'Vàng', tier: 'A', cat: 'Trang bị', stages: ['2-1'], desc: 'Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận 2 trang bị thành phần ngẫu nhiên và 1 vàng.' },
+  { id: 'lo-ren-than-thoai', name: 'Lò Rèn Thần Thoại', rarity: 'Vàng', tier: 'A', cat: 'Trang bị', stages: ['2-1', '3-2', '4-2'], desc: 'Chọn 1 trong 4 Tạo Tác. Tạo Tác là những trang bị mạnh mẽ hơn với hiệu ứng đặc biệt.' },
+  { id: 'khu-giao-dich', name: 'Khu Giao Dịch', rarity: 'Vàng', tier: 'A', cat: 'Kinh tế', stages: ['2-1'], desc: 'Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận 2 vàng.' },
+  { id: 'cau-hoi-phuc-2', name: 'Cầu Hồi Phục II', rarity: 'Vàng', tier: 'A', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 575 Máu.' },
+  { id: 'tan-huong-nao', name: 'Tận Hưởng Nào', rarity: 'Vàng', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1', '3-2'], desc: 'Các tướng Jazz của bạn nhận thêm 150% Máu và Khuếch Đại Sát Thương từ tộc/hệ Jazz. Nhận 1 Lucian và 1 Galio.' },
+  { id: 'man-solo-dinh-cao', name: 'Màn Solo Đỉnh Cao', rarity: 'Vàng', tier: 'A', cat: 'Tộc/Hệ', stages: ['2-1', '3-2', '4-2'], desc: 'Các Bias Heartsteel của bạn nhận thêm 150% mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 1 Sett, 1 Kayn và 1 Ezreal.' },
+  { id: 'reroll-exe', name: 'reroll.exe', rarity: 'Vàng', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Khi bắt đầu mỗi giai đoạn, nhận 2 lượt đổi miễn phí, cộng thêm 1 cho mỗi 250 Hyperpop Phấn Khích bạn có. Nhận 1 Ziggs 2 sao.' },
+  { id: 'rock-xuyen-man-dem', name: 'Rock Xuyên Màn Đêm', rarity: 'Vàng', tier: 'A', cat: 'Tộc/Hệ', stages: ['2-1', '3-2', '4-2'], desc: 'Các tướng Rock nhận 10% SMCK và SMPT. Mỗi 2 giây Thần Tượng Hỏa Ngục tồn tại, họ nhận thêm 1%. Nhận 1 Varus, 1 Olaf và 1 Camille.' },
+
+  // BẠC (Silver)
+  { id: 'hang-cho-pandora', name: 'Hàng Chờ Pandora', rarity: 'Bạc', tier: 'S', cat: 'Kinh tế', stages: ['2-1', '3-2'], desc: 'Ở đầu mỗi vòng đấu, các tướng ở 3 ô ngoài cùng bên phải hàng chờ sẽ được chuyển đổi thành tướng ngẫu nhiên cùng giá tiền. Nhận 1 vàng.' },
+  { id: 'phan-nhanh', name: 'Phân Nhánh', rarity: 'Bạc', tier: 'S', cat: 'Tộc/Hệ', stages: ['2-1'], desc: 'Nhận 1 Ấn ngẫu nhiên.' },
+  { id: 'xuc-xac-vo-tan', name: 'Xúc Xắc Vô Tận', rarity: 'Bạc', tier: 'S', cat: 'Kinh tế', stages: ['3-2', '4-2'], desc: 'Nhận 10 lượt đổi Cửa Hàng miễn phí.' },
+  { id: 'chi-mot-con-duong-1', name: 'Chỉ Một Con Đường', rarity: 'Bạc', tier: 'S', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Các Tướng nhận được 1% SMCK, 1% SMPT, 1.5 Giáp và 1.5 Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ.' },
+  { id: 'dai-tiec-trang-bi', name: 'Đại Tiệc Trang Bị', rarity: 'Bạc', tier: 'A', cat: 'Trang bị', stages: ['2-1', '3-2'], desc: 'Mỗi khi nhận 1 trang bị thành phần, nó biến đổi thành gói trang bị thành phần (4 lựa chọn). Nhận 1 trang bị thành phần ngẫu nhiên.' },
+  { id: 'huong-den-hoi-ket', name: 'Hướng Đến Hồi Kết', rarity: 'Bạc', tier: 'A', cat: 'Kinh tế', stages: ['3-2'], desc: 'Khi bạn đạt Cấp 9, nhận 27 vàng.' },
+  { id: 'hop-pandora-1', name: 'Hộp Pandora', rarity: 'Bạc', tier: 'A', cat: 'Trang bị', stages: ['2-1', '3-2', '4-2'], desc: 'Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận 1 trang bị thành phần ngẫu nhiên.' },
+  { id: 'bang-trom-1', name: 'Băng Trộm', rarity: 'Bạc', tier: 'A', cat: 'Trang bị', stages: ['2-1', '3-2', '4-2'], desc: 'Nhận 1 Găng Đạo Tặc.' },
+  { id: 'kien-nhan-duc-tinh', name: 'Kiên Nhẫn Là Một Đức Tính', rarity: 'Bạc', tier: 'A', cat: 'Kinh tế', stages: ['2-1'], desc: 'Nhận ngay 5 lượt đổi lại. Mỗi vòng đấu, nhận 1 lượt đổi miễn phí nếu bạn không mua tướng ở vòng đấu trước.' },
+  { id: 'tap-trung-hoa-luc', name: 'Tập Trung Hỏa Lực', rarity: 'Bạc', tier: 'A', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Đội của bạn nhận thêm 10% Sức Mạnh Công Kích. Cứ mỗi 5 giây, họ nhận thêm 4% nữa.' },
+  { id: 'cau-hoi-phuc-1', name: 'Cầu Hồi Phục', rarity: 'Bạc', tier: 'B', cat: 'Giao tranh', stages: ['3-2', '4-2'], desc: 'Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi 250 Máu.' }
+];
+
 const NEWS_ARTICLES = [
   {
     id: 'patch-19-1',
@@ -1410,6 +1466,7 @@ const state = {
   statsTab: 'champions',
   dataTab: 'champions',
   dataSearch: '',
+  augFilters: { rarity: 'Tất cả', cat: 'Tất cả', stage: 'Mọi vòng', search: '' },
   builder: {
     board: {},
     selectedChamp: 'Malzahar',
@@ -1614,6 +1671,7 @@ function renderApp() {
   const main = document.getElementById('appMain');
   if (state.view === 'comps') main.innerHTML = renderCompsView();
   else if (state.view === 'detail') main.innerHTML = renderDetailView();
+  else if (state.view === 'augments') main.innerHTML = renderAugmentsView();
   else if (state.view === 'stats') main.innerHTML = renderStatsView();
   else if (state.view === 'data') main.innerHTML = renderDataView();
   else if (state.view === 'builder') main.innerHTML = renderBuilderView();
@@ -1656,17 +1714,17 @@ function renderCompCard(comp) {
   const top4Pct = st && st.top4 !== null ? Math.min(100, Math.max(0, st.top4)) : 0;
 
   return `
-    <div class="comp-card rounded-2xl ${isExpanded ? 'expanded' : ''}" data-comp-card="${comp.id}">
+    <div class="comp-card rounded-lg ${isExpanded ? 'expanded' : ''}" data-comp-card="${comp.id}">
       ${splash ? `<div class="comp-splash" style="background-image:url('${splash}')"></div>` : ''}
 
       <div class="relative z-10 flex items-stretch cursor-pointer" data-toggle-comp="${comp.id}">
         <!-- Region 1: Full-height Vertical Tier Strip -->
-        <div class="w-10 sm:w-11 shrink-0 flex flex-col items-center justify-center font-black select-none ${getTierStripClass(tierNow)}">
-          ${tierNow === 'S+' ? `<span class="text-[10px] leading-none mb-0.5 opacity-85">◆</span><span class="text-[15px] leading-none tracking-tight">S+</span>` : `<span class="text-base leading-none">${escapeHtml(tierNow)}</span>`}
+        <div class="w-7 sm:w-8 shrink-0 flex flex-col items-center justify-center font-extrabold select-none ${getTierStripClass(tierNow)}">
+          ${tierNow === 'S+' ? `<svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor" class="mb-0.5 opacity-80"><polygon points="12 2 22 12 12 22 2 12"/></svg><span class="text-[12px] leading-none tracking-tight">S+</span>` : `<span class="text-[13px] leading-none">${escapeHtml(tierNow)}</span>`}
         </div>
 
         <!-- Regions 2, 3, 4 -->
-        <div class="flex-1 min-w-0 px-3.5 sm:px-4 py-3 flex flex-col xl:flex-row xl:items-center gap-3.5">
+        <div class="flex-1 min-w-0 px-3 sm:px-3.5 py-2.5 flex flex-col xl:flex-row xl:items-center gap-3">
           <!-- Region 2: Info, Trait Pills & Tags -->
           <div class="xl:w-[295px] shrink-0 space-y-2">
             <div class="flex items-center gap-1.5 flex-wrap">
@@ -1729,11 +1787,7 @@ function renderCompCard(comp) {
               </div>
             </div>
 
-            ${top4Pct > 0 ? `
-              <div class="hidden xl:block w-full max-w-[220px] h-[3px] rounded-full bg-white/[0.07] overflow-hidden">
-                <div class="h-full rounded-full bg-gradient-to-r from-sky-400 to-emerald-400" style="width:${top4Pct}%"></div>
-              </div>
-            ` : ''}
+
 
             <div class="flex items-center gap-1" onclick="event.stopPropagation()">
               <button data-copy-code="${comp.id}" title="Chép mã đội hình" class="p-1.5 rounded-lg bg-white/[0.04] border border-white/[0.08] text-slate-400 hover:text-white hover:border-white/25 transition">
@@ -2216,6 +2270,105 @@ function renderDetailView() {
   `;
 }
 
+function getAugRarityBadge(rarity) {
+  if (rarity === 'Kim Cương') return { hex: 'background:linear-gradient(135deg,#e0f2fe,#c084fc,#fde047);color:#0f172a;', pill: 'bg-sky-400/15 text-sky-200 border-sky-400/35' };
+  if (rarity === 'Vàng') return { hex: 'background:linear-gradient(135deg,#fef08a,#d97706);color:#1c1404;', pill: 'bg-amber-400/15 text-amber-300 border-amber-400/35' };
+  return { hex: 'background:linear-gradient(135deg,#e2e8f0,#64748b);color:#0f172a;', pill: 'bg-slate-400/15 text-slate-300 border-slate-400/35' };
+}
+
+function renderAugmentsView() {
+  const af = state.augFilters;
+  const q = af.search.trim().toLowerCase();
+  const filtered = AUGMENTS_DATA.filter(a => {
+    if (af.rarity !== 'Tất cả' && a.rarity !== af.rarity) return false;
+    if (af.cat !== 'Tất cả' && a.cat !== af.cat) return false;
+    if (af.stage !== 'Mọi vòng' && !(a.stages || []).includes(af.stage)) return false;
+    if (q && !(`${a.name} ${a.desc} ${a.cat}`.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  const countAll = AUGMENTS_DATA.length;
+  const countPris = AUGMENTS_DATA.filter(a => a.rarity === 'Kim Cương').length;
+  const countGold = AUGMENTS_DATA.filter(a => a.rarity === 'Vàng').length;
+  const countSilv = AUGMENTS_DATA.filter(a => a.rarity === 'Bạc').length;
+
+  return `
+    <div class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pt-1">
+        <div>
+          <h1 class="text-2xl font-black text-white">Lõi Công Nghệ ĐTCL Mùa 19</h1>
+          <p class="text-xs text-slate-400 mt-0.5">Danh sách Lõi Nâng Cấp bản 19.1 phân theo bậc Bạc, Vàng, Kim Cương và vòng xuất hiện.</p>
+        </div>
+        <div class="text-xs text-slate-400">Hiển thị <strong class="text-white">${filtered.length}</strong> / ${countAll} lõi tiêu biểu</div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="glass-bar rounded-xl p-2.5 flex flex-wrap items-center justify-between gap-2.5">
+        <div class="flex flex-wrap items-center gap-1.5">
+          ${[
+            { k: 'Tất cả', label: `Tất cả (${countAll})` },
+            { k: 'Kim Cương', label: `Kim Cương (${countPris})` },
+            { k: 'Vàng', label: `Vàng (${countGold})` },
+            { k: 'Bạc', label: `Bạc (${countSilv})` }
+          ].map(b => `
+            <button data-aug-rarity="${b.k}" class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${af.rarity === b.k ? 'bg-sky-400/20 text-sky-200 border-sky-400/50' : 'bg-[#0a0f19] text-slate-300 border-white/[0.08] hover:border-white/25'}">${b.label}</button>
+          `).join('')}
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 flex-1 sm:flex-initial justify-end">
+          <select id="augCatSelect" class="filter-select">
+            ${['Tất cả', 'Kinh tế', 'Trang bị', 'Giao tranh', 'Tộc/Hệ'].map(v => `<option value="${v}" ${af.cat === v ? 'selected' : ''}>${v === 'Tất cả' ? 'Nhóm: Tất cả' : v}</option>`).join('')}
+          </select>
+          <select id="augStageSelect" class="filter-select">
+            ${['Mọi vòng', '2-1', '3-2', '4-2'].map(v => `<option value="${v}" ${af.stage === v ? 'selected' : ''}>${v === 'Mọi vòng' ? 'Vòng: Tất cả' : 'Vòng ' + v}</option>`).join('')}
+          </select>
+          <div class="relative flex-1 sm:w-52">
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+            <input id="augSearchInput" type="text" value="${escapeHtml(af.search)}" placeholder="Tìm tên lõi, hiệu ứng..." class="w-full bg-[#0a0f19] border border-white/[0.09] rounded-lg pl-8 pr-3 py-1.5 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-sky-400" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Augments Grid -->
+      ${filtered.length > 0 ? `
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          ${filtered.map(a => {
+            const st = getAugRarityBadge(a.rarity);
+            return `
+              <div class="comp-card rounded-lg flex items-stretch overflow-hidden">
+                <div class="w-7 shrink-0 flex items-center justify-center font-extrabold text-xs ${getTierStripClass(a.tier)}">${escapeHtml(a.tier)}</div>
+                <div class="flex-1 p-3.5 space-y-2">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="flex items-center gap-2.5 min-w-0">
+                      <span class="w-8 h-9 shrink-0 flex items-center justify-center font-black text-xs" style="clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);${st.hex}">✦</span>
+                      <div class="min-w-0">
+                        <h3 class="text-sm font-bold text-white leading-tight truncate" title="${escapeHtml(a.name)}">${escapeHtml(a.name)}</h3>
+                        <div class="flex items-center gap-1.5 mt-1">
+                          <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded border ${st.pill}">${escapeHtml(a.rarity)}</span>
+                          <span class="text-[10px] text-slate-400">${escapeHtml(a.cat)}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex flex-wrap justify-end gap-1 shrink-0">
+                      ${(a.stages || []).map(st => `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-white/[0.06] text-slate-300 border border-white/[0.08] tabular">${escapeHtml(st)}</span>`).join('')}
+                    </div>
+                  </div>
+                  <p class="text-xs text-slate-300 leading-relaxed">${escapeHtml(a.desc)}</p>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      ` : `
+        <div class="glass-bar rounded-xl p-10 text-center space-y-2">
+          <div class="text-sm font-bold text-white">Không tìm thấy Lõi Công Nghệ phù hợp</div>
+          <button id="resetAugFiltersBtn" class="mt-2 px-4 py-1.5 rounded-lg bg-gold text-slate-950 font-bold text-xs hover:bg-goldHover transition">Đặt lại bộ lọc Lõi</button>
+        </div>
+      `}
+    </div>
+  `;
+}
+
 function renderStatsView() {
   const champMap = {};
   const traitMap = {};
@@ -2425,7 +2578,7 @@ function renderNewsView() {
     <div class="space-y-4">
       <div class="pt-1">
         <h1 class="text-2xl font-black text-white">Tin Tức &amp; Hướng Dẫn ĐTCL Mùa 19</h1>
-        <p class="text-xs text-slate-400 mt-0.5">Cập nhật bản vá 19.1 và hướng dẫn leo rank từ MetaTFT.cc.</p>
+        <p class="text-xs text-slate-400 mt-0.5">Cập nhật bản vá 19.1 và hướng dẫn leo rank trên DataTFT.</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         ${NEWS_ARTICLES.map(a => `
@@ -2572,6 +2725,32 @@ function attachViewListeners() {
   });
   const detailFlipBtn = document.getElementById('detailFlipBtn');
   if (detailFlipBtn) detailFlipBtn.addEventListener('click', () => { state.detailFlip = !state.detailFlip; renderApp(); });
+
+  // Augments filter listeners
+  document.querySelectorAll('[data-aug-rarity]').forEach(el => {
+    el.addEventListener('click', () => { state.augFilters.rarity = el.dataset.augRarity; renderApp(); });
+  });
+  const augCat = document.getElementById('augCatSelect');
+  if (augCat) augCat.addEventListener('change', e => { state.augFilters.cat = e.target.value; renderApp(); });
+  const augStage = document.getElementById('augStageSelect');
+  if (augStage) augStage.addEventListener('change', e => { state.augFilters.stage = e.target.value; renderApp(); });
+  const augSearch = document.getElementById('augSearchInput');
+  if (augSearch) {
+    augSearch.addEventListener('input', e => {
+      state.augFilters.search = e.target.value;
+      const pos = e.target.selectionStart;
+      renderApp();
+      const inp = document.getElementById('augSearchInput');
+      if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); }
+    });
+  }
+  const resetAugBtn = document.getElementById('resetAugFiltersBtn');
+  if (resetAugBtn) {
+    resetAugBtn.addEventListener('click', () => {
+      state.augFilters = { rarity: 'Tất cả', cat: 'Tất cả', stage: 'Mọi vòng', search: '' };
+      renderApp();
+    });
+  }
 
   document.querySelectorAll('[data-stats-tab]').forEach(el => {
     el.addEventListener('click', () => { state.statsTab = el.dataset.statsTab; renderApp(); });
@@ -2819,6 +2998,20 @@ if (window.location.hash.startsWith('#comp=')) {
 }
 
 renderApp();
+
+// Auto-load live comps.json when hosted on GitHub Pages (falls back silently to embedded data)
+(async function loadExternalCompsJson() {
+  if (window.location.protocol === 'file:' || window.location.origin === 'null') return;
+  try {
+    const res = await fetch('./comps.json?t=' + Math.floor(Date.now() / 300000));
+    if (!res.ok) return;
+    const data = await res.json();
+    if (Array.isArray(data) && data.length > 0) {
+      state.comps = data;
+      renderApp();
+    }
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>
