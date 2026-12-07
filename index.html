@@ -708,7 +708,12 @@ function renderItemBadge(itemName, size = 'sm') {
     mtftCcUrl = `https://metatft.cc/art/items/${pair[1]}.webp`;
     label = itemName;
   } else {
-    const rawPascal = String(itemName || '').replace(/^(TFT\d*_|DA_|TFT_Item_)+/i, '').replace(/[^a-zA-Z0-9]/g, '');
+    let stripped = String(itemName || '').trim();
+    while (/^(TFT\d*|DA|Item|Artifact|Radiant|Support)[\s_]+/i.test(stripped)) {
+      stripped = stripped.replace(/^(TFT\d*|DA|Item|Artifact|Radiant|Support)[\s_]+/i, '');
+    }
+    stripped = stripped.replace(/19$/i, '');
+    const rawPascal = stripped.replace(/[^a-zA-Z0-9]/g, '');
     const lower = rawPascal.toLowerCase();
     const mapped = RIOT_ITEM_INTERNAL_TO_METATFT[lower] || lower;
     if (mapped) {
@@ -1657,10 +1662,22 @@ function getFilteredComps(includeOffMeta = false) {
   let list = state.comps.filter(c => includeOffMeta ? !!c.isOffMeta : !c.isOffMeta);
 
   if (!includeOffMeta) {
-    if (f.tier !== 'Mọi bậc') list = list.filter(c => c.tier === f.tier);
+    if (f.rank !== 'Mọi rank') {
+      list = list.filter(c => {
+        if (Array.isArray(c.ranks) && c.ranks.length > 0) {
+          return c.ranks.includes(f.rank);
+        }
+        const t = getCompTier(c);
+        if (f.rank === 'Thách Đấu' || f.rank === 'Đại Cao Thủ+') return t === 'S+' || t === 'S';
+        if (f.rank === 'Cao Thủ+' || f.rank === 'Kim Cương+') return t === 'S+' || t === 'S' || t === 'A';
+        if (f.rank === 'Lục Bảo+' || f.rank === 'Bạch Kim+') return t !== 'D';
+        return true; // Vàng+, Bạc+, Đồng+ show all meta comps
+      });
+    }
+    if (f.tier !== 'Mọi bậc') list = list.filter(c => getCompTier(c) === f.tier);
     if (f.playstyle !== 'Mọi cách chơi') list = list.filter(c => c.playstyle === f.playstyle);
     if (f.trait !== 'Tộc/Hệ') {
-      list = list.filter(c => (c.traits || []).some(t => t.toLowerCase().startsWith(f.trait.toLowerCase())));
+      list = list.filter(c => (c.traits || []).some(t => cleanDisplayName(t).toLowerCase().startsWith(f.trait.toLowerCase())));
     }
   }
 
@@ -2752,7 +2769,7 @@ function attachViewListeners() {
   const fRegion = document.getElementById('filterRegion');
   if (fRegion) fRegion.addEventListener('change', e => { state.filters.region = e.target.value; showToast(`Đã chuyển máy chủ: ${e.target.value}`); renderApp(); });
   const fRank = document.getElementById('filterRank');
-  if (fRank) fRank.addEventListener('change', e => { state.filters.rank = e.target.value; showToast(`Đã lọc bậc rank: ${e.target.value}`); });
+  if (fRank) fRank.addEventListener('change', e => { state.filters.rank = e.target.value; showToast(`Đã lọc bậc rank: ${e.target.value}`); renderApp(); });
   const fTier = document.getElementById('filterTier');
   if (fTier) fTier.addEventListener('change', e => { state.filters.tier = e.target.value; renderApp(); });
   const fPlay = document.getElementById('filterPlaystyle');

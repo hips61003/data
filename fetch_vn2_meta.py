@@ -47,23 +47,40 @@ def riot_get(url: str):
     return None
 
 
+RANK_LABELS = {
+    "CHALLENGER": "Thách Đấu",
+    "GRANDMASTER": "Đại Cao Thủ+",
+    "MASTER": "Cao Thủ+",
+    "DIAMOND": "Kim Cương+",
+    "EMERALD": "Lục Bảo+",
+    "PLATINUM": "Bạch Kim+",
+    "GOLD": "Vàng+",
+    "SILVER": "Bạc+",
+    "BRONZE": "Đồng+",
+}
+
 def fetch_high_elo_entries():
+    collected = []
     for tier in ("challenger", "grandmaster", "master"):
         res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/{tier}")
         entries = res.get("entries", []) if isinstance(res, dict) else []
         if entries:
             print(f"Found {len(entries)} players in VN2 {tier.upper()}.")
-            return entries
+            for e in sorted(entries, key=lambda x: x.get("leaguePoints", 0), reverse=True)[:8]:
+                e["_rankLabel"] = RANK_LABELS[tier.upper()]
+                collected.append(e)
         time.sleep(0.15)
 
-    for tier in ("DIAMOND", "EMERALD", "PLATINUM"):
+    for tier in ("DIAMOND", "EMERALD", "PLATINUM", "GOLD", "SILVER", "BRONZE"):
         res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/entries/{tier}/I?page=1")
         if isinstance(res, list) and len(res) > 0:
             print(f"Found {len(res)} players in VN2 {tier} I.")
-            return res
+            for e in sorted(res, key=lambda x: x.get("leaguePoints", 0), reverse=True)[:4]:
+                e["_rankLabel"] = RANK_LABELS[tier]
+                collected.append(e)
         time.sleep(0.15)
 
-    return []
+    return collected
 
 
 def parse_patch(info: dict) -> str:
@@ -79,9 +96,13 @@ def parse_patch(info: dict) -> str:
 
 def clean_name(raw_id: str) -> str:
     name = raw_id
-    for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_Augment_", "TFT_"):
-        if name.startswith(prefix):
-            name = name[len(prefix):]
+    changed = True
+    while changed:
+        changed = False
+        for prefix in ("TFT19_Item_", "TFT19_", "TFT18_", "DA_Item_", "DA_Augment_", "DA_", "TFT_Item_", "TFT_Augment_", "TFT_"):
+            if name.startswith(prefix):
+                name = name[len(prefix):]
+                changed = True
     return name.replace("_", " ").strip()
 
 
@@ -113,12 +134,13 @@ def main():
         print("Could not fetch any VN2 ranked players.", file=sys.stderr)
         sys.exit(1)
 
-    entries = sorted(raw_entries, key=lambda x: x.get("leaguePoints", 0), reverse=True)[:MAX_PLAYERS]
-    match_ids = set()
+    entries = raw_entries[:MAX_PLAYERS]
+    match_ranks = defaultdict(set)
 
-    print(f"2/4 Collecting match IDs for top {len(entries)} VN2 players...")
+    print(f"2/4 Collecting match IDs for {len(entries)} VN2 players across ranks...")
     for entry in entries:
         puuid = entry.get("puuid")
+        rlabel = entry.get("_rankLabel", "Đồng+")
         if not puuid:
             summ_id = entry.get("summonerId")
             if summ_id:
@@ -130,8 +152,10 @@ def main():
 
         ids = riot_get(f"{REGIONAL_HOST}/tft/match/v1/matches/by-puuid/{puuid}/ids?count={MATCHES_PER_PLAYER}")
         if ids:
-            match_ids.update(ids)
+            for mid in ids:
+                match_ranks[mid].add(rlabel)
         time.sleep(0.2)
+    match_ids = set(match_ranks.keys())
 
     print(f"3/4 Fetching {len(match_ids)} unique matches...")
     clusters = defaultdict(lambda: {
@@ -141,6 +165,7 @@ def main():
         "unit_stars": defaultdict(list),
         "unit_items": defaultdict(Counter),
         "augments": Counter(),
+        "ranks": set(),
         "levels": [],
     })
     total_boards = 0
@@ -169,6 +194,7 @@ def main():
             c = clusters[sig]
             c["placements"].append(p.get("placement", 4))
             c["levels"].append(p.get("level", 8))
+            c["ranks"].update(match_ranks.get(mid, {"Đồng+"}))
             for aug in p.get("augments", []):
                 c["augments"][clean_name(aug)] += 1
             for t in traits:
@@ -218,6 +244,7 @@ def main():
             "name": sig,
             "patch": detected_patch,
             "tier": assign_tier(avg, pick),
+            "ranks": sorted(list(data["ranks"])),
             "playstyle": playstyle,
             "difficulty": "Khó" if playstyle == "Fast 9" else "Trung bình",
             "gold": 96 if playstyle == "Fast 9" else 84,
