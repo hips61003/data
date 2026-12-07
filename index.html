@@ -733,9 +733,11 @@ function renderItemBadge(itemName, size = 'sm') {
   }
 
   if (mtftComUrl) {
+    const rawSlug = String(itemName || '').replace(/^(TFT\d*|DA|Item)[\s_]+/gi, '').replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+    const fb2Url = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft_item_${rawSlug}.png`;
     return `
       <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-[#0a0e16] ring-1 ring-white/25 overflow-hidden shrink-0 shadow-md" style="background:${m.grad};color:${m.border};">
-        <img src="${mtftComUrl}" data-fb="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
+        <img src="${mtftComUrl}" data-fb1="${fb2Url}" data-fb2="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'&&this.dataset.fb2){this.dataset.t='2';this.src=this.dataset.fb2;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
         <span class="hidden w-full h-full items-center justify-center">${m.svg}</span>
         <span class="tooltip-box">${escapeHtml(label)}</span>
       </span>
