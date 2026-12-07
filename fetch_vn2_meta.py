@@ -45,6 +45,27 @@ def riot_get(url: str):
     return None
 
 
+def fetch_high_elo_entries():
+    # Try apex tiers first (dict with "entries" list)
+    for tier in ("challenger", "grandmaster", "master"):
+        res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/{tier}")
+        entries = res.get("entries", []) if isinstance(res, dict) else []
+        if entries:
+            print(f"Found {len(entries)} players in VN2 {tier.upper()}.")
+            return entries
+        time.sleep(0.15)
+
+    # Early-season fallback: Diamond / Emerald / Platinum I (returns a list directly)
+    for tier in ("DIAMOND", "EMERALD", "PLATINUM"):
+        res = riot_get(f"{PLATFORM_HOST}/tft/league/v1/entries/{tier}/I?page=1")
+        if isinstance(res, list) and len(res) > 0:
+            print(f"Found {len(res)} players in VN2 {tier} I.")
+            return res
+        time.sleep(0.15)
+
+    return []
+
+
 def clean_name(raw_id: str) -> str:
     name = raw_id
     for prefix in ("TFT19_", "TFT18_", "TFT_Item_", "TFT_"):
@@ -75,17 +96,13 @@ def main():
     if not API_KEY.startswith("RGAPI-"):
         print(f"Warning: RIOT_API_KEY does not start with 'RGAPI-' (len={len(API_KEY)}).")
 
-    print("1/4 Fetching VN2 Challenger / Grandmaster / Master ladder...")
-    ladder = (
-        riot_get(f"{PLATFORM_HOST}/tft/league/v1/challenger")
-        or riot_get(f"{PLATFORM_HOST}/tft/league/v1/grandmaster")
-        or riot_get(f"{PLATFORM_HOST}/tft/league/v1/master")
-    )
-    if not ladder or not ladder.get("entries"):
-        print("Could not fetch VN2 high-elo ladder.", file=sys.stderr)
+    print("1/4 Fetching highest populated VN2 ranked ladder...")
+    raw_entries = fetch_high_elo_entries()
+    if not raw_entries:
+        print("Could not fetch any VN2 ranked players.", file=sys.stderr)
         sys.exit(1)
 
-    entries = sorted(ladder["entries"], key=lambda x: x.get("leaguePoints", 0), reverse=True)[:MAX_PLAYERS]
+    entries = sorted(raw_entries, key=lambda x: x.get("leaguePoints", 0), reverse=True)[:MAX_PLAYERS]
     match_ids = set()
 
     print(f"2/4 Collecting match IDs for top {len(entries)} VN2 players...")
