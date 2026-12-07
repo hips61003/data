@@ -22,7 +22,7 @@ jobs:
       - name: Fetch VN2 Meta from Riot API
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
-        run: python3 scripts/fetch_vn2_meta.py
+        run: python3 fetch_vn2_meta.py
 
       - name: Commit and push comps.json
         run: |
