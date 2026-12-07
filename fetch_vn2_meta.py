@@ -26,7 +26,7 @@ MATCHES_PER_PLAYER = int(os.environ.get("MATCHES_PER_PLAYER", "5"))
 MAX_NEW_MATCHES_PER_RUN = int(os.environ.get("MAX_NEW_MATCHES_PER_RUN", "90"))
 ROLLING_HOURS = int(os.environ.get("ROLLING_HOURS", "72"))
 MIN_COMP_SAMPLES = int(os.environ.get("MIN_COMP_SAMPLES", "5"))
-JACCARD_THRESHOLD = 0.48
+JACCARD_THRESHOLD = 0.55
 
 HISTORY_PATH = os.environ.get("HISTORY_PATH", "history_matches.json")
 OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "comps.json")
@@ -276,9 +276,10 @@ def main():
     # Build final MetaTFT-style comps
     comps_out = []
     used_names = set()
+    adaptive_min = 3 if total_boards < 1500 else MIN_COMP_SAMPLES
     for cl in sorted(clusters, key=lambda x: len(x["boards"]), reverse=True):
         n = len(cl["boards"])
-        if n < MIN_COMP_SAMPLES:
+        if n < adaptive_min:
             continue
 
         placements = [b["pl"] for b in cl["boards"]]
@@ -460,13 +461,13 @@ def main():
         "patch": detected_patch,
         "updatedAt": updated_str,
         "totalBoards": total_boards,
-        "comps": comps_out[:25],
+        "comps": comps_out[:45],
         "items": items_out[:60],
         "augments": augs_out[:60],
     }
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Saved {len(comps_out[:25])} clustered comps from {total_boards} boards to {OUTPUT_PATH}")
+    print(f"Saved {len(comps_out[:45])} clustered comps from {total_boards} boards to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
