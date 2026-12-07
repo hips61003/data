@@ -1,6 +1,6 @@
 {
   "patch": "19.1",
-  "updatedAt": "19:57 07/12",
+  "updatedAt": "19:59 07/12",
   "totalBoards": 818,
   "comps": [
     {
@@ -163,7 +163,7 @@
       ],
       "tips": "Tổng hợp tự động từ 7 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-renegade19-aurora19",
@@ -326,7 +326,7 @@
       ],
       "tips": "Tổng hợp tự động từ 11 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-virtuosos19-jhin19",
@@ -490,7 +490,7 @@
       ],
       "tips": "Tổng hợp tự động từ 43 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-trickshot19-vayne19-draven19",
@@ -652,7 +652,7 @@
       ],
       "tips": "Tổng hợp tự động từ 7 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-edm19-zeri19",
@@ -1138,7 +1138,7 @@
       ],
       "tips": "Tổng hợp tự động từ 10 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-trickshot19-draven19",
@@ -1793,7 +1793,7 @@
       ],
       "tips": "Tổng hợp tự động từ 37 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-juggernaut19-vayne19",
@@ -2119,7 +2119,7 @@
       ],
       "tips": "Tổng hợp tự động từ 8 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-kda19-gragas19",
@@ -2447,7 +2447,7 @@
       ],
       "tips": "Tổng hợp tự động từ 27 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-glitterbomb19-kobuko19",
@@ -2775,7 +2775,7 @@
       ],
       "tips": "Tổng hợp tự động từ 20 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-truedamage19-senna19-akali-truedamage19",
@@ -3101,7 +3101,7 @@
       ],
       "tips": "Tổng hợp tự động từ 21 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down"
+      "trend": ""
     },
     {
       "id": "vn-swiftstriker19-kayle19",
@@ -3592,7 +3592,7 @@
       ],
       "tips": "Tổng hợp tự động từ 17 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down"
+      "trend": ""
     },
     {
       "id": "vn-oceansong19-graves19-zac19",
