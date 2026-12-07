@@ -574,18 +574,27 @@ const TRAIT_SLUG = {
 const TRAIT_EN_TO_VI = {
   'Virtuosos': 'Cổ Điển',
   'Slayer': 'Đồ Tể',
+  'Edgelord': 'Đồ Tể',
+  'Executioner': 'Đồ Tể',
   'Guardian': 'Vệ Sĩ',
+  'Sentinel': 'Vệ Sĩ',
   'Bruiser': 'Dũng Sĩ',
   'Lead': 'Hát Chính',
+  'Superfan': 'Hát Chính',
   'Mage': 'Pháp Sư',
+  'Spellweaver': 'Pháp Sư',
   'Rapidfire': 'Tốc Kích',
   'Manager': 'Quản Lý',
   'Prodigy': 'Phi Thường',
   'Ancient': 'Cổ Phong',
   'Outlaw': 'Ngoại Đạo',
   'Marksman': 'Xạ Thuật Sư',
+  'Trickshot': 'Xạ Thuật Sư',
   'Choreographer': 'Biên Đạo',
+  'CrowdDiver': 'Biên Đạo',
   'Demonvision': 'Rock',
+  'GlitterBomb': 'Hyperpop',
+  'BigShot': 'Hitmaker',
   'KDA': 'K/DA',
   'TrueDamage': 'True Damage',
   'IonicSpark': 'Ionic Spark',
@@ -616,7 +625,9 @@ function cleanDisplayName(raw) {
     .replace(/\bTFT\d*[_\s]+/gi, '')
     .replace(/\bItem[_\s]+/gi, '')
     .replace(/UniqueTrait/gi, '')
-    .replace(/KDA19\b/gi, '')
+    .replace(/([a-z])KDA19\b/g, '$1')
+    .replace(/([a-z])Indie19\b/g, '$1')
+    .replace(/([a-z])TrueDamage19\b/g, '$1')
     .replace(/19\b/g, '')
     .replace(/^19[_\s]+/, '')
     .replace(/[_]+/g, ' ')
@@ -630,9 +641,8 @@ function cleanDisplayName(raw) {
 
 function getChampIconUrl(name) {
   const raw = String(name || '').trim();
-  if (/^DA[_\s]/i.test(raw)) {
-    const fileSlug = raw.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^da_/, 'da_').replace(/_+/g, '_').replace(/_$/, '');
-    const compact = raw.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9]/g, '');
+  const compact = raw.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9]/g, '');
+  if (compact.endsWith('19')) {
     return `https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_${compact}.png`;
   }
   const slug = getMetaTftComChampSlug(raw);
@@ -640,7 +650,7 @@ function getChampIconUrl(name) {
 }
 
 function getChampFallbackUrl(name) {
-  const clean = cleanDisplayName(name);
+  const clean = cleanDisplayName(name).replace(/(KDA|Indie|TrueDamage|Pop)$/i, '').trim();
   const key = CHAMP_DDRAGON_KEY[name] || CHAMP_DDRAGON_KEY[clean] || clean.replace(/[^a-zA-Z]/g, '');
   if (!key) return '';
   return `https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VER}/img/champion/${key}.png`;
@@ -756,9 +766,10 @@ function renderTraitPill(traitStr, compact = false) {
   const count = match ? parseInt(match[2], 10) : 1;
   const tierClass = count >= 7 ? 'trait-prismatic' : count >= 4 ? 'trait-gold' : count >= 3 ? 'trait-silver' : 'trait-bronze';
   const slug = TRAIT_SLUG[name] || TRAIT_SLUG[rawName];
-  const rawComSlug = /^DA[_\s]/i.test(rawName)
-    ? rawName.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9_]/g, '').replace(/\s+/g, '_')
-    : (slug ? slug.replace(/-/g, '') + '19' : '');
+  const rawCompact = rawName.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9]/g, '');
+  const rawComSlug = rawCompact.endsWith('19')
+    ? rawCompact
+    : (slug ? slug.replace(/-/g, '') + '19' : (rawCompact ? rawCompact + '19' : ''));
   const kebabSlug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const fbSlug = `https://metatft.cc/tft/set19/traits/${kebabSlug}.svg`;
   const traitFallbackSvg = `<svg viewBox="0 0 24 24" class="w-2.5 h-2.5 text-slate-950/90" fill="currentColor"><polygon points="12 2 15.5 8.5 22 12 15.5 15.5 12 22 8.5 15.5 2 12 8.5 8.5"/></svg>`;
