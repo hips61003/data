@@ -1,2709 +1,2259 @@
 {
   "patch": "19.1",
-  "updatedAt": "07/12",
+  "updatedAt": "18:30 07/12",
   "comps": [
     {
-      "id": "s19-ionic-gwen-zeri",
-      "name": "Ionic Spark Gwen Zeri",
+      "id": "vn2-da-glitterbomb19-da-teemo19",
+      "name": "DA GlitterBomb19 DA Teemo19",
+      "patch": "19.1",
       "tier": "S+",
-      "recommended": true,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 105,
-      "splashChamp": "Zeri",
-      "stats": {
-        "avg": 4.54,
-        "pick": 0.2,
-        "win": 14.3,
-        "top4": 50
-      },
-      "traits": [
-        "EDM 2",
-        "Ionic Spark 3",
-        "Dũng Sĩ 2",
-        "Hát Chính 2",
-        "Pháp Sư 2",
-        "Tốc Kích 2",
-        "Vệ Sĩ 2",
-        "Heartsteel 1",
-        "R&B 1",
-        "Disco 1",
-        "Du Dương 1",
-        "Goth 1"
-      ],
-      "core": [
-        {
-          "name": "Zeri",
-          "stars": 2,
-          "items": [
-            "Vô Cực Kiếm",
-            "Ngọn Giáo Shojin",
-            "Cuồng Đao Guinsoo"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 96
-        },
-        {
-          "name": "Gwen",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Găng Bảo Thạch",
-            "Bàn Tay Công Lý",
-            "Áo Choàng Bóng Tối"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 92
-        },
-        {
-          "name": "Vi",
-          "stars": 2,
-          "items": [
-            "Huyết Kiếm",
-            "Quyền Năng Khổng Lồ",
-            "Móng Vuốt Sterak"
-          ],
-          "row": 0,
-          "col": 2,
-          "rate": 89
-        },
-        {
-          "name": "Shyvana",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 85
-        }
-      ],
-      "flex": [
-        {
-          "name": "Nunu & Willump",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 64
-        },
-        {
-          "name": "Mel",
-          "stars": 2,
-          "row": 3,
-          "col": 0,
-          "rate": 58
-        },
-        {
-          "name": "K'Sante",
-          "stars": 2,
-          "row": 0,
-          "col": 5,
-          "rate": 54
-        },
-        {
-          "name": "Annie",
-          "stars": 2,
-          "row": 2,
-          "col": 6,
-          "rate": 48
-        },
-        {
-          "name": "Jax",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 42
-        }
-      ],
-      "carousel": [
-        "Kiếm B.F",
-        "Găng Đấu Tập",
-        "Cung Gỗ"
-      ],
-      "augments": [
-        "Lõi Kinh Tế lên cấp 9",
-        "Huy Hiệu Ionic Spark",
-        "Khảm Bảo Thạch"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Lên cấp sớm giữ chuỗi thắng"
-        },
-        {
-          "stage": "2-5",
-          "lvl": 5,
-          "gold": "20+ vàng",
-          "hp": "82+ máu",
-          "note": "Giữ form Ionic Spark / Vệ Sĩ"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "40+ vàng",
-          "hp": "72+ máu",
-          "note": "Tích 50 vàng, không roll sâu"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "55+ máu",
-          "note": "Ổn định khung Zeri + Shyvana"
-        },
-        {
-          "stage": "5-1",
-          "lvl": 9,
-          "gold": "Roll hết",
-          "hp": "40+ máu",
-          "note": "Hoàn thiện Gwen 2★ + Mel 2★"
-        }
-      ],
-      "tips": "Ưu tiên ghép đồ sớm cho Zeri để giữ máu lên cấp 9. Gwen cần mở khóa và đặt ở hàng trên cạnh Shyvana để né sát thương tập trung."
-    },
-    {
-      "id": "s19-pentakill19-demonvision19-kayle19",
-      "name": "Pentakill Rock Kayle",
-      "tier": "S+",
-      "recommended": false,
-      "trend": "↑",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 93,
-      "splashChamp": "Kayle",
-      "stats": {
-        "avg": 3.65,
-        "pick": 2.5,
-        "win": 24.8,
-        "top4": 66.3
-      },
-      "statsVN2": {
-        "avg": 3.28,
-        "pick": 3.6,
-        "win": 27.8,
-        "top4": 72.4
-      },
-      "traits": [
-        "Jazz 3",
-        "Pentakill 3",
-        "Rock 3",
-        "Dũng Sĩ 2",
-        "Đồ Tể 2",
-        "Hát Chính 2",
-        "Pháp Sư 2",
-        "Tốc Kích 2",
-        "R&B 1"
-      ],
-      "core": [
-        {
-          "name": "Kayle",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Găng Bảo Thạch",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 0,
-          "rate": 96
-        },
-        {
-          "name": "Smeech",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 67
-        },
-        {
-          "name": "Mel",
-          "stars": 2,
-          "items": [
-            "Quỷ Thư Morello",
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô"
-          ],
-          "row": 3,
-          "col": 2,
-          "rate": 96
-        },
-        {
-          "name": "Yorick",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 84
-        }
-      ],
-      "flex": [
-        {
-          "name": "Olaf",
-          "stars": 2,
-          "row": 0,
-          "col": 0,
-          "rate": 78
-        },
-        {
-          "name": "Camille",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 50
-        },
-        {
-          "name": "Galio",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 96
-        },
-        {
-          "name": "Swain",
-          "stars": 2,
-          "row": 0,
-          "col": 5,
-          "rate": 37
-        },
-        {
-          "name": "Bard",
-          "stars": 2,
-          "row": 3,
-          "col": 1,
-          "rate": 45
-        }
-      ],
-      "levelBoards": {
-        "4": [
-          "Olaf",
-          "Bard",
-          "Galio",
-          "Camille"
-        ],
-        "5": [
-          "Olaf",
-          "Bard",
-          "Galio",
-          "Swain",
-          "Camille"
-        ],
-        "6": [
-          "Olaf",
-          "Bard",
-          "Kayle",
-          "Mel",
-          "Yorick",
-          "Camille"
-        ],
-        "7": [
-          "Olaf",
-          "Bard",
-          "Galio",
-          "Kayle",
-          "Mel",
-          "Yorick",
-          "Camille"
-        ],
-        "8": [
-          "Olaf",
-          "Bard",
-          "Galio",
-          "Kayle",
-          "Mel",
-          "Yorick",
-          "Camille",
-          "Smeech"
-        ],
-        "9": [
-          "Olaf",
-          "Bard",
-          "Galio",
-          "Swain",
-          "Kayle",
-          "Mel",
-          "Yorick",
-          "Camille",
-          "Smeech"
-        ]
-      },
-      "componentPriority": [
-        {
-          "name": "Găng Đấu Tập",
-          "count": 6
-        },
-        {
-          "name": "Gậy Quá Khổ",
-          "count": 3
-        },
-        {
-          "name": "Cung Gỗ",
-          "count": 3
-        },
-        {
-          "name": "Kiếm BF",
-          "count": 3
-        },
-        {
-          "name": "Nước Mắt Nữ Thần",
-          "count": 3
-        },
-        {
-          "name": "Giáp Lưới",
-          "count": 2
-        },
-        {
-          "name": "Đai Khổng Lồ",
-          "count": 2
-        },
-        {
-          "name": "Áo Choàng Bạc",
-          "count": 2
-        }
-      ],
-      "winConditions": [
-        {
-          "name": "Kayle",
-          "grade": "S",
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Găng Bảo Thạch",
-            "Chùy Đoản Côn"
-          ]
-        },
-        {
-          "name": "Yorick",
-          "grade": "A",
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ]
-        },
-        {
-          "name": "Mel",
-          "grade": "B",
-          "items": [
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô",
-            "Quỷ Thư Morello"
-          ]
-        },
-        {
-          "name": "Smeech",
-          "grade": "B",
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ]
-        }
-      ],
-      "carousel": [
-        "Găng Đấu Tập",
-        "Gậy Quá Khổ",
-        "Cung Gỗ"
-      ],
-      "augments": [
-        "Đầu Tư Kiên Nhẫn",
-        "Huy Hiệu Jazz",
-        "Tốc Độ Ánh Sáng"
-      ],
-      "leveling": [
-        {
-          "stage": "2-3",
-          "lvl": 4,
-          "gold": "10v+",
-          "hp": "92+ máu",
-          "note": "Lên cấp 4 giữ chuỗi với Olaf + Galio"
-        },
-        {
-          "stage": "3-1",
-          "lvl": 5,
-          "gold": "20v+",
-          "hp": "84+ máu",
-          "note": "Kẹp thêm Swain giữ máu giữa trận"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50v",
-          "hp": "74+ máu",
-          "note": "Tích 50 vàng, không roll sâu"
-        },
-        {
-          "stage": "3-5",
-          "lvl": 7,
-          "gold": "50v",
-          "hp": "64+ máu",
-          "note": "Đưa bộ khung Kayle + Mel + Yorick vào sân"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30v+",
-          "hp": "52+ máu",
-          "note": "Roll nhẹ giữ máu nếu thấp HP, sau đó lên cấp 9"
-        }
-      ],
-      "tips": "Bài Fast 9 mạnh nhất máy chủ VN2 (TB 3.28, Top 1 27.8%, Top 4 72.4%). Đặt Kayle góc trái hàng 4, Yorick và Smeech hàng 1."
-    },
-    {
-      "id": "s19-classical-jhin-vladimir",
-      "name": "Cổ Điển Jhin Vladimir",
-      "tier": "S+",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 102,
-      "splashChamp": "Jhin",
-      "stats": {
-        "avg": 3.85,
-        "pick": 7.6,
-        "win": 19.7,
-        "top4": 62.5
-      },
-      "statsVN2": {
-        "avg": 3.87,
-        "pick": 8.5,
-        "win": 16.8,
-        "top4": 62.6
-      },
-      "traits": [
-        "Cổ Điển 4",
-        "Jazz 3",
-        "Encore 2",
-        "Hát Chính 2",
-        "Pháp Sư 2",
-        "Vệ Sĩ 2",
-        "Heartsteel 1",
-        "R&B 1"
-      ],
-      "core": [
-        {
-          "name": "Jhin",
-          "stars": 2,
-          "items": [
-            "Kiếm Tử Thần",
-            "Vô Cực Kiếm",
-            "Cung Xanh"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 98
-        },
-        {
-          "name": "Smeech",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 89
-        },
-        {
-          "name": "Vladimir",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Mũ Thích Nghi",
-            "Quỷ Thư Morello",
-            "Trượng Hư Vô"
-          ],
-          "row": 1,
-          "col": 3,
-          "rate": 87
-        },
-        {
-          "name": "Thresh",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Vương Miện Hoàng Gia",
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 85
-        }
-      ],
-      "flex": [
-        {
-          "name": "Mel",
-          "stars": 2,
-          "row": 3,
-          "col": 0,
-          "rate": 67
-        },
-        {
-          "name": "Galio",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 61
-        },
-        {
-          "name": "K'Sante",
-          "stars": 2,
-          "row": 0,
-          "col": 4,
-          "rate": 58
-        },
-        {
-          "name": "Lucian",
-          "stars": 2,
-          "row": 3,
-          "col": 4,
-          "rate": 52
-        },
-        {
-          "name": "Nasus",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 45
-        }
-      ],
-      "carousel": [
-        "Kiếm B.F",
-        "Cung Gỗ",
-        "Nước Mắt Nữ Thần"
-      ],
-      "augments": [
-        "Huy Hiệu Cổ Điển",
-        "Khuyến Mãi Kinh Nghiệm",
-        "Độc Dược Sĩ"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Khởi đầu Cổ Điển / Encore giữ máu"
-        },
-        {
-          "stage": "2-5",
-          "lvl": 5,
-          "gold": "20+ vàng",
-          "hp": "82+ máu",
-          "note": "Ghép Kiếm Tử Thần hoặc Vô Cực sớm"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "72+ máu",
-          "note": "Lên cấp đều theo nhịp lobby"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "56+ máu",
-          "note": "Tìm Jhin 2★ và hoàn thiện hàng chắn"
-        },
-        {
-          "stage": "5-1",
-          "lvl": 9,
-          "gold": "Roll hết",
-          "hp": "40+ máu",
-          "note": "Mở khóa và nâng cấp Thresh + Vladimir + Smeech"
-        }
-      ],
-      "tips": "Đội hình được chọn nhiều nhất bậc S+ (7.6%). Đặt Jhin ở góc an toàn đối diện chủ lực địch, Thresh đứng giữa hút sát thương."
-    },
-    {
-      "id": "s19-prodigy19-malzahar19-leona19",
-      "name": "Phi Thường Malzahar Leona",
-      "tier": "S",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 7",
-      "difficulty": "Trung bình",
-      "gold": 144,
-      "splashChamp": "Malzahar",
-      "stats": {
-        "avg": 3.03,
-        "pick": 0.3,
-        "win": 28.9,
-        "top4": 73.7
-      },
-      "statsVN2": {
-        "avg": 3.21,
-        "pick": 0.4,
-        "win": 20.8,
-        "top4": 75.5
-      },
-      "traits": [
-        "Quản Lý 3",
-        "Phi Thường 4",
-        "K/DA 4",
-        "Dũng Sĩ 2",
-        "Heartsteel 1",
-        "Hãng Đĩa 1",
-        "Nhạc Sĩ 1",
-        "Quái Vật Solo 1"
-      ],
-      "core": [
-        {
-          "name": "Malzahar",
-          "stars": 3,
-          "items": [
-            "Găng Bảo Thạch",
-            "Mũ Phù Thủy Rabadon",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 87
-        },
-        {
-          "name": "Baron Nashor",
-          "stars": 2,
-          "unlock": true,
-          "slots": 2,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 82
-        },
-        {
-          "name": "Dr. Mundo",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 2,
-          "rate": 84
-        },
-        {
-          "name": "Alune",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Quỷ Thư Morello",
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô"
-          ],
-          "row": 3,
-          "col": 0,
-          "rate": 81
-        },
-        {
-          "name": "Ekko",
-          "stars": 3,
-          "items": [
-            "Mũ Thích Nghi",
-            "Vương Miện Hoàng Gia",
-            "Thú Tượng Thạch Giáp"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 87
-        },
-        {
-          "name": "Leona",
-          "stars": 2,
-          "items": [],
-          "row": 0,
-          "col": 1,
-          "rate": 80
-        },
-        {
-          "name": "Braum",
-          "stars": 3,
-          "items": [],
-          "row": 1,
-          "col": 2,
-          "rate": 80
-        }
-      ],
-      "flex": [
-        {
-          "name": "Neeko",
-          "stars": 2,
-          "row": 1,
-          "col": 5,
-          "rate": 56
-        }
-      ],
-      "carousel": [
-        "Gậy Quá Khổ",
-        "Găng Đấu Tập",
-        "Đai Khổng Lồ"
-      ],
-      "augments": [
-        "Vé Kim Cương / Lõi Roll",
-        "Huy Hiệu Phi Thường",
-        "Cầu Hồi Phục"
-      ],
-      "leveling": [
-        {
-          "stage": "2-3",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "88+ máu",
-          "note": "Lên cấp 4 sớm giữ nhịp kinh tế"
-        },
-        {
-          "stage": "2-7",
-          "lvl": 5,
-          "gold": "25+ vàng",
-          "hp": "76+ máu",
-          "note": "Tích lợi tức sau vòng quái"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "66+ máu",
-          "note": "Giữ 50 vàng chuẩn bị lên cấp 7"
-        },
-        {
-          "stage": "3-5",
-          "lvl": 7,
-          "gold": "Roll >50v",
-          "hp": "54+ máu",
-          "note": "Slow Roll >50v kiếm Malzahar 3★ & Ekko 3★"
-        }
-      ],
-      "tips": "Khi nào nên chơi: Ra sớm nhiều Malzahar và Ekko. Slow roll ở cấp 7 trên 50 vàng để dát vàng chủ lực, sau đó lên cấp 8–9 bổ sung Baron Nashor (chiếm 2 ô)."
-    },
-    {
-      "id": "s19-encore-heartsteel-ezreal",
-      "name": "Encore Heartsteel Ezreal",
-      "tier": "S",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 6",
-      "difficulty": "Dễ",
-      "gold": 99,
-      "splashChamp": "Ezreal",
-      "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
-      },
-      "traits": [
-        "Encore 4",
-        "Heartsteel 3",
-        "Cổ Điển 2",
-        "Hát Chính 2",
-        "Jazz 2",
-        "Vệ Sĩ 2"
-      ],
-      "core": [
-        {
-          "name": "Ezreal",
-          "stars": 3,
-          "items": [
-            "Bùa Xanh",
-            "Vô Cực Kiếm",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 95
-        },
-        {
-          "name": "Lucian",
-          "stars": 3,
-          "items": [
-            "Cung Xanh",
-            "Bùa Đỏ",
-            "Ngọn Giáo Shojin"
-          ],
-          "row": 3,
-          "col": 1,
-          "rate": 91
-        },
-        {
-          "name": "Nasus",
-          "stars": 3,
-          "items": [
-            "Vương Miện Hoàng Gia",
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 89
-        }
-      ],
-      "flex": [
-        {
-          "name": "Jhin",
-          "stars": 2,
-          "row": 3,
-          "col": 4,
-          "rate": 62
-        },
-        {
-          "name": "Yuumi",
-          "stars": 2,
-          "row": 2,
-          "col": 6,
-          "rate": 59
-        },
-        {
-          "name": "K'Sante",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 55
-        },
-        {
-          "name": "Galio",
-          "stars": 2,
-          "row": 0,
-          "col": 4,
-          "rate": 51
-        },
-        {
-          "name": "Sett",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 46
-        }
-      ],
-      "carousel": [
-        "Nước Mắt Nữ Thần",
-        "Kiếm B.F",
-        "Găng Đấu Tập"
-      ],
-      "augments": [
-        "Đêm Đầy Sao",
-        "Khu Giao Dịch",
-        "Huy Hiệu Encore"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Kích Heartsteel 3 sớm để tích hũ"
-        },
-        {
-          "stage": "2-5",
-          "lvl": 5,
-          "gold": "25+ vàng",
-          "hp": "80+ máu",
-          "note": "Bắt mọi Ezreal, Lucian, Nasus"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "Roll >50v",
-          "hp": "68+ máu",
-          "note": "Slow roll cấp 6 dát vàng bộ 3 chủ lực"
-        },
-        {
-          "stage": "4-5",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "55+ máu",
-          "note": "Lên cấp bổ sung Jhin & Encore 4"
-        }
-      ],
-      "tips": "Reroll cấp 6 rất dễ chơi và ổn định. Ưu tiên Bùa Xanh cho Ezreal để xả chiêu liên tục."
-    },
-    {
-      "id": "s19-slayer-viego-yasuo",
-      "name": "Đồ Tể Viego Yasuo",
-      "tier": "S",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 7",
-      "difficulty": "Dễ",
-      "gold": 114,
-      "splashChamp": "Viego",
-      "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
-      },
-      "traits": [
-        "Đồ Tể 6",
-        "Heartsteel 2",
-        "Emo 1"
-      ],
-      "core": [
-        {
-          "name": "Briar",
-          "stars": 3,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 94
-        },
-        {
-          "name": "Amumu",
-          "stars": 3,
-          "items": [
-            "Giáp Vai Nguyệt Thần",
-            "Thú Tượng Thạch Giáp",
-            "Áo Choàng Lửa"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 90
-        },
-        {
-          "name": "Viego",
-          "stars": 3,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Vô Cực Kiếm"
-          ],
-          "row": 0,
-          "col": 2,
-          "rate": 92
-        },
-        {
-          "name": "Yasuo",
-          "stars": 2,
-          "unlock": true,
-          "items": [],
-          "row": 0,
-          "col": 5,
-          "rate": 82
-        }
-      ],
-      "flex": [
-        {
-          "name": "Yone",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 66
-        },
-        {
-          "name": "Camille",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 58
-        },
-        {
-          "name": "Kayn",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 52
-        }
-      ],
-      "carousel": [
-        "Kiếm B.F",
-        "Găng Đấu Tập",
-        "Áo Choàng Bạc"
-      ],
-      "augments": [
-        "Huy Hiệu Đồ Tể",
-        "Khổng Lồ Hóa",
-        "Cầu Hồi Phục"
-      ],
-      "leveling": [
-        {
-          "stage": "2-3",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "88+ máu",
-          "note": "Khởi đầu Đồ Tể / Heartsteel"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "70+ máu",
-          "note": "Giữ máu với Amumu + Briar 2★"
-        },
-        {
-          "stage": "3-5",
-          "lvl": 7,
-          "gold": "Roll >50v",
-          "hp": "58+ máu",
-          "note": "Slow roll cấp 7 tìm Viego, Briar, Amumu 3★"
-        }
-      ],
-      "tips": "Đội hình 6 Đồ Tể hồi phục mạnh ở tuyến trước. Áo Choàng Bóng Tối giúp Viego cắt aggro và quét sạch hàng sau."
-    },
-    {
-      "id": "s19-rapidfire-jazz-zeri",
-      "name": "Tốc Kích Jazz Zeri",
-      "tier": "S",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 102,
-      "splashChamp": "Zeri",
-      "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
-      },
-      "traits": [
-        "EDM 2",
-        "Tốc Kích 3",
-        "K/DA 4",
-        "Dũng Sĩ 2",
-        "Hát Chính 2",
-        "Jazz 2",
-        "Quản Lý 2",
-        "Vệ Sĩ 2",
-        "Disco 1",
-        "Goth 1",
-        "Hãng Đĩa 1"
-      ],
-      "core": [
-        {
-          "name": "Zeri",
-          "stars": 2,
-          "items": [
-            "Vô Cực Kiếm",
-            "Ngọn Giáo Shojin",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 95
-        },
-        {
-          "name": "Dr. Mundo",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 91
-        },
-        {
-          "name": "Vi",
-          "stars": 2,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 87
-        },
-        {
-          "name": "Nunu & Willump",
-          "stars": 2,
-          "items": [
-            "Quỷ Thư Morello"
-          ],
-          "row": 0,
-          "col": 2,
-          "rate": 82
-        }
-      ],
-      "flex": [
-        {
-          "name": "Leona",
-          "stars": 2,
-          "row": 0,
-          "col": 5,
-          "rate": 62
-        },
-        {
-          "name": "Bard",
-          "stars": 2,
-          "row": 3,
-          "col": 1,
-          "rate": 60
-        },
-        {
-          "name": "Galio",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 55
-        },
-        {
-          "name": "Jax",
-          "stars": 2,
-          "row": 1,
-          "col": 3,
-          "rate": 48
-        },
-        {
-          "name": "Gragas",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 44
-        }
-      ],
-      "carousel": [
-        "Kiếm B.F",
-        "Găng Đấu Tập",
-        "Đai Khổng Lồ"
-      ],
-      "augments": [
-        "Huy Hiệu Jazz",
-        "Lõi Kinh Tế",
-        "Sức Mạnh Đoàn Kết"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Kích nhiều tộc/hệ nhỏ lấy lợi thế đầu trận"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "72+ máu",
-          "note": "Giữ máu lên cấp 8–9"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "56+ máu",
-          "note": "Hoàn thiện Zeri 2★ + Dr. Mundo 2★"
-        }
-      ],
-      "tips": "Tận dụng Jazz 2 cùng rất nhiều mốc tộc/hệ kích hoạt để cộng tối đa Máu và Khuếch đại sát thương."
-    },
-    {
-      "id": "s19-ionic-jinx-aurora",
-      "name": "Ionic Spark Jinx Aurora",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 96,
-      "splashChamp": "Jinx",
-      "stats": {
-        "avg": 3.9,
-        "pick": 0.7,
-        "win": 18.8,
-        "top4": 63.7
-      },
-      "traits": [
-        "Ionic Spark 7",
-        "Hát Chính 2",
-        "Hitmaker 2",
-        "Vệ Sĩ 2",
-        "8-Bit 1",
-        "Du Dương 1"
-      ],
-      "core": [
-        {
-          "name": "Jinx",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Vô Cực Kiếm",
-            "Cung Xanh"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 95
-        },
-        {
-          "name": "Gwen",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Găng Bảo Thạch"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 89
-        },
-        {
-          "name": "Shyvana",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 88
-        },
-        {
-          "name": "Aurora",
-          "stars": 2,
-          "items": [],
-          "row": 3,
-          "col": 0,
-          "rate": 83
-        }
-      ],
-      "flex": [
-        {
-          "name": "Miss Fortune",
-          "stars": 2,
-          "row": 3,
-          "col": 4,
-          "rate": 64
-        },
-        {
-          "name": "Leona",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 59
-        },
-        {
-          "name": "Tibbers",
-          "stars": 2,
-          "unlock": true,
-          "row": 0,
-          "col": 5,
-          "rate": 54
-        },
-        {
-          "name": "Annie",
-          "stars": 2,
-          "row": 2,
-          "col": 6,
-          "rate": 50
-        },
-        {
-          "name": "Elise",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 45
-        }
-      ],
-      "carousel": [
-        "Cung Gỗ",
-        "Kiếm B.F",
-        "Găng Đấu Tập"
-      ],
-      "augments": [
-        "Huy Hiệu Ionic Spark",
-        "Vương Miện Ionic Spark",
-        "Lõi Kinh Tế"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Đánh chuỗi với Ionic Spark đầu trận"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "58+ máu",
-          "note": "Roll ổn định Shyvana 2★ + Aurora"
-        },
-        {
-          "stage": "5-1",
-          "lvl": 9,
-          "gold": "Roll hết",
-          "hp": "42+ máu",
-          "note": "Kích Ionic Spark 7 với Jinx & Gwen"
-        }
-      ],
-      "tips": "Sức mạnh bùng nổ ở mốc Ionic Spark 7. Bảo kê Jinx góc phải để tích số Cuồng Đao."
-    },
-    {
-      "id": "s19-rock-vayne-locke",
-      "name": "Rock Vayne Locke",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 8",
-      "difficulty": "Khó",
-      "gold": 72,
-      "splashChamp": "Vayne",
-      "stats": {
-        "avg": 3.95,
-        "pick": 1.6,
-        "win": 14.1,
-        "top4": 62.3
-      },
-      "traits": [
-        "Rock 7",
-        "Pentakill 3",
-        "Dũng Sĩ 2",
-        "Xạ Thuật Sư 2"
-      ],
-      "core": [
-        {
-          "name": "Vayne",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Thịnh Nộ Thủy Quái",
-            "Cung Xanh"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 95
-        },
-        {
-          "name": "Pyke",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Vô Cực Kiếm"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 88
-        },
-        {
-          "name": "Yorick",
-          "stars": 2,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Áo Choàng Lửa",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 87
-        },
-        {
-          "name": "Gnar",
-          "stars": 2,
-          "items": [
-            "Ấn Rock"
-          ],
-          "row": 0,
-          "col": 2,
-          "rate": 82
-        },
-        {
-          "name": "Locke",
-          "stars": 2,
-          "items": [],
-          "row": 0,
-          "col": 4,
-          "rate": 81
-        }
-      ],
-      "flex": [
-        {
-          "name": "Swain",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 61
-        },
-        {
-          "name": "Camille",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 53
-        },
-        {
-          "name": "Olaf",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 48
-        }
-      ],
-      "carousel": [
-        "Cung Gỗ",
-        "Xẻng Vàng",
-        "Kiếm B.F"
-      ],
-      "augments": [
-        "Huy Hiệu Rock",
-        "Cung Thủ Thần Tốc",
-        "Lò Rèn Thần Thoại"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Tận dụng Ấn Rock sớm nếu có"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "72+ máu",
-          "note": "Đánh khung Rock + Pentakill"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "Roll hết",
-          "hp": "55+ máu",
-          "note": "Hoàn thiện Rock 7 với Vayne + Pyke + Yorick 2★"
-        }
-      ],
-      "tips": "Đội hình Fast 8 chi phí thấp (72 vàng) nhưng rất mạnh giữa trận khi kích mốc Rock 7."
-    },
-    {
-      "id": "s19-bruiser-beachpop-graves",
-      "name": "Dũng Sĩ Beach Pop Graves",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
       "playstyle": "Fast 8",
       "difficulty": "Trung bình",
-      "gold": 81,
-      "splashChamp": "Graves",
-      "stats": {
-        "avg": 4.12,
-        "pick": 6.6,
-        "win": 10.3,
-        "top4": 58.7
-      },
-      "traits": [
-        "Dũng Sĩ 4",
-        "Beach Pop 3",
-        "Pentakill 3",
-        "Rock 3",
-        "Ngoại Đạo 2",
-        "Tốc Kích 2"
-      ],
-      "core": [
-        {
-          "name": "Kayle",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Mũ Phù Thủy Rabadon",
-            "Bùa Đỏ"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 90
-        },
-        {
-          "name": "Pyke",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Chùy Đoản Côn"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 89
-        },
-        {
-          "name": "Graves",
-          "stars": 2,
-          "items": [
-            "Bàn Tay Công Lý",
-            "Cung Xanh",
-            "Chùy Đoản Côn"
-          ],
-          "row": 1,
-          "col": 4,
-          "rate": 93
-        },
-        {
-          "name": "Zac",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 88
-        }
-      ],
-      "flex": [
-        {
-          "name": "Locke",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 62
-        },
-        {
-          "name": "Yorick",
-          "stars": 2,
-          "row": 0,
-          "col": 4,
-          "rate": 60
-        },
-        {
-          "name": "Olaf",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 51
-        },
-        {
-          "name": "Taric",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 46
-        }
-      ],
-      "carousel": [
-        "Găng Đấu Tập",
-        "Cung Gỗ",
-        "Đai Khổng Lồ"
-      ],
-      "augments": [
-        "Huy Hiệu Dũng Sĩ",
-        "Đòn Đánh Lan",
-        "Cầu Hồi Phục"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Đánh Dũng Sĩ + Beach Pop đầu trận"
-        },
-        {
-          "stage": "3-2",
-          "lvl": 6,
-          "gold": "50 vàng",
-          "hp": "74+ máu",
-          "note": "Giữ đồ đấu sĩ cho Graves"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "Roll ổn định",
-          "hp": "56+ máu",
-          "note": "Nâng Graves, Zac, Pyke lên 2★"
-        }
-      ],
-      "tips": "Tỉ lệ chọn cao (6.6%), dễ vào Top 4 ổn định nhờ hàng chắn Dũng Sĩ 4 dày máu."
-    },
-    {
-      "id": "s19-hyperpop-kobuko",
-      "name": "Hyperpop Kobuko",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 5",
-      "difficulty": "Trung bình",
-      "gold": 90,
-      "splashChamp": "Ziggs",
-      "stats": {
-        "avg": 4.14,
-        "pick": 5.1,
-        "win": 21.5,
-        "top4": 56.1
-      },
-      "statsVN2": {
-        "avg": 3.98,
-        "pick": 4.3,
-        "win": 21.5,
-        "top4": 58.1
-      },
-      "tierVN2": "S",
-      "traits": [
-        "Hyperpop 5",
-        "Biên Đạo 2",
-        "Hát Chính 2",
-        "Pháp Sư 2",
-        "Khuấy Động 1",
-        "Synthwave 1"
-      ],
-      "core": [
-        {
-          "name": "Ziggs",
-          "stars": 3,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Găng Bảo Thạch",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 96
-        },
-        {
-          "name": "Teemo",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Quỷ Thư Morello",
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô"
-          ],
-          "row": 3,
-          "col": 0,
-          "rate": 87
-        },
-        {
-          "name": "Kobuko",
-          "stars": 3,
-          "unlock": true,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 94
-        },
-        {
-          "name": "Lulu",
-          "stars": 3,
-          "unlock": true,
-          "items": [],
-          "row": 3,
-          "col": 4,
-          "rate": 88
-        },
-        {
-          "name": "Tristana",
-          "stars": 3,
-          "unlock": true,
-          "items": [],
-          "row": 3,
-          "col": 2,
-          "rate": 85
-        }
-      ],
-      "flex": [
-        {
-          "name": "Garen",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 58
-        },
-        {
-          "name": "Swain",
-          "stars": 2,
-          "row": 0,
-          "col": 4,
-          "rate": 54
-        }
-      ],
-      "carousel": [
-        "Gậy Quá Khổ",
-        "Cung Gỗ",
-        "Đai Khổng Lồ"
-      ],
-      "augments": [
-        "Đêm Đầy Sao",
-        "Vé Kim Cương",
-        "Huy Hiệu Hyperpop"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "Không lên cấp",
-          "hp": "85+ máu",
-          "note": "Đánh chuỗi thua tích vàng cho vòng 3-1"
-        },
-        {
-          "stage": "3-1",
-          "lvl": 5,
-          "gold": "Roll >50v",
-          "hp": "72+ máu",
-          "note": "Slow roll cấp 5 dát vàng Ziggs, Kobuko, Lulu, Tristana"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 7,
-          "gold": "30+ vàng",
-          "hp": "58+ máu",
-          "note": "Bổ sung Teemo và hoàn thiện Hyperpop 5"
-        }
-      ],
-      "tips": "Tỉ lệ Top 1 ấn tượng (21.5%) nếu sớm dát vàng được dàn Hyperpop ở cấp 5."
-    },
-    {
-      "id": "s19-outlaw-bruiser-graves",
-      "name": "Ngoại Đạo Dũng Sĩ Graves",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 96,
-      "splashChamp": "Graves",
-      "stats": {
-        "avg": 4.15,
-        "pick": 1.8,
-        "win": 14.7,
-        "top4": 57.6
-      },
-      "traits": [
-        "Ngoại Đạo 5",
-        "Dũng Sĩ 4",
-        "Beach Pop 3"
-      ],
-      "core": [
-        {
-          "name": "Aurora",
-          "stars": 2,
-          "items": [
-            "Bùa Đỏ",
-            "Ngọn Giáo Shojin",
-            "Trượng Hư Vô"
-          ],
-          "row": 3,
-          "col": 0,
-          "rate": 90
-        },
-        {
-          "name": "Pyke",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Chùy Đoản Côn"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 91
-        },
-        {
-          "name": "Graves",
-          "stars": 2,
-          "items": [
-            "Bàn Tay Công Lý",
-            "Cung Xanh",
-            "Chùy Đoản Côn"
-          ],
-          "row": 1,
-          "col": 4,
-          "rate": 93
-        },
-        {
-          "name": "Zac",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 89
-        }
-      ],
-      "flex": [
-        {
-          "name": "Vi",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 64
-        },
-        {
-          "name": "Yorick",
-          "stars": 2,
-          "row": 0,
-          "col": 4,
-          "rate": 60
-        },
-        {
-          "name": "Evelynn",
-          "stars": 2,
-          "unlock": true,
-          "row": 1,
-          "col": 5,
-          "rate": 53
-        },
-        {
-          "name": "Qiyana",
-          "stars": 2,
-          "row": 1,
-          "col": 1,
-          "rate": 49
-        },
-        {
-          "name": "Taric",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 45
-        }
-      ],
-      "carousel": [
-        "Găng Đấu Tập",
-        "Kiếm B.F",
-        "Nước Mắt Nữ Thần"
-      ],
-      "augments": [
-        "Huy Hiệu Ngoại Đạo",
-        "Lõi Kinh Tế",
-        "Hộp Pandora"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Giữ máu với Dũng Sĩ đầu trận"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "56+ máu",
-          "note": "Ổn định Graves + Zac 2★"
-        },
-        {
-          "stage": "5-1",
-          "lvl": 9,
-          "gold": "Roll hết",
-          "hp": "40+ máu",
-          "note": "Hoàn thiện Ngoại Đạo 5 + Aurora 2★"
-        }
-      ],
-      "tips": "Sát thương hỗn hợp cực mạnh từ cả vật lý (Graves, Pyke) và phép (Aurora)."
-    },
-    {
-      "id": "s19-ancient-xayah-galio",
-      "name": "Cổ Phong Xayah Galio",
-      "tier": "A",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 9",
-      "difficulty": "Khó",
-      "gold": 111,
-      "splashChamp": "Xayah",
-      "stats": {
-        "avg": 4.22,
-        "pick": 0.3,
-        "win": 27.8,
-        "top4": 52.8
-      },
-      "traits": [
-        "Cổ Phong 4",
-        "Hát Chính 2",
-        "Hitmaker 2",
-        "Jazz 2",
-        "Phi Thường 2",
-        "Quản Lý 2",
-        "Heartsteel 1",
-        "Ân Phong 1",
-        "Disco 1",
-        "Hãng Đĩa 1"
-      ],
-      "core": [
-        {
-          "name": "Janna",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Cuộn Quái Thú",
-            "Găng Bảo Thạch",
-            "Ngọn Giáo Shojin"
-          ],
-          "row": 3,
-          "col": 1,
-          "rate": 91
-        },
-        {
-          "name": "Lee Sin",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Huyết Kiếm",
-            "Cuộn Quái Thú",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 92
-        },
-        {
-          "name": "Ngộ Không",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 90
-        },
-        {
-          "name": "Xayah",
-          "stars": 2,
-          "items": [
-            "Vô Cực Kiếm",
-            "Cung Xanh",
-            "Ngọn Giáo Shojin"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 94
-        },
-        {
-          "name": "Galio",
-          "stars": 2,
-          "items": [],
-          "row": 0,
-          "col": 2,
-          "rate": 82
-        }
-      ],
-      "flex": [
-        {
-          "name": "Dr. Mundo",
-          "stars": 2,
-          "row": 0,
-          "col": 5,
-          "rate": 61
-        },
-        {
-          "name": "Nunu & Willump",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 55
-        },
-        {
-          "name": "Alune",
-          "stars": 2,
-          "unlock": true,
-          "row": 3,
-          "col": 0,
-          "rate": 52
-        },
-        {
-          "name": "Lucian",
-          "stars": 2,
-          "row": 3,
-          "col": 4,
-          "rate": 48
-        }
-      ],
-      "carousel": [
-        "Kiếm B.F",
-        "Nước Mắt Nữ Thần",
-        "Áo Choàng Bạc"
-      ],
-      "augments": [
-        "Khuyến Mãi Kinh Nghiệm",
-        "Huy Hiệu Cổ Phong",
-        "Lõi Lên Cấp"
-      ],
-      "leveling": [
-        {
-          "stage": "2-1",
-          "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "90+ máu",
-          "note": "Lên cấp đều, ưu tiên lõi kinh tế"
-        },
-        {
-          "stage": "4-2",
-          "lvl": 8,
-          "gold": "30+ vàng",
-          "hp": "55+ máu",
-          "note": "Tìm Xayah 2★ giữ máu"
-        },
-        {
-          "stage": "5-1",
-          "lvl": 9,
-          "gold": "Roll hết",
-          "hp": "40+ máu",
-          "note": "Hoàn thiện bộ 3 Cổ Phong 5 tiền"
-        }
-      ],
-      "tips": "Đội hình siêu late-game (111 vàng) với tỉ lệ Top 1 tới 27.8% khi dát đủ dàn 5 tiền Cổ Phong."
-    },
-    {
-      "id": "s19-heartsteel-ezreal",
-      "name": "Heartsteel Ezreal",
-      "tier": "B",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 6",
-      "difficulty": "Dễ",
       "gold": 84,
-      "splashChamp": "Ezreal",
+      "splashChamp": "DA Ziggs19",
       "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
+        "avg": 2.33,
+        "pick": 1.6,
+        "win": 66.7,
+        "top4": 66.7
+      },
+      "statsVN2": {
+        "avg": 2.33,
+        "pick": 1.6,
+        "win": 66.7,
+        "top4": 66.7
       },
       "traits": [
-        "Heartsteel 3",
-        "Jazz 3",
-        "Encore 2",
-        "Hát Chính 2",
-        "Vệ Sĩ 2"
+        "DA Arcanist19 2",
+        "DA Frontman19 2",
+        "DA GlitterBomb19 5",
+        "DA Teemo19 UniqueTrait 1",
+        "DA Choreographer19 3",
+        "DA Garen19 UniqueTrait 1",
+        "DA Nidalee19 UniqueTrait 1",
+        "DA Hitmaker19 2"
       ],
       "core": [
         {
-          "name": "Ezreal",
+          "name": "DA Ziggs19",
           "stars": 3,
           "items": [
-            "Bùa Xanh",
-            "Vô Cực Kiếm",
-            "Chùy Đoản Côn"
-          ],
-          "row": 3,
-          "col": 6,
-          "rate": 94
-        },
-        {
-          "name": "Lucian",
-          "stars": 3,
-          "items": [
-            "Cung Xanh",
-            "Bùa Đỏ",
-            "Ngọn Giáo Shojin"
-          ],
-          "row": 3,
-          "col": 0,
-          "rate": 89
-        },
-        {
-          "name": "Nasus",
-          "stars": 3,
-          "items": [
-            "Vương Miện Hoàng Gia",
-            "Thú Tượng Thạch Giáp",
-            "Giáp Máu Warmog"
+            "DA GuinsoosRageblade",
+            "DA JeweledGauntlet",
+            "DA GiantSlayer"
           ],
           "row": 0,
-          "col": 3,
-          "rate": 88
+          "col": 0,
+          "rate": 100
         },
         {
-          "name": "Bard",
-          "stars": 2,
+          "name": "DA Kobuko19",
+          "stars": 3,
           "items": [
-            "Tù Và Lữ Khách Của Bard"
+            "DA GargoyleStoneplate",
+            "DA WarmogsArmor",
+            "DA SteadfastHeart"
           ],
           "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Lulu19",
+          "stars": 3,
+          "items": [
+            "DA Crownguard",
+            "DA ThiefsGloves",
+            "DA Quicksilver"
+          ],
+          "row": 0,
           "col": 2,
-          "rate": 82
+          "rate": 100
+        },
+        {
+          "name": "DA Tristana19",
+          "stars": 3,
+          "items": [
+            "DA InfinityEdge",
+            "DA LastWhisper",
+            "DA BlueBuff"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Teemo19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
         }
       ],
       "flex": [
         {
-          "name": "Galio",
+          "name": "DA Garen19",
           "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 60
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 67
         },
         {
-          "name": "K'Sante",
+          "name": "DA Nidalee19",
           "stars": 2,
+          "items": [],
           "row": 0,
-          "col": 4,
-          "rate": 56
+          "col": 6,
+          "rate": 67
         },
         {
-          "name": "Sett",
-          "stars": 2,
+          "name": "DA Seraphine19 Indie",
+          "stars": 3,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 33
+        },
+        {
+          "name": "DA Mel19",
+          "stars": 1,
+          "items": [],
           "row": 0,
           "col": 1,
-          "rate": 50
+          "rate": 33
         }
       ],
-      "carousel": [
-        "Nước Mắt Nữ Thần",
-        "Kiếm B.F",
-        "Găng Đấu Tập"
-      ],
       "augments": [
-        "Khu Giao Dịch",
-        "Huy Hiệu Jazz",
-        "Lò Rèn Thần Thoại"
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
       ],
+      "carousel": [],
       "leveling": [
         {
           "stage": "2-1",
           "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "88+ máu",
-          "note": "Kích Heartsteel 3 sớm"
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
         },
         {
           "stage": "3-2",
           "lvl": 6,
-          "gold": "Roll >50v",
-          "hp": "68+ máu",
-          "note": "Slow roll Ezreal, Lucian, Nasus 3★"
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
         }
       ],
-      "tips": "Biến thể kẹp Jazz 3 cùng Bard để tối ưu sát thương và độ đa dụng giữa trận."
+      "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 (Bản 19.1)."
     },
     {
-      "id": "s19-slayer-heartsteel-katarina",
-      "name": "Đồ Tể Heartsteel Katarina",
-      "tier": "C",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Cấp 5",
-      "difficulty": "Dễ",
-      "gold": 60,
-      "splashChamp": "Katarina",
+      "id": "vn2-da-virtuosos19-da-vladimir19",
+      "name": "DA Virtuosos19 DA Vladimir19",
+      "patch": "19.1",
+      "tier": "S+",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "gold": 96,
+      "splashChamp": "DA Nasus19",
       "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
+        "avg": 2.67,
+        "pick": 3.3,
+        "win": 16.7,
+        "top4": 83.3
+      },
+      "statsVN2": {
+        "avg": 2.67,
+        "pick": 3.3,
+        "win": 16.7,
+        "top4": 83.3
       },
       "traits": [
-        "Đồ Tể 4",
-        "Heartsteel 3",
-        "Cổ Điển 2",
-        "Hát Chính 2",
-        "Vệ Sĩ 2"
+        "DA Arcanist19 2",
+        "DA Bodyguard19 2",
+        "DA Frontman19 2",
+        "DA Encore19 2",
+        "DA RnB19 1",
+        "DA Mosher19 2",
+        "DA Heartsteel19 1",
+        "DA Jazz19 3"
       ],
       "core": [
         {
-          "name": "Katarina",
-          "stars": 3,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Găng Bảo Thạch"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 95
-        },
-        {
-          "name": "Kayn",
-          "stars": 3,
-          "items": [
-            "Bàn Tay Công Lý",
-            "Vô Cực Kiếm",
-            "Móng Vuốt Sterak"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 89
-        },
-        {
-          "name": "Sett",
-          "stars": 3,
-          "items": [
-            "Giáp Vai Nguyệt Thần",
-            "Thú Tượng Thạch Giáp",
-            "Áo Choàng Lửa"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 87
-        }
-      ],
-      "flex": [
-        {
-          "name": "K'Sante",
+          "name": "DA Nasus19",
           "stars": 2,
+          "items": [],
           "row": 0,
-          "col": 2,
-          "rate": 62
+          "col": 0,
+          "rate": 100
         },
         {
-          "name": "Briar",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 56
-        },
-        {
-          "name": "Nasus",
-          "stars": 2,
-          "row": 1,
-          "col": 3,
-          "rate": 51
-        },
-        {
-          "name": "Camille",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 46
-        },
-        {
-          "name": "Elise",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 42
-        }
-      ],
-      "carousel": [
-        "Găng Đấu Tập",
-        "Gậy Quá Khổ",
-        "Kiếm B.F"
-      ],
-      "augments": [
-        "Đêm Đầy Sao",
-        "Vé Kim Cương",
-        "Khảm Bảo Thạch"
-      ],
-      "leveling": [
-        {
-          "stage": "3-1",
-          "lvl": 5,
-          "gold": "Roll >50v",
-          "hp": "72+ máu",
-          "note": "Slow roll cấp 5 tìm Katarina 3★"
-        },
-        {
-          "stage": "3-5",
-          "lvl": 6,
-          "gold": "Roll >50v",
-          "hp": "64+ máu",
-          "note": "Hoàn thiện Kayn 3★ & Sett 3★"
-        }
-      ],
-      "tips": "Đội hình giá rẻ (60 vàng), mạnh khi lobby ít người tranh bài reroll 1–2 vàng."
-    },
-    {
-      "id": "s19-truedamage-yasuo-akali",
-      "name": "True Damage Yasuo Akali",
-      "tier": "D",
-      "recommended": false,
-      "trend": "",
-      "playstyle": "Fast 8",
-      "difficulty": "Trung bình",
-      "gold": 102,
-      "splashChamp": "Akali",
-      "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
-      },
-      "traits": [
-        "True Damage 5",
-        "Đồ Tể 2",
-        "Hitmaker 2",
-        "Quản Lý 2",
-        "Vệ Sĩ 2",
-        "Heartsteel 1",
-        "8-Bit 1",
-        "Freestyle 1",
-        "Hãng Đĩa 1"
-      ],
-      "core": [
-        {
-          "name": "Akali",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Áo Choàng Bóng Tối",
-            "Bàn Tay Công Lý",
-            "Găng Bảo Thạch"
-          ],
-          "row": 0,
-          "col": 5,
-          "rate": 93
-        },
-        {
-          "name": "Yasuo",
-          "stars": 2,
-          "unlock": true,
-          "items": [
-            "Huyết Kiếm",
-            "Móng Vuốt Sterak",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 4,
-          "rate": 91
-        },
-        {
-          "name": "Leona",
+          "name": "DA Thresh19",
           "stars": 2,
           "items": [
-            "Thú Tượng Thạch Giáp",
-            "Giáp Tâm Linh",
-            "Giáp Máu Warmog"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 86
-        },
-        {
-          "name": "Miss Fortune",
-          "stars": 2,
-          "items": [
-            "Vô Cực Kiếm",
-            "Ngọn Giáo Shojin"
+            "DA GargoyleStoneplate",
+            "DA SpiritVisage",
+            "DA Crownguard"
           ],
           "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Mel19",
+          "stars": 2,
+          "items": [
+            "DA Morellonomicon",
+            "DA VoidStaff",
+            "DA Virtuosos19 Emblem"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Galio19",
+          "stars": 2,
+          "items": [
+            "DA Evenshroud",
+            "DA Mosher19 Emblem",
+            "DA Component GiantsBelt"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Vladimir19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Lucian19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 83
+        },
+        {
+          "name": "DA Jhin19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
           "col": 6,
           "rate": 83
         }
       ],
       "flex": [
         {
-          "name": "Dr. Mundo",
+          "name": "DA KSante19",
           "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 62
-        },
-        {
-          "name": "Yone",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 58
-        },
-        {
-          "name": "Ekko",
-          "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 53
-        },
-        {
-          "name": "Senna",
-          "stars": 2,
+          "items": [],
           "row": 3,
           "col": 0,
-          "rate": 48
+          "rate": 67
         },
         {
-          "name": "Kennen",
+          "name": "DA Smeech19",
           "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 42
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 67
         }
       ],
-      "carousel": [
-        "Kiếm B.F",
-        "Găng Đấu Tập",
-        "Nước Mắt Nữ Thần"
-      ],
       "augments": [
-        "Huy Hiệu True Damage",
-        "Cầu Hồi Phục",
-        "Găng Đạo Tặc"
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
       ],
+      "carousel": [],
       "leveling": [
         {
           "stage": "2-1",
           "lvl": 4,
-          "gold": "10+ vàng",
-          "hp": "88+ máu",
-          "note": "Đánh True Damage giữ máu"
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
         },
         {
           "stage": "4-2",
           "lvl": 8,
-          "gold": "Roll hết",
-          "hp": "54+ máu",
-          "note": "Tìm Akali 2★ và Yasuo 2★"
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
         }
       ],
-      "tips": "Đặt Akali chéo góc chủ lực địch để ám sát nhanh."
+      "tips": "Tổng hợp tự động từ 6 trận rank cao máy chủ VN2 (Bản 19.1)."
     },
     {
-      "id": "s19-di-renekton-prodigy",
-      "name": "Renekton Ấn Phi Thường",
-      "tier": "DỊ",
-      "isOffMeta": true,
-      "offMetaNote": "Tướng 2 vàng mà gồng hơn 34.000 Máu",
-      "playstyle": "Cấp 6",
+      "id": "vn2-da-garen19-uniquetrait-da-nidalee19",
+      "name": "DA Garen19 UniqueTrait DA Nidalee19",
+      "patch": "19.1",
+      "tier": "S+",
+      "playstyle": "Fast 9",
       "difficulty": "Khó",
-      "gold": 78,
-      "splashChamp": "Renekton",
+      "gold": 96,
+      "splashChamp": "DA Leona19",
       "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
+        "avg": 2.67,
+        "pick": 1.6,
+        "win": 33.3,
+        "top4": 66.7
+      },
+      "statsVN2": {
+        "avg": 2.67,
+        "pick": 1.6,
+        "win": 33.3,
+        "top4": 66.7
       },
       "traits": [
-        "Hát Chính 6",
-        "Phi Thường 4",
-        "Heartsteel 1",
-        "Disco 1",
-        "Nhạc Sĩ 1"
+        "DA Bodyguard19 2",
+        "DA Garen19 UniqueTrait 1",
+        "DA Nidalee19 UniqueTrait 1",
+        "DA Choreographer19 3",
+        "DA Manager19 2",
+        "DA Mosher19 2",
+        "DA Prodigy19 2",
+        "DA Malzahar19 UniqueTrait 1"
       ],
       "core": [
         {
-          "name": "Renekton",
-          "stars": 3,
+          "name": "DA Leona19",
+          "stars": 2,
           "items": [
-            "Ấn Phi Thường",
-            "Ngọn Giáo Shojin",
-            "Quyền Trượng Thiên Thần"
+            "DA Crownguard",
+            "DA Component GiantsBelt",
+            "DA SteraksGage"
           ],
           "row": 0,
-          "col": 3,
-          "rate": 98
+          "col": 0,
+          "rate": 100
         },
         {
-          "name": "Galio",
+          "name": "DA Nidalee19",
+          "stars": 2,
+          "items": [
+            "DA JeweledGauntlet",
+            "DA StrikersFlail",
+            "DA NashorsTooth"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Garen19",
+          "stars": 2,
+          "items": [
+            "DA GargoyleStoneplate",
+            "DA SteraksGage",
+            "DA WarmogsArmor"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Malzahar19",
+          "stars": 2,
+          "items": [
+            "DA TacticiansCape"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 67
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Alune19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 67
+        },
+        {
+          "name": "DA KSante19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 67
+        },
+        {
+          "name": "DA Yone19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 67
+        },
+        {
+          "name": "DA 19 Ahri",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 67
+        },
+        {
+          "name": "DA Viego19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 33
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-jazz19-da-smeech19",
+      "name": "DA Jazz19 DA Smeech19",
+      "patch": "19.1",
+      "tier": "S+",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "gold": 96,
+      "splashChamp": "DA Galio19",
+      "stats": {
+        "avg": 3.0,
+        "pick": 1.6,
+        "win": 0.0,
+        "top4": 100.0
+      },
+      "statsVN2": {
+        "avg": 3.0,
+        "pick": 1.6,
+        "win": 0.0,
+        "top4": 100.0
+      },
+      "traits": [
+        "DA Arcanist19 2",
+        "DA Hitmaker19 2",
+        "DA Frontman19 2",
+        "DA Encore19 2",
+        "DA Juggernaut19 2",
+        "DA Illbeats19 2",
+        "DA IonicSpark19 3",
+        "DA Jazz19 3"
+      ],
+      "core": [
+        {
+          "name": "DA Galio19",
+          "stars": 2,
+          "items": [
+            "DA Manager19 Emblem",
+            "DA ThiefsGloves",
+            "DA ArchangelsStaff"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Shyvana19",
+          "stars": 2,
+          "items": [
+            "DA GargoyleStoneplate",
+            "DA SpiritVisage",
+            "DA ProtectorsVow"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Annie19",
           "stars": 2,
           "items": [],
           "row": 0,
           "col": 2,
-          "rate": 85
-        }
-      ],
-      "flex": [
+          "rate": 100
+        },
         {
-          "name": "Nunu & Willump",
+          "name": "DA Jinx19",
           "stars": 2,
+          "items": [
+            "DA GuinsoosRageblade",
+            "DA Deathblade",
+            "DA Artifact GoldCollector"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Mel19",
+          "stars": 1,
+          "items": [],
           "row": 0,
           "col": 4,
-          "rate": 72
+          "rate": 100
         },
         {
-          "name": "Swain",
+          "name": "DA Lucian19",
           "stars": 2,
-          "row": 0,
-          "col": 1,
-          "rate": 68
-        },
-        {
-          "name": "Malzahar",
-          "stars": 2,
+          "items": [],
           "row": 3,
-          "col": 6,
-          "rate": 66
-        },
-        {
-          "name": "Illaoi",
-          "stars": 2,
-          "row": 0,
           "col": 5,
-          "rate": 62
+          "rate": 100
         },
         {
-          "name": "Lux",
+          "name": "DA Yuumi19",
           "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 100
+        },
+        {
+          "name": "DA Braum19",
+          "stars": 1,
+          "items": [],
           "row": 3,
           "col": 0,
-          "rate": 58
+          "rate": 100
         },
         {
-          "name": "Sett",
+          "name": "DA Smeech19",
           "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 52
-        },
-        {
-          "name": "Neeko",
-          "stars": 2,
-          "row": 1,
-          "col": 4,
-          "rate": 48
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 100
         }
       ],
-      "carousel": [
-        "Xẻng Vàng",
-        "Nước Mắt Nữ Thần",
-        "Gậy Quá Khổ"
-      ],
+      "flex": [],
       "augments": [
-        "Huy Hiệu Phi Thường",
-        "Đêm Đầy Sao",
-        "Thăng Hoa"
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
       ],
+      "carousel": [],
       "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
         {
           "stage": "3-2",
           "lvl": 6,
-          "gold": "Roll >50v",
-          "hp": "68+ máu",
-          "note": "Chỉ chơi khi có Ấn Phi Thường cho Renekton 3★"
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
         }
       ],
-      "tips": "Giáo án dị server Trung: Renekton cầm Ấn Phi Thường + Shojin + Quyền Trượng Thiên Thần tăng máu liên tục vượt 34.000 Máu."
+      "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 (Bản 19.1)."
     },
     {
-      "id": "s19-di-ksante-heartsteel",
-      "name": "K'Sante Heartsteel Vệ Sĩ",
-      "tier": "DỊ",
-      "isOffMeta": true,
-      "offMetaNote": "Vừa đỡ đòn vừa gánh team: giáp càng dày, đánh càng đau",
-      "playstyle": "Cấp 8",
+      "id": "vn2-da-manager19-da-alune19",
+      "name": "DA Manager19 DA Alune19",
+      "patch": "19.1",
+      "tier": "S+",
+      "playstyle": "Fast 8",
       "difficulty": "Trung bình",
-      "gold": 74,
-      "splashChamp": "K'Sante",
+      "gold": 84,
+      "splashChamp": "DA Alune19",
       "stats": {
-        "avg": null,
-        "pick": null,
-        "win": null,
-        "top4": null
+        "avg": 3.33,
+        "pick": 1.6,
+        "win": 0.0,
+        "top4": 100.0
+      },
+      "statsVN2": {
+        "avg": 3.33,
+        "pick": 1.6,
+        "win": 0.0,
+        "top4": 100.0
       },
       "traits": [
-        "Vệ Sĩ 6",
-        "Heartsteel 3",
-        "K/DA 4",
-        "Quản Lý 2"
+        "DA Bodyguard19 2",
+        "DA Heartsteel19 3",
+        "DA Manager19 3",
+        "DA Prodigy19 2",
+        "DA Garen19 UniqueTrait 1",
+        "DA DrMundo19 UniqueTrait 1",
+        "DA Choreographer19 3",
+        "DA Malzahar19 UniqueTrait 1"
       ],
       "core": [
         {
-          "name": "K'Sante",
-          "stars": 3,
-          "items": [
-            "Cuồng Đao Guinsoo",
-            "Huyết Kiếm",
-            "Quyền Năng Khổng Lồ"
-          ],
-          "row": 0,
-          "col": 3,
-          "rate": 96
-        },
-        {
-          "name": "Leona",
+          "name": "DA Alune19",
           "stars": 2,
           "items": [
-            "Giáp Vai Nguyệt Thần",
-            "Giáp Máu Warmog",
-            "Giáp Tâm Linh"
+            "DA SpearOfShojin",
+            "DA VoidStaff",
+            "DA HextechGunblade"
           ],
           "row": 0,
+          "col": 0,
+          "rate": 133
+        },
+        {
+          "name": "DA DrMundo19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Garen19",
+          "stars": 2,
+          "items": [
+            "DA SteraksGage",
+            "DA GargoyleStoneplate",
+            "DA Crownguard"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA KSante19",
+          "stars": 2,
+          "items": [
+            "DA ThiefsGloves",
+            "DA AdaptiveHelm",
+            "DA WarmogsArmor"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA 19 Ahri",
+          "stars": 1,
+          "items": [],
+          "row": 0,
           "col": 4,
-          "rate": 88
+          "rate": 100
+        },
+        {
+          "name": "DA Leona19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
         }
       ],
       "flex": [
         {
-          "name": "Aphelios",
-          "stars": 2,
-          "unlock": true,
-          "row": 3,
+          "name": "DA Malzahar19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
           "col": 6,
-          "rate": 70
+          "rate": 67
         },
         {
-          "name": "Alune",
+          "name": "DA Yone19",
           "stars": 2,
-          "unlock": true,
+          "items": [],
           "row": 3,
           "col": 0,
-          "rate": 66
+          "rate": 67
         },
         {
-          "name": "Nasus",
-          "stars": 2,
-          "row": 0,
-          "col": 2,
-          "rate": 64
-        },
-        {
-          "name": "Jax",
-          "stars": 2,
-          "row": 0,
-          "col": 5,
-          "rate": 60
-        },
-        {
-          "name": "Lillia",
-          "stars": 2,
+          "name": "DA Nidalee19",
+          "stars": 1,
+          "items": [],
           "row": 0,
           "col": 1,
-          "rate": 55
-        },
-        {
-          "name": "Kennen",
-          "stars": 2,
-          "row": 1,
-          "col": 2,
-          "rate": 48
+          "rate": 33
         }
       ],
-      "carousel": [
-        "Cung Gỗ",
-        "Kiếm B.F",
-        "Giáp Lưới"
-      ],
       "augments": [
-        "Huy Hiệu Vệ Sĩ",
-        "Bất Khuất",
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
         "Cầu Hồi Phục"
       ],
+      "carousel": [],
       "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
         {
           "stage": "4-2",
           "lvl": 8,
-          "gold": "Roll ổn định",
-          "hp": "58+ máu",
-          "note": "Kích Vệ Sĩ 6 + dát vàng K'Sante"
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
         }
       ],
-      "tips": "Giáo án dị server Trung: Kích Vệ Sĩ 6 lấy giáp khổng lồ cho K'Sante carry với Cuồng Đao + Huyết Kiếm + Quyền Năng."
+      "tips": "Tổng hợp tự động từ 3 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-trickshot19-da-twistedfate19",
+      "name": "DA Trickshot19 DA TwistedFate19",
+      "patch": "19.1",
+      "tier": "S+",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "gold": 96,
+      "splashChamp": "DA Draven19",
+      "stats": {
+        "avg": 3.5,
+        "pick": 2.2,
+        "win": 25.0,
+        "top4": 75.0
+      },
+      "statsVN2": {
+        "avg": 3.5,
+        "pick": 2.2,
+        "win": 25.0,
+        "top4": 75.0
+      },
+      "traits": [
+        "DA Illbeats19 2",
+        "DA Trickshot19 4",
+        "DA TwistedFate19 UniqueTrait 1",
+        "DA Juggernaut19 4",
+        "DA Pentakill19 3",
+        "DA Rell19 UniqueTrait 1",
+        "DA RnB19 1",
+        "DA Juggernaut19 2"
+      ],
+      "core": [
+        {
+          "name": "DA Draven19",
+          "stars": 2,
+          "items": [
+            "DA SpearOfShojin",
+            "DA InfinityEdge",
+            "DA StrikersFlail"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Braum19",
+          "stars": 2,
+          "items": [
+            "DA IonicSpark",
+            "DA Evenshroud"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Vayne19",
+          "stars": 2,
+          "items": [
+            "DA GuinsoosRageblade",
+            "DA InfinityEdge",
+            "DA KrakensFury"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA TwistedFate19",
+          "stars": 1,
+          "items": [
+            "DA HandOfJustice",
+            "DA HextechGunblade",
+            "DA GuinsoosRageblade"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Gnar19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 75
+        },
+        {
+          "name": "DA Olaf19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 75
+        },
+        {
+          "name": "DA Yorick19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 75
+        },
+        {
+          "name": "DA Zac19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 75
+        },
+        {
+          "name": "DA Rell19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 50
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-truedamage19-da-akali-truedamage19",
+      "name": "DA TrueDamage19 DA Akali TrueDamage19",
+      "patch": "19.1",
+      "tier": "S",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Senna19",
+      "stats": {
+        "avg": 4.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 50.0
+      },
+      "statsVN2": {
+        "avg": 4.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 50.0
+      },
+      "traits": [
+        "DA Hitmaker19 2",
+        "DA TrueDamage19 5",
+        "DA Akali TrueDamage19 UniqueTrait 1",
+        "DA Amumu19 UniqueTrait 1",
+        "DA Juggernaut19 2",
+        "DA Illbeats19 2",
+        "DA Heartsteel19 1",
+        "DA Mosher19 2"
+      ],
+      "core": [
+        {
+          "name": "DA Senna19",
+          "stars": 3,
+          "items": [
+            "DA SpearOfShojin",
+            "DA InfinityEdge",
+            "DA NashorsTooth"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Ekko19",
+          "stars": 2,
+          "items": [
+            "DA Evenshroud",
+            "DA ThiefsGloves",
+            "DA Crownguard"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Yasuo19",
+          "stars": 2,
+          "items": [
+            "DA InfinityEdge",
+            "DA ThiefsGloves",
+            "DA SteraksGage"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Akali TrueDamage19",
+          "stars": 1,
+          "items": [
+            "DA ArchangelsStaff",
+            "DA ThiefsGloves",
+            "DA BlueBuff"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Amumu19",
+          "stars": 3,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 75
+        },
+        {
+          "name": "DA Jinx19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 50
+        },
+        {
+          "name": "DA Kennen19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 50
+        },
+        {
+          "name": "DA Qiyana19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 25
+        },
+        {
+          "name": "DA Braum19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 25
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-kda19-da-evelynn19",
+      "name": "DA KDA19 DA Evelynn19",
+      "patch": "19.1",
+      "tier": "S",
+      "playstyle": "Cấp 7",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Gragas19",
+      "stats": {
+        "avg": 4.0,
+        "pick": 3.3,
+        "win": 16.7,
+        "top4": 50.0
+      },
+      "statsVN2": {
+        "avg": 4.0,
+        "pick": 3.3,
+        "win": 16.7,
+        "top4": 50.0
+      },
+      "traits": [
+        "DA Bodyguard19 2",
+        "DA Juggernaut19 2",
+        "DA Prodigy19 2",
+        "DA Seraphine19 SuperstarTrait 1",
+        "DA TrueDamage19 3",
+        "DA Renegade19 2",
+        "DA KDA19 15",
+        "DA Renegade19 3"
+      ],
+      "core": [
+        {
+          "name": "DA Gragas19",
+          "stars": 3,
+          "items": [
+            "DA WarmogsArmor",
+            "DA GargoyleStoneplate",
+            "DA SpiritVisage"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Evelynn19",
+          "stars": 3,
+          "items": [
+            "DA HandOfJustice",
+            "DA RabadonsDeathcap",
+            "DA StrikersFlail"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Ekko19",
+          "stars": 2,
+          "items": [
+            "DA Component ChainVest",
+            "DA TacticiansShield"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Lillia19",
+          "stars": 3,
+          "items": [
+            "DA DragonsClaw",
+            "DA Component ChainVest",
+            "DA WarmogsArmor"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 67
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Leona19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 67
+        },
+        {
+          "name": "DA Neeko19",
+          "stars": 3,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 50
+        },
+        {
+          "name": "DA Seraphine19 Indie",
+          "stars": 3,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 50
+        },
+        {
+          "name": "DA AkaliKDA19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 50
+        },
+        {
+          "name": "DA Qiyana19",
+          "stars": 3,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 50
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 6 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-ionicspark19-da-jinx19",
+      "name": "DA IonicSpark19 DA Jinx19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Annie19",
+      "stats": {
+        "avg": 5.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "statsVN2": {
+        "avg": 5.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "traits": [
+        "DA Arcanist19 2",
+        "DA Hitmaker19 2",
+        "DA Frontman19 2",
+        "DA Encore19 2",
+        "DA Juggernaut19 2",
+        "DA Illbeats19 2",
+        "DA IonicSpark19 3",
+        "DA Jazz19 2"
+      ],
+      "core": [
+        {
+          "name": "DA Annie19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Galio19",
+          "stars": 2,
+          "items": [
+            "DA SteraksGage",
+            "DA SunfireCape",
+            "DA Evenshroud"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Braum19",
+          "stars": 2,
+          "items": [
+            "DA IonicSpark",
+            "DA Component GiantsBelt",
+            "DA SunfireCape"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Jinx19",
+          "stars": 2,
+          "items": [
+            "DA InfinityEdge",
+            "DA GuinsoosRageblade",
+            "DA LastWhisper"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Shyvana19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Lucian19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
+        },
+        {
+          "name": "DA Mel19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 100
+        },
+        {
+          "name": "DA Yuumi19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 100
+        }
+      ],
+      "flex": [],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-edm19-da-zeri19",
+      "name": "DA EDM19 DA Zeri19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 9",
+      "difficulty": "Khó",
+      "gold": 96,
+      "splashChamp": "DA Galio19",
+      "stats": {
+        "avg": 5.25,
+        "pick": 2.2,
+        "win": 25.0,
+        "top4": 25.0
+      },
+      "statsVN2": {
+        "avg": 5.25,
+        "pick": 2.2,
+        "win": 25.0,
+        "top4": 25.0
+      },
+      "traits": [
+        "DA Bodyguard19 2",
+        "DA EDM19 2",
+        "DA Manager19 2",
+        "DA Jazz19 2",
+        "DA Zeri19 UniqueTrait 1",
+        "DA DrMundo19 UniqueTrait 1",
+        "DA Frontman19 2",
+        "DA Swiftstriker19 3"
+      ],
+      "core": [
+        {
+          "name": "DA Galio19",
+          "stars": 2,
+          "items": [
+            "DA ThiefsGloves",
+            "DA AdaptiveHelm",
+            "DA StrikersFlail"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Zeri19",
+          "stars": 2,
+          "items": [
+            "DA InfinityEdge",
+            "DA LastWhisper",
+            "DA SpearOfShojin"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Jax19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Leona19",
+          "stars": 1,
+          "items": [
+            "DA DragonsClaw",
+            "DA Component GiantsBelt",
+            "DA GargoyleStoneplate"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA DrMundo19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Vi19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Nunu19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 75
+        },
+        {
+          "name": "DA Smeech19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 50
+        },
+        {
+          "name": "DA Yone19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 50
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-garen19-uniquetrait-da-garen19",
+      "name": "DA Garen19 UniqueTrait DA Garen19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Garen19",
+      "stats": {
+        "avg": 5.25,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "statsVN2": {
+        "avg": 5.25,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "traits": [
+        "DA Bodyguard19 2",
+        "DA Manager19 2",
+        "DA Garen19 UniqueTrait 1",
+        "DA Choreographer19 3",
+        "DA Heartsteel19 3",
+        "DA KDA19 4",
+        "DA Prodigy19 2",
+        "DA Malzahar19 UniqueTrait 1"
+      ],
+      "core": [
+        {
+          "name": "DA Garen19",
+          "stars": 2,
+          "items": [
+            "DA SteraksGage",
+            "DA GargoyleStoneplate",
+            "DA DragonsClaw"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Leona19",
+          "stars": 2,
+          "items": [
+            "DA WarmogsArmor",
+            "DA SpiritVisage",
+            "DA DragonsClaw"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA 19 Ahri",
+          "stars": 2,
+          "items": [
+            "DA JeweledGauntlet",
+            "DA SpearOfShojin",
+            "DA RabadonsDeathcap"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Alune19",
+          "stars": 1,
+          "items": [
+            "DA VoidStaff",
+            "DA Morellonomicon",
+            "DA BlueBuff"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA KSante19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 75
+        },
+        {
+          "name": "DA Yone19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 75
+        },
+        {
+          "name": "DA Malzahar19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 75
+        },
+        {
+          "name": "DA Viego19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 50
+        },
+        {
+          "name": "DA Lillia19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 25
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-garen19-uniquetrait-da-19-ahri",
+      "name": "DA Garen19 UniqueTrait DA 19 Ahri",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Garen19",
+      "stats": {
+        "avg": 5.67,
+        "pick": 3.3,
+        "win": 0.0,
+        "top4": 33.3
+      },
+      "statsVN2": {
+        "avg": 5.67,
+        "pick": 3.3,
+        "win": 0.0,
+        "top4": 33.3
+      },
+      "traits": [
+        "DA Garen19 UniqueTrait 1",
+        "DA Bodyguard19 2",
+        "DA Heartsteel19 3",
+        "DA Manager19 2",
+        "DA KDA19 4",
+        "DA Choreographer19 4",
+        "DA KDA19 3",
+        "DA Mosher19 2"
+      ],
+      "core": [
+        {
+          "name": "DA Garen19",
+          "stars": 2,
+          "items": [
+            "DA ProtectorsVow",
+            "DA SteraksGage",
+            "DA Crownguard"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 133
+        },
+        {
+          "name": "DA 19 Ahri",
+          "stars": 2,
+          "items": [
+            "DA RabadonsDeathcap",
+            "DA SpearOfShojin",
+            "DA JeweledGauntlet"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA KSante19",
+          "stars": 2,
+          "items": [
+            "DA Mosher19 Emblem"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 83
+        },
+        {
+          "name": "DA Leona19",
+          "stars": 2,
+          "items": [
+            "DA SpiritVisage",
+            "DA AdaptiveHelm",
+            "DA WarmogsArmor"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 83
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Alune19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 50
+        },
+        {
+          "name": "DA Yone19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 50
+        },
+        {
+          "name": "DA Viego19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 50
+        },
+        {
+          "name": "DA Nidalee19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 33
+        },
+        {
+          "name": "DA Galio19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 33
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 6 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-twistedfate19-uniquetrait-da-vayne19",
+      "name": "DA TwistedFate19 UniqueTrait DA Vayne19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Olaf19",
+      "stats": {
+        "avg": 5.8,
+        "pick": 2.7,
+        "win": 0.0,
+        "top4": 20.0
+      },
+      "statsVN2": {
+        "avg": 5.8,
+        "pick": 2.7,
+        "win": 0.0,
+        "top4": 20.0
+      },
+      "traits": [
+        "DA OceanSong19 3",
+        "DA TwistedFate19 UniqueTrait 1",
+        "DA Renegade19 2",
+        "DA DemonVision19 3",
+        "DA Trickshot19 2",
+        "DA Juggernaut19 4",
+        "DA Pentakill19 3",
+        "DA Trickshot19 3"
+      ],
+      "core": [
+        {
+          "name": "DA Olaf19",
+          "stars": 2,
+          "items": [
+            "DA TacticiansCape"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Vayne19",
+          "stars": 2,
+          "items": [
+            "DA GuinsoosRageblade",
+            "DA LastWhisper",
+            "DA InfinityEdge"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Pyke19",
+          "stars": 1,
+          "items": [
+            "DA EdgeOfNight",
+            "DA StrikersFlail",
+            "DA Manager19 Emblem"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Zac19",
+          "stars": 2,
+          "items": [
+            "DA Crownguard",
+            "DA GargoyleStoneplate",
+            "DA SpiritVisage"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Graves19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Yorick19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
+        },
+        {
+          "name": "DA TwistedFate19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 100
+        },
+        {
+          "name": "DA Taric19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 80
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Gnar19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 20
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 5 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-swiftstriker19-da-kayle19",
+      "name": "DA Swiftstriker19 DA Kayle19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Olaf19",
+      "stats": {
+        "avg": 5.88,
+        "pick": 4.4,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "statsVN2": {
+        "avg": 5.88,
+        "pick": 4.4,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "traits": [
+        "DA Arcanist19 2",
+        "DA Frontman19 2",
+        "DA DemonVision19 3",
+        "DA Pentakill19 3",
+        "DA Swiftstriker19 3",
+        "DA Jazz19 2",
+        "DA RnB19 1",
+        "DA Juggernaut19 2"
+      ],
+      "core": [
+        {
+          "name": "DA Olaf19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 0,
+          "rate": 100
+        },
+        {
+          "name": "DA Galio19",
+          "stars": 2,
+          "items": [
+            "DA GargoyleStoneplate",
+            "DA ProtectorsVow",
+            "DA SpiritVisage"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA Kayle19",
+          "stars": 2,
+          "items": [
+            "DA JeweledGauntlet",
+            "DA StrikersFlail",
+            "DA RedBuff"
+          ],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Bard19",
+          "stars": 2,
+          "items": [
+            "DA GuinsoosRageblade",
+            "DA Component TearOfTheGoddess",
+            "DA Component SparringGloves"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA Yorick19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Mel19",
+          "stars": 1,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
+        },
+        {
+          "name": "DA Swain19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 100
+        },
+        {
+          "name": "DA Locke19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 100
+        }
+      ],
+      "flex": [],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 8 trận rank cao máy chủ VN2 (Bản 19.1)."
+    },
+    {
+      "id": "vn2-da-garen19-uniquetrait-da-alune19",
+      "name": "DA Garen19 UniqueTrait DA Alune19",
+      "patch": "19.1",
+      "tier": "D",
+      "playstyle": "Fast 8",
+      "difficulty": "Trung bình",
+      "gold": 84,
+      "splashChamp": "DA Leona19",
+      "stats": {
+        "avg": 6.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "statsVN2": {
+        "avg": 6.0,
+        "pick": 2.2,
+        "win": 0.0,
+        "top4": 25.0
+      },
+      "traits": [
+        "DA Bodyguard19 2",
+        "DA Heartsteel19 3",
+        "DA Manager19 2",
+        "DA Prodigy19 2",
+        "DA Garen19 UniqueTrait 1",
+        "DA Malzahar19 UniqueTrait 1",
+        "DA Choreographer19 3",
+        "DA KDA19 4"
+      ],
+      "core": [
+        {
+          "name": "DA Leona19",
+          "stars": 1,
+          "items": [
+            "DA SunfireCape",
+            "DA AdaptiveHelm",
+            "DA Component NegatronCloak"
+          ],
+          "row": 0,
+          "col": 0,
+          "rate": 125
+        },
+        {
+          "name": "DA Malzahar19",
+          "stars": 1,
+          "items": [
+            "DA Component NeedlesslyLargeRod"
+          ],
+          "row": 3,
+          "col": 1,
+          "rate": 100
+        },
+        {
+          "name": "DA KSante19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 2,
+          "rate": 100
+        },
+        {
+          "name": "DA Alune19",
+          "stars": 2,
+          "items": [
+            "DA VoidStaff",
+            "DA JeweledGauntlet",
+            "DA HextechGunblade"
+          ],
+          "row": 3,
+          "col": 3,
+          "rate": 100
+        },
+        {
+          "name": "DA 19 Ahri",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 4,
+          "rate": 100
+        },
+        {
+          "name": "DA Garen19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 5,
+          "rate": 100
+        }
+      ],
+      "flex": [
+        {
+          "name": "DA Yone19",
+          "stars": 2,
+          "items": [],
+          "row": 0,
+          "col": 6,
+          "rate": 75
+        },
+        {
+          "name": "DA Viego19",
+          "stars": 2,
+          "items": [],
+          "row": 3,
+          "col": 0,
+          "rate": 75
+        },
+        {
+          "name": "DA Aphelios19",
+          "stars": 1,
+          "items": [],
+          "row": 0,
+          "col": 1,
+          "rate": 25
+        }
+      ],
+      "augments": [
+        "Lõi Kinh Tế",
+        "Huy Hiệu Tộc/Hệ",
+        "Cầu Hồi Phục"
+      ],
+      "carousel": [],
+      "leveling": [
+        {
+          "stage": "2-1",
+          "lvl": 4,
+          "gold": "10+v",
+          "hp": "90+ máu",
+          "note": "Lên cấp giữ máu đầu trận"
+        },
+        {
+          "stage": "3-2",
+          "lvl": 6,
+          "gold": "50v",
+          "hp": "70+ máu",
+          "note": "Tích lợi tức 50 vàng"
+        },
+        {
+          "stage": "4-2",
+          "lvl": 8,
+          "gold": "30+v",
+          "hp": "55+ máu",
+          "note": "Roll ổn định khung bài chính"
+        }
+      ],
+      "tips": "Tổng hợp tự động từ 4 trận rank cao máy chủ VN2 (Bản 19.1)."
     }
   ]
 }
