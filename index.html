@@ -708,7 +708,7 @@ const RIOT_ITEM_INTERNAL_TO_METATFT = {
 function renderItemBadge(itemName, size = 'sm') {
   const m = getItemMeta(itemName);
   const pair = ITEM_ASSET_MAP[itemName];
-  const dim = size === 'sm' ? 'w-[18px] h-[18px]' : 'w-6 h-6';
+  const dim = size === 'sm' ? 'w-[16px] h-[16px]' : 'w-6 h-6';
   let mtftComUrl = '';
   let mtftCcUrl = '';
   let label = cleanDisplayName(itemName);
@@ -830,7 +830,7 @@ const DEFAULT_COMPS = [
     name: 'Ionic Spark Gwen Zeri',
     tier: 'S+',
     recommended: true,
-    trend: '',
+    trend: 'down',
     playstyle: 'Fast 9',
     difficulty: 'Khó',
     gold: 105,
@@ -866,7 +866,8 @@ const DEFAULT_COMPS = [
     name: 'Pentakill Rock Kayle',
     tier: 'S+',
     recommended: false,
-    trend: '↑',
+    hot: true,
+    trend: 'up2',
     playstyle: 'Fast 9',
     difficulty: 'Khó',
     gold: 93,
@@ -927,7 +928,8 @@ const DEFAULT_COMPS = [
     name: 'Cổ Điển Jhin Vladimir',
     tier: 'S+',
     recommended: false,
-    trend: '',
+    hot: true,
+    trend: 'up',
     playstyle: 'Fast 9',
     difficulty: 'Khó',
     gold: 102,
@@ -964,7 +966,8 @@ const DEFAULT_COMPS = [
     name: 'Phi Thường Malzahar Leona',
     tier: 'S',
     recommended: false,
-    trend: '',
+    hot: true,
+    trend: 'up2',
     playstyle: 'Cấp 7',
     difficulty: 'Trung bình',
     gold: 144,
@@ -1166,7 +1169,7 @@ const DEFAULT_COMPS = [
     name: 'Dũng Sĩ Beach Pop Graves',
     tier: 'A',
     recommended: false,
-    trend: '',
+    trend: 'down',
     playstyle: 'Fast 8',
     difficulty: 'Trung bình',
     gold: 81,
@@ -1199,7 +1202,7 @@ const DEFAULT_COMPS = [
     name: 'Hyperpop Kobuko',
     tier: 'A',
     recommended: false,
-    trend: '',
+    trend: 'up',
     playstyle: 'Cấp 5',
     difficulty: 'Trung bình',
     gold: 90,
@@ -1364,7 +1367,7 @@ const DEFAULT_COMPS = [
     name: 'True Damage Yasuo Akali',
     tier: 'D',
     recommended: false,
-    trend: '',
+    trend: 'down2',
     playstyle: 'Fast 8',
     difficulty: 'Trung bình',
     gold: 102,
@@ -1829,19 +1832,37 @@ const LOCK_SVG = `<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stro
 
 function renderUnitStrip(unit, isFlex = false) {
   return `
-    <div class="flex flex-col items-center w-[48px] shrink-0 transition-opacity duration-150 ${isFlex ? 'opacity-60 hover:opacity-100' : ''}">
+    <div class="flex flex-col items-center w-[56px] shrink-0 transition-opacity duration-150 ${isFlex ? 'opacity-80 hover:opacity-100' : ''}">
       <div class="h-3 flex items-center justify-center mb-0.5">${renderStarsSvg(unit.stars || 2)}</div>
       <div class="relative">
         ${renderChampAvatar(unit.name, 'w-10 h-10', 'rounded-full')}
         ${unit.unlock ? `<span title="Cần mở khóa" class="absolute -top-0.5 -left-0.5 w-[17px] h-[17px] rounded-full bg-[#0a0f1a] border border-amber-400/90 text-amber-300 flex items-center justify-center shadow-md">${LOCK_SVG}</span>` : ''}
         ${unit.slots === 2 ? `<span title="Chiếm 2 ô" class="absolute -top-0.5 -right-1 px-1 rounded bg-purple-600 text-white text-[8px] font-bold shadow">2 Ô</span>` : ''}
       </div>
-      <div class="flex items-center justify-center gap-[2px] -mt-2 z-10 min-h-[18px]">
+      <div class="flex items-center justify-center gap-[3px] -mt-1.5 z-10 min-h-[17px]">
         ${(unit.items || []).map(it => renderItemBadge(it, 'sm')).join('')}
       </div>
       <span class="text-[10px] font-medium text-slate-300 text-center leading-tight truncate w-full mt-0.5" title="${escapeHtml(cleanDisplayName(unit.name))}">${escapeHtml(cleanDisplayName(unit.name))}</span>
     </div>
   `;
+}
+
+function renderTrendBadge(comp) {
+  let out = '';
+  if (comp.hot) {
+    out += `<span class="tooltip-trigger relative inline-flex items-center text-orange-400" title="Đang hot"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c.7 3.2-1.8 5.2-1.8 7.5 0 1.3.9 2.2 2 2.2 1.4 0 2.3-1.2 2.2-2.9 2.5 1.9 4.1 4.5 4.1 7.4A6.5 6.5 0 0 1 12 22a6.5 6.5 0 0 1-6.5-6.5C5.5 10.6 8.8 6.4 12 2z"/></svg><span class="tooltip-box">Đang hot trong meta</span></span>`;
+  }
+  const t = comp.trend || '';
+  if (t === 'up2' || t === '↑↑') {
+    out += `<span class="tooltip-trigger relative inline-flex items-center text-emerald-400"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m17 11-5-5-5 5"/><path d="m17 18-5-5-5 5"/></svg><span class="tooltip-box">Tăng sức mạnh rõ rệt</span></span>`;
+  } else if (t === 'up' || t === '↑') {
+    out += `<span class="tooltip-trigger relative inline-flex items-center text-emerald-400"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg><span class="tooltip-box">Đang tăng sức mạnh</span></span>`;
+  } else if (t === 'down2' || t === '↓↓') {
+    out += `<span class="tooltip-trigger relative inline-flex items-center text-rose-400"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span class="tooltip-box">Giảm sức mạnh rõ rệt</span></span>`;
+  } else if (t === 'down' || t === '↓') {
+    out += `<span class="tooltip-trigger relative inline-flex items-center text-rose-400"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg><span class="tooltip-box">Đang giảm sức mạnh</span></span>`;
+  }
+  return out;
 }
 
 function renderCompCard(comp) {
@@ -1872,8 +1893,8 @@ function renderCompCard(comp) {
           <!-- Region 2: Info, Trait Pills & Tags -->
           <div class="xl:w-[255px] shrink-0 space-y-1.5">
             <div class="flex items-center gap-1.5 flex-wrap">
+              ${renderTrendBadge(comp)}
               <h3 class="font-bold text-[15px] text-white tracking-tight leading-tight">${escapeHtml(cleanDisplayName(comp.name))}</h3>
-              ${comp.trend ? `<span class="text-emerald-400 font-black text-sm leading-none">${escapeHtml(comp.trend)}</span>` : ''}
             </div>
 
             <div class="flex flex-wrap items-center gap-1">
@@ -1891,23 +1912,12 @@ function renderCompCard(comp) {
             </div>
           </div>
 
-          <!-- Region 3: Core & Flex Circular Champion Strip -->
-          <div class="flex-1 min-w-0 flex items-start gap-2 overflow-x-auto pb-0.5">
-            <div class="shrink-0">
-              <div class="text-[10px] font-semibold tracking-wide text-slate-400 mb-1">Tướng chính</div>
-              <div class="flex items-start gap-0.5">
-                ${(comp.core || []).map(u => renderUnitStrip(u, false)).join('')}
-              </div>
+          <!-- Region 3: Unified MetaTFT-style Champion Grid (wraps cleanly on mobile, zero horizontal scroll) -->
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-start gap-x-2 gap-y-2.5">
+              ${(comp.core || []).map(u => renderUnitStrip(u, false)).join('')}
+              ${(comp.flex || []).map(u => renderUnitStrip(u, true)).join('')}
             </div>
-            ${(comp.flex || []).length ? `
-              <div class="w-px self-stretch bg-white/[0.07] my-1 shrink-0"></div>
-              <div class="shrink-0">
-                <div class="text-[10px] font-semibold tracking-wide text-slate-500 mb-1">Có thể thay</div>
-                <div class="flex items-start gap-0.5">
-                  ${(comp.flex || []).map(u => renderUnitStrip(u, true)).join('')}
-                </div>
-              </div>
-            ` : ''}
           </div>
 
           <!-- Region 4: Stats & Action Buttons -->

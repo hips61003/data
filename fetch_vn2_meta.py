@@ -403,9 +403,56 @@ def main():
         })
     augs_out.sort(key=lambda x: x["avg"])
 
-    # Sort comps by Tier then Avg placement
-    tier_rank = {"S+": 0, "S": 1, "A": 2, "B": 3, "C": 4, "D": 5}
-    comps_out.sort(key=lambda c: (tier_rank.get(c["tier"], 9), c["statsVN2"]["avg"]))
+    # MetaTFT.com-style relative 5-tier ranking (S, A, B, C, D) by composite score (Avg Place + Pick Rate stability)
+    if comps_out:
+        comps_out.sort(key=lambda c: (c["statsVN2"]["avg"] - min(c["statsVN2"]["pick"], 8.0) * 0.03))
+        total_c = len(comps_out)
+        for i, c in enumerate(comps_out):
+            pct = i / max(total_c, 1)
+            if pct < 0.15:
+                c["tier"] = "S"
+            elif pct < 0.40:
+                c["tier"] = "A"
+            elif pct < 0.65:
+                c["tier"] = "B"
+            elif pct < 0.85:
+                c["tier"] = "C"
+            else:
+                c["tier"] = "D"
+        tier_rank = {"S": 0, "A": 1, "B": 2, "C": 3, "D": 4}
+        comps_out.sort(key=lambda c: (tier_rank.get(c["tier"], 9), c["statsVN2"]["avg"]))
+
+    # Compute real MetaTFT-style power trend (up2/up/down/down2 + hot) vs previous comps.json
+    prev_avg_map = {}
+    if os.path.exists(OUTPUT_PATH):
+        try:
+            prev_data = json.load(open(OUTPUT_PATH, "r", encoding="utf-8"))
+            prev_list = prev_data if isinstance(prev_data, list) else prev_data.get("comps", [])
+            for pc in prev_list:
+                pavg = (pc.get("statsVN2") or pc.get("stats") or {}).get("avg")
+                if pavg is not None:
+                    prev_avg_map[pc.get("id", "")] = float(pavg)
+        except Exception:
+            pass
+
+    for c in comps_out:
+        st = c["statsVN2"]
+        c["hot"] = bool(st["win"] >= 18.0 or st["pick"] >= 5.0)
+        prev_avg = prev_avg_map.get(c["id"])
+        if prev_avg is not None:
+            delta = prev_avg - st["avg"]  # positive = improved placement!
+            if delta >= 0.12:
+                c["trend"] = "up2"
+            elif delta >= 0.04:
+                c["trend"] = "up"
+            elif delta <= -0.12:
+                c["trend"] = "down2"
+            elif delta <= -0.04:
+                c["trend"] = "down"
+            else:
+                c["trend"] = ""
+        else:
+            c["trend"] = "up" if c["tier"] == "S" else ("down" if c["tier"] == "D" else "")
 
     vn_tz = datetime.timezone(datetime.timedelta(hours=7))
     updated_str = datetime.datetime.now(vn_tz).strftime("%H:%M %d/%m")
