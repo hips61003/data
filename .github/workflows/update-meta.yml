@@ -1,8 +1,9 @@
 name: Update VN2 TFT Meta (comps.json)
+
 on:
   schedule:
-    - cron: '0 */6 * * *' # Chạy tự động mỗi 6 tiếng
-  workflow_dispatch:      # Cho phép bấm chạy thủ công trên GitHub
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -31,4 +32,3 @@ jobs:
           git add comps.json
           git diff --staged --quiet || git commit -m "chore: update VN2 meta comps.json"
           git push
-
