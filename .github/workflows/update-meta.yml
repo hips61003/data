@@ -1,8 +1,8 @@
-name: Update VN2 TFT Meta (comps.json)
+name: Update VN2 TFT Meta
 
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -12,23 +12,18 @@ jobs:
   update-meta:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
       - name: Fetch VN2 Meta from Riot API
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
         run: python3 fetch_vn2_meta.py
-
-      - name: Commit and push comps.json & rolling cache
+      - name: Commit updated comps.json
         run: |
           git config user.name "DataTFT Bot"
-          git config user.email "actions@github.com"
-          git add comps.json history_matches.json
-          git diff --staged --quiet || git commit -m "chore: update VN meta comps.json (72h rolling)"
+          git config user.email "bot@datatft.local"
+          git add comps.json history_matches.json || true
+          git diff --staged --quiet || git commit -m "Auto-update VN2 TFT meta"
           git push
