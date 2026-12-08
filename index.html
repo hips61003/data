@@ -629,7 +629,8 @@ const METATFT_COM_CHAMP_SLUG = {
   'Renata Glasc': 'renata',
   'Baron Nashor': 'baronnashor',
   "K'Sante": 'ksante',
-  "Kai'Sa": 'kaisa'
+  "Kai'Sa": 'kaisa',
+  'Akali': 'akalitruedamage'
 };
 
 function getMetaTftComChampSlug(name) {
@@ -809,6 +810,32 @@ function renderItemBadge(itemName, size = 'sm') {
   let mtftComUrl = '';
   let mtftCcUrl = '';
   let label = formatItemName(itemName);
+
+  const isEmblem = /^ấn\s+/i.test(String(itemName || '').trim()) || /emblem/i.test(String(itemName || ''));
+  if (isEmblem) {
+    const sNum = getSeasonNum();
+    const rawCore = String(itemName || '')
+      .replace(/^ấn\s+/i, '')
+      .replace(/^(DA|TFT\d*)[_\s]+/i, '')
+      .replace(/^Item[_\s]+/i, '')
+      .replace(/[_\s]*emblem(item)?/gi, '')
+      .trim();
+    const cleanCore = cleanDisplayName(rawCore);
+    const tSlug = (TRAIT_SLUG[cleanCore] || TRAIT_SLUG[rawCore] || normalizeTraitKey(rawCore) || normalizeTraitKey(cleanCore)).replace(/[^a-z0-9]/g, '');
+    const altSlug = tSlug === 'rock' ? 'demonvision' : (tSlug === 'hyperpop' ? 'glitterbomb' : tSlug);
+    const ddTraitUrl = DDRAGON_TRAIT_ICONS[tSlug] || DDRAGON_TRAIT_ICONS[normalizeTraitKey(cleanCore)] || '';
+    const fb1 = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${altSlug}${sNum}_emblem.png`;
+    const fb2 = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${tSlug}_emblem.png`;
+    const fb3 = ddTraitUrl || `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft${sNum}_item_${tSlug}emblemitem.png`;
+    const primary = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${tSlug}${sNum}_emblem.png`;
+    return `
+      <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-purple-400/70 ring-1 ring-purple-300/35 overflow-hidden shrink-0 shadow-md" style="background:linear-gradient(135deg,#7e22ce,#3b0764);color:#e9d5ff;">
+        <img src="${primary}" data-fb1="${fb1}" data-fb2="${fb2}" data-fb3="${fb3}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t && this.src!==this.dataset.fb1){this.dataset.t='1';this.src=this.dataset.fb1;}else if((!this.dataset.t || this.dataset.t==='1') && this.src!==this.dataset.fb2){this.dataset.t='2';this.src=this.dataset.fb2;}else if(this.dataset.t!=='3' && this.dataset.fb3 && this.src!==this.dataset.fb3){this.dataset.t='3';this.src=this.dataset.fb3;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
+        <span class="hidden w-full h-full items-center justify-center text-purple-200">${ITEM_SVG.emblem}</span>
+        <span class="tooltip-box">${escapeHtml(label)}</span>
+      </span>
+    `;
+  }
 
   if (pair) {
     mtftComUrl = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${pair[0]}.png`;
@@ -2965,10 +2992,32 @@ function getAugRarityBadge(rarity) {
   return { hex: 'background:linear-gradient(135deg,#e2e8f0,#64748b);color:#0f172a;', pill: 'bg-slate-400/15 text-slate-300 border-slate-400/35' };
 }
 
+function getActiveAugmentsList() {
+  if (Array.isArray(state.apiAugments) && state.apiAugments.length > 0 && getSeasonNum() !== '19') {
+    return state.apiAugments.map((a, idx) => {
+      const avg = Number(a.avg) || 4.2;
+      const tier = avg <= 3.9 ? 'S' : avg <= 4.2 ? 'A' : avg <= 4.5 ? 'B' : 'C';
+      const rarity = /III|Prismatic|3$/i.test(a.id || '') ? 'Kim Cương' : (/II|Gold|2$/i.test(a.id || '') ? 'Vàng' : 'Bạc');
+      return {
+        id: a.id || ('aug-' + idx),
+        name: a.name || cleanDisplayName(a.id),
+        icon: a.icon || '',
+        rarity,
+        tier,
+        cat: 'Giao tranh',
+        stages: ['2-1', '3-2', '4-2'],
+        desc: `Đồng bộ tự động từ Riot API VN2 (${state.patchVersion}) · TB ${avg.toFixed(2)} · Top 4 ${a.top4 || 50}% (${a.games || 0} trận).`
+      };
+    });
+  }
+  return AUGMENTS_DATA;
+}
+
 function renderAugmentsView() {
   const af = state.augFilters;
   const q = af.search.trim().toLowerCase();
-  const filtered = AUGMENTS_DATA.filter(a => {
+  const augSource = getActiveAugmentsList();
+  const filtered = augSource.filter(a => {
     if (af.rarity !== 'Tất cả' && a.rarity !== af.rarity) return false;
     if (af.cat !== 'Tất cả' && a.cat !== af.cat) return false;
     if (af.stage !== 'Mọi vòng' && !(a.stages || []).includes(af.stage)) return false;
@@ -2976,17 +3025,17 @@ function renderAugmentsView() {
     return true;
   });
 
-  const countAll = AUGMENTS_DATA.length;
-  const countPris = AUGMENTS_DATA.filter(a => a.rarity === 'Kim Cương').length;
-  const countGold = AUGMENTS_DATA.filter(a => a.rarity === 'Vàng').length;
-  const countSilv = AUGMENTS_DATA.filter(a => a.rarity === 'Bạc').length;
+  const countAll = augSource.length;
+  const countPris = augSource.filter(a => a.rarity === 'Kim Cương').length;
+  const countGold = augSource.filter(a => a.rarity === 'Vàng').length;
+  const countSilv = augSource.filter(a => a.rarity === 'Bạc').length;
 
   return `
     <div class="space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pt-1">
         <div>
           <h1 class="text-2xl font-black text-white">Lõi Công Nghệ ĐTCL ${escapeHtml(state.seasonLabel)}</h1>
-          <p class="text-xs text-slate-400 mt-0.5">Danh sách Lõi Nâng Cấp bản 19.1 phân theo bậc Bạc, Vàng, Kim Cương và vòng xuất hiện.</p>
+          <p class="text-xs text-slate-400 mt-0.5">Danh sách Lõi Nâng Cấp bản ${escapeHtml(state.patchVersion)} phân theo bậc Bạc, Vàng, Kim Cương và vòng xuất hiện.</p>
         </div>
         <div class="text-xs text-slate-400">Hiển thị <strong class="text-white">${filtered.length}</strong> / ${countAll} lõi tiêu biểu</div>
       </div>

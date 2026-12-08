@@ -214,12 +214,20 @@ def translate_vi(raw: str, bucket: str, dd_assets: dict) -> str:
 
 def build_champ_icons(uname: str, dd_champs: dict, season_num: str = "19"):
     slug = norm_key(uname)
-    metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_{slug}{season_num}.png" if slug else ""
-    dd_url = dd_champs.get(slug, "")
+    cdn_slug = "akalitruedamage" if slug == "akali" else slug
+    metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_{cdn_slug}{season_num}.png" if cdn_slug else ""
+    dd_url = dd_champs.get(slug) or dd_champs.get(cdn_slug) or ""
     return metatft_url or dd_url, dd_url
 
-def build_item_icon(raw_it: str, dd_items: dict):
-    slug = norm_key(re.sub(r"^(DA|TFT\d*)_Item_", "", str(raw_it or ""), flags=re.I))
+def build_item_icon(raw_it: str, dd_items: dict, season_num: str = "19"):
+    s = str(raw_it or "")
+    if "emblem" in s.lower():
+        raw_slug = re.sub(r"^(da|tft\d*)[_\s]+", "", s.lower())
+        raw_slug = re.sub(r"^item[_\s]+", "", raw_slug)
+        raw_slug = re.sub(r"[^a-z0-9_]", "", raw_slug)
+        metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_{raw_slug}.png" if raw_slug else ""
+        return dd_items.get(norm_key(s)) or metatft_url
+    slug = norm_key(re.sub(r"^(DA|TFT\d*)_Item_", "", s, flags=re.I))
     metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_{slug}.png" if slug else ""
     return metatft_url or dd_items.get(slug, "")
 
