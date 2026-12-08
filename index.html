@@ -170,7 +170,8 @@
     .hex-board {
       display: flex;
       flex-direction: column;
-      gap: 5px;
+      gap: 10px;
+      padding: 8px 0 12px;
       user-select: none;
     }
     .hex-row { display: flex; gap: 6px; }
@@ -338,15 +339,6 @@
       </div>
 
       <div class="flex items-center gap-2 shrink-0">
-        <button id="openSearchModalBtn" class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/[0.05] border border-white/[0.09] hover:border-sky-400/50 text-xs text-slate-400 hover:text-slate-200 transition">
-          <i data-lucide="search" class="w-3.5 h-3.5"></i>
-          <span class="hidden md:inline">Tìm kiếm</span>
-          <kbd class="hidden sm:inline px-1.5 py-0.5 text-[10px] rounded bg-[#090d16] text-slate-300 border border-white/[0.1]">⌘K</kbd>
-        </button>
-        <button id="openJsonModalBtn" title="Nhập / Xuất comps.json" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/[0.05] border border-white/[0.09] hover:border-gold/60 text-xs font-medium text-slate-300 hover:text-gold transition">
-          <i data-lucide="file-json" class="w-3.5 h-3.5"></i>
-          <span class="hidden sm:inline">JSON</span>
-        </button>
         <span class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/[0.05] border border-white/[0.09] text-xs font-bold text-slate-100">
           <svg width="16" height="11" viewBox="0 0 30 20" class="rounded-[2px] shrink-0"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.8,9.5 22.6,9.5 17.9,12.9 19.7,18.4 15,15 10.3,18.4 12.1,12.9 7.4,9.5 13.2,9.5" fill="#ffff00"/></svg>
           VI
@@ -385,7 +377,7 @@
           <div class="font-semibold text-slate-200 mb-2">Tin tức &amp; Dữ liệu</div>
           <ul class="space-y-1.5">
             <li><button class="hover:text-sky-400 transition" data-footer-view="news">Cập nhật &amp; Hướng dẫn 19.1</button></li>
-            <li><button id="footerJsonBtn" class="hover:text-sky-400 transition">Nhập / Xuất comps.json</button></li>
+            
           </ul>
         </div>
       </div>
@@ -418,8 +410,23 @@
         <button id="closeJsonModalBtn" class="p-1 text-slate-400 hover:text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
       </div>
       <div class="p-4 space-y-3">
-        <p class="text-xs text-slate-400">Xuất toàn bộ dữ liệu đội hình ra file <code class="text-gold">comps.json</code> hoặc dán JSON tùy chỉnh để cập nhật ngay danh sách đội hình.</p>
-        <textarea id="jsonTextarea" rows="12" class="w-full bg-[#070b12] border border-white/[0.09] rounded-xl p-3 font-mono text-xs text-slate-200 focus:outline-none focus:border-gold"></textarea>
+        <div class="rounded-xl bg-[#070b12]/90 border border-white/[0.09] p-3 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-gold">Liên kết API trực tiếp (JSON Endpoint)</span>
+            <span id="apiSourceBadge" class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold">API Mặc định</span>
+          </div>
+          <div class="flex flex-wrap sm:flex-nowrap items-center gap-2">
+            <input id="apiEndpointDisplay" type="text" readonly class="flex-1 min-w-0 bg-white/[0.04] border border-white/[0.08] rounded-lg px-2.5 py-1.5 font-mono text-[11px] text-sky-300 focus:outline-none" />
+            <button id="copyApiUrlBtn" class="px-2.5 py-1.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-[11px] font-semibold text-sky-200 border border-sky-400/30 transition shrink-0">Chép link API</button>
+            <a id="openApiUrlLink" href="https://hips61003.github.io/data/comps.json" target="_blank" rel="noopener" class="px-2.5 py-1.5 rounded-lg bg-white/[0.06] hover:bg-white/[0.12] text-[11px] font-semibold text-slate-200 border border-white/[0.08] transition shrink-0">Mở API</a>
+          </div>
+          <div class="flex flex-wrap sm:flex-nowrap items-center gap-2 pt-1 border-t border-white/[0.06]">
+            <input id="customApiUrlInput" type="url" placeholder="Liên kết API ngoài (vd: https://domain.com/comps.json)..." class="flex-1 min-w-0 bg-white/[0.03] border border-white/[0.08] rounded-lg px-2.5 py-1.5 text-[11px] text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-gold" />
+            <button id="connectApiUrlBtn" class="px-2.5 py-1.5 rounded-lg bg-gold hover:bg-goldHover text-[11px] font-bold text-slate-950 transition shrink-0">Kết nối API</button>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400">Hoặc xuất toàn bộ dữ liệu ra file <code class="text-gold">comps.json</code> / dán JSON tùy chỉnh bên dưới để áp dụng ngay:</p>
+        <textarea id="jsonTextarea" rows="10" class="w-full bg-[#070b12] border border-white/[0.09] rounded-xl p-3 font-mono text-xs text-slate-200 focus:outline-none focus:border-gold"></textarea>
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2">
             <button id="downloadJsonBtn" class="px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-white/[0.12] text-xs font-medium text-white border border-white/[0.08] transition">Tải xuống comps.json</button>
@@ -493,7 +500,17 @@ const ITEM_ASSET_MAP = {
   'Áo Choàng Gai': ['bramblevest', 'TFT_Item_BrambleVest', '3075'],
   'Găng Đạo Tặc': ['thiefsgloves', 'TFT_Item_ThiefsGloves', '3067'],
   'Nanh Nashor': ['nashorstooth', 'TFT_Item_Leviathan', '3115'],
-  'Thịnh Nộ Thủy Quái': ['krakensfury', 'TFT_Item_RunaansHurricane', '3085']
+  'Thịnh Nộ Thủy Quái': ['krakensfury', 'TFT_Item_RunaansHurricane', '3085'],
+  'Kiếm B.F.': ['bfsword', 'TFT_Item_BFSword', '1038'],
+  'Cung Gỗ': ['recurvebow', 'TFT_Item_RecurveBow', '1043'],
+  'Gậy Quá Khổ': ['needlesslylargerod', 'TFT_Item_NeedlesslyLargeRod', '1058'],
+  'Nước Mắt Nữ Thần': ['tearofthegoddess', 'TFT_Item_TearOfTheGoddess', '3070'],
+  'Giáp Lưới': ['chainvest', 'TFT_Item_ChainVest', '1031'],
+  'Áo Choàng Bạc': ['negatroncloak', 'TFT_Item_NegatronCloak', '1057'],
+  'Đai Khổng Lồ': ['giantsbelt', 'TFT_Item_GiantsBelt', '1011'],
+  'Găng Đấu Tập': ['sparringgloves', 'TFT_Item_SparringGloves', '1018'],
+  'Xẻng Vàng': ['spatula', 'TFT_Item_Spatula', ''],
+  'Chảo Vàng': ['fryingpan', 'TFT_Item_FryingPan', '']
 };
 
 const CHAMP_DDRAGON_KEY = {
@@ -637,20 +654,99 @@ function cleanDisplayName(raw) {
   Object.entries(TRAIT_EN_TO_VI).forEach(([en, vi]) => {
     out = out.replace(new RegExp(`\\b${en}\\b`, 'gi'), vi);
   });
+  const nk = normalizeTraitKey(raw);
+  if (nk && DDRAGON_VI_NAMES.traits[nk]) return DDRAGON_VI_NAMES.traits[nk];
+  if (nk && DDRAGON_VI_NAMES.champions[nk]) return DDRAGON_VI_NAMES.champions[nk];
   return out.replace(/\s+/g, ' ').trim() || String(raw || '');
+}
+
+const ITEM_SLUG_TO_VI = (() => {
+  const map = {
+    dragonsclaw: 'Vuốt Rồng',
+    quicksilver: 'Áo Choàng Thủy Ngân',
+    giantslayer: 'Diệt Khổng Lồ',
+    madredsbloodrazor: 'Diệt Khổng Lồ',
+    protectorsvow: 'Lời Thề Hộ Vệ',
+    frozenheart: 'Lời Thề Hộ Vệ',
+    steadfastheart: 'Trái Tim Kiên Định',
+    nightharvester: 'Trái Tim Kiên Định',
+    tacticianscrown: 'Vương Miện Chiến Thuật',
+    forceofnature: 'Vương Miện Chiến Thuật',
+    tacticianscape: 'Áo Choàng Chiến Thuật',
+    tacticiansshield: 'Khiên Chiến Thuật',
+    runaanshurricane: 'Cuồng Cung Runaan',
+    statikkshiv: 'Dao Điện Statikk',
+    redemption: 'Dây Chuyền Chuộc Tội',
+    guardbreaker: 'Chùy Đoản Côn',
+    powergauntlet: 'Chùy Đoản Côn',
+    spectralgauntlet: 'Giáp Vai Nguyệt Thần',
+    unstableconcoction: 'Bàn Tay Công Lý',
+    guardianangel: 'Áo Choàng Bóng Tối',
+    rapidfirecannon: 'Bùa Đỏ',
+    leviathan: 'Nanh Nashor',
+    bfsword: 'Kiếm B.F.',
+    recurvebow: 'Cung Gỗ',
+    needlesslylargerod: 'Gậy Quá Khổ',
+    tearofthegoddess: 'Nước Mắt Nữ Thần',
+    chainvest: 'Giáp Lưới',
+    negatroncloak: 'Áo Choàng Bạc',
+    giantsbelt: 'Đai Khổng Lồ',
+    sparringgloves: 'Găng Đấu Tập',
+    spatula: 'Xẻng Vàng',
+    fryingpan: 'Chảo Vàng'
+  };
+  Object.entries(ITEM_ASSET_MAP).forEach(([vi, arr]) => {
+    if (arr && arr[0]) map[arr[0].toLowerCase()] = vi;
+    if (arr && arr[1]) {
+      const k = arr[1].replace(/^TFT\d*_Item_/i, '').toLowerCase();
+      if (!map[k]) map[k] = vi;
+    }
+  });
+  return map;
+})();
+
+function formatItemName(raw) {
+  const s = String(raw || '').trim();
+  if (!s) return '';
+  if (ITEM_ASSET_MAP[s]) return s;
+  // Handle Emblems like DA_KDA19_Emblem or DA_Item_Rock19Emblem
+  if (/emblem/i.test(s)) {
+    const core = cleanDisplayName(s.replace(/emblem(item)?/gi, ''));
+    return core ? `Ấn ${core}` : 'Ấn Tộc/Hệ';
+  }
+  const stripped = s
+    .replace(/^(DA|TFT\d*)[_\s]+/i, '')
+    .replace(/^Item[_\s]+/i, '')
+    .replace(/19/g, '');
+  const slug = stripped.toLowerCase().replace(/[^a-z0-9]/g, '');
+  if (ITEM_SLUG_TO_VI[slug]) return ITEM_SLUG_TO_VI[slug];
+  const ink = normalizeTraitKey(s);
+  if (ink && DDRAGON_VI_NAMES.items[ink]) return DDRAGON_VI_NAMES.items[ink];
+  // Fallback: split CamelCase cleanly with zero DA_ prefix
+  const spaced = stripped
+    .replace(/[_]+/g, ' ')
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return spaced || cleanDisplayName(s);
 }
 
 function getChampIconUrl(name) {
   const raw = String(name || '').trim();
+  const nk = normalizeTraitKey(raw);
+  if (API_CHAMP_ICONS[nk]) return API_CHAMP_ICONS[nk];
+  const sNum = getSeasonNum();
   const compact = raw.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9]/g, '');
-  if (compact.endsWith('19')) {
+  if (/(1[5-9]|2\d)$/.test(compact)) {
     return `https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_${compact}.png`;
   }
   const slug = getMetaTftComChampSlug(raw);
-  return `https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_${slug}19.png`;
+  return `https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_${slug}${sNum}.png`;
 }
 
 function getChampFallbackUrl(name) {
+  const nk = normalizeTraitKey(name);
+  if (API_CHAMP_DD_ICONS[nk]) return API_CHAMP_DD_ICONS[nk];
   const clean = cleanDisplayName(name).replace(/(KDA|Indie|TrueDamage|Pop)$/i, '').trim();
   const key = CHAMP_DDRAGON_KEY[name] || CHAMP_DDRAGON_KEY[clean] || clean.replace(/[^a-zA-Z]/g, '');
   if (!key) return '';
@@ -712,7 +808,7 @@ function renderItemBadge(itemName, size = 'sm') {
   const dim = size === 'sm' ? 'w-[16px] h-[16px]' : 'w-6 h-6';
   let mtftComUrl = '';
   let mtftCcUrl = '';
-  let label = cleanDisplayName(itemName);
+  let label = formatItemName(itemName);
 
   if (pair) {
     mtftComUrl = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${pair[0]}.png`;
@@ -734,11 +830,14 @@ function renderItemBadge(itemName, size = 'sm') {
   }
 
   if (mtftComUrl) {
-    const rawSlug = String(itemName || '').replace(/^(TFT\d*|DA|Item)[\s_]+/gi, '').replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
-    const fb2Url = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft_item_${rawSlug}.png`;
+    const rawSlug = pair ? pair[0] : String(itemName || '').replace(/^(TFT\d*|DA|Item)[\s_]+/gi, '').replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+    const fb1Url = `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft_item_${rawSlug}.png`;
+    const fb2Url = (pair && pair[2])
+      ? `https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VER}/img/item/${pair[2]}.png`
+      : `https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/${rawSlug}.png`;
     return `
       <span class="tooltip-trigger relative inline-flex items-center justify-center ${dim} rounded-[4px] border border-[#0a0e16] ring-1 ring-white/25 overflow-hidden shrink-0 shadow-md" style="background:${m.grad};color:${m.border};">
-        <img src="${mtftComUrl}" data-fb1="${fb2Url}" data-fb2="https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/${String(itemName || '').toLowerCase().replace(/[^a-z0-9_]/g, '')}.png" data-fb3="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'){this.dataset.t='2';this.src=this.dataset.fb2;}else if(this.dataset.t==='2'&&this.dataset.fb3){this.dataset.t='3';this.src=this.dataset.fb3;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
+        <img src="${mtftComUrl}" data-fb1="${fb1Url}" data-fb2="${fb2Url}" data-fb3="${mtftCcUrl}" alt="${escapeHtml(label)}" loading="lazy" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'&&this.dataset.fb2){this.dataset.t='2';this.src=this.dataset.fb2;}else if(this.dataset.t==='2'&&this.dataset.fb3){this.dataset.t='3';this.src=this.dataset.fb3;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" />
         <span class="hidden w-full h-full items-center justify-center text-[8px] font-extrabold text-slate-100">${escapeHtml(label.slice(0,2).toUpperCase())}</span>
         <span class="tooltip-box">${escapeHtml(label)}</span>
       </span>
@@ -752,14 +851,113 @@ function renderItemBadge(itemName, size = 'sm') {
   `;
 }
 
-function renderStarsSvg(count) {
-  const fill = count === 3 ? '#fbbf24' : '#cbd5e1';
-  const glow = count === 3 ? 'drop-shadow(0 0 4px rgba(251,191,36,0.65))' : '';
-  let out = `<span class="inline-flex items-center gap-[1px]" style="filter:${glow}">`;
-  for (let i = 0; i < count; i++) {
-    out += `<svg width="9" height="9" viewBox="0 0 24 24" fill="${fill}"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
+const DDRAGON_TRAIT_ICONS = {};
+const API_CHAMP_ICONS = {};
+const API_CHAMP_DD_ICONS = {};
+const DDRAGON_AUGMENT_ICONS = {};
+const DDRAGON_VI_NAMES = { champions: {}, traits: {}, items: {}, augments: {} };
+
+function getSeasonNum() {
+  const m = String(state && state.patchVersion || '19.1').match(/^(\d+)/);
+  return m ? m[1] : '19';
+}
+
+const ITEM_RECIPES = {
+  'Vô Cực Kiếm': ['Kiếm B.F.', 'Găng Đấu Tập'],
+  'Cuồng Đao Guinsoo': ['Cung Gỗ', 'Gậy Quá Khổ'],
+  'Thú Tượng Thạch Giáp': ['Giáp Lưới', 'Áo Choàng Bạc'],
+  'Ngọn Giáo Shojin': ['Kiếm B.F.', 'Nước Mắt Nữ Thần'],
+  'Găng Bảo Thạch': ['Gậy Quá Khổ', 'Găng Đấu Tập'],
+  'Bàn Tay Công Lý': ['Nước Mắt Nữ Thần', 'Găng Đấu Tập'],
+  'Áo Choàng Bóng Tối': ['Kiếm B.F.', 'Giáp Lưới'],
+  'Huyết Kiếm': ['Kiếm B.F.', 'Áo Choàng Bạc'],
+  'Quyền Năng Khổng Lồ': ['Cung Gỗ', 'Giáp Lưới'],
+  'Móng Vuốt Sterak': ['Kiếm B.F.', 'Đai Khổng Lồ'],
+  'Giáp Máu Warmog': ['Đai Khổng Lồ', 'Đai Khổng Lồ'],
+  'Giáp Tâm Linh': ['Nước Mắt Nữ Thần', 'Đai Khổng Lồ'],
+  'Quỷ Thư Morello': ['Gậy Quá Khổ', 'Đai Khổng Lồ'],
+  'Trượng Hư Vô': ['Cung Gỗ', 'Nước Mắt Nữ Thần'],
+  'Kiếm Tử Thần': ['Kiếm B.F.', 'Kiếm B.F.'],
+  'Cung Xanh': ['Cung Gỗ', 'Găng Đấu Tập'],
+  'Mũ Thích Nghi': ['Nước Mắt Nữ Thần', 'Áo Choàng Bạc'],
+  'Vương Miện Hoàng Gia': ['Gậy Quá Khổ', 'Giáp Lưới'],
+  'Mũ Phù Thủy Rabadon': ['Gậy Quá Khổ', 'Gậy Quá Khổ'],
+  'Chùy Đoản Côn': ['Găng Đấu Tập', 'Đai Khổng Lồ'],
+  'Bùa Xanh': ['Nước Mắt Nữ Thần', 'Nước Mắt Nữ Thần'],
+  'Bùa Đỏ': ['Cung Gỗ', 'Cung Gỗ'],
+  'Giáp Vai Nguyệt Thần': ['Áo Choàng Bạc', 'Đai Khổng Lồ'],
+  'Áo Choàng Lửa': ['Giáp Lưới', 'Đai Khổng Lồ'],
+  'Quyền Trượng Thiên Thần': ['Gậy Quá Khổ', 'Nước Mắt Nữ Thần'],
+  'Kiếm Súng Hextech': ['Kiếm B.F.', 'Gậy Quá Khổ'],
+  'Nỏ Sét': ['Gậy Quá Khổ', 'Áo Choàng Bạc'],
+  'Áo Choàng Gai': ['Giáp Lưới', 'Giáp Lưới'],
+  'Găng Đạo Tặc': ['Găng Đấu Tập', 'Găng Đấu Tập'],
+  'Nanh Nashor': ['Cung Gỗ', 'Đai Khổng Lồ'],
+  'Thịnh Nộ Thủy Quái': ['Cung Gỗ', 'Áo Choàng Bạc'],
+  'Vuốt Rồng': ['Áo Choàng Bạc', 'Áo Choàng Bạc'],
+  'Áo Choàng Thủy Ngân': ['Áo Choàng Bạc', 'Găng Đấu Tập'],
+  'Diệt Khổng Lồ': ['Kiếm B.F.', 'Cung Gỗ'],
+  'Lời Thề Hộ Vệ': ['Giáp Lưới', 'Nước Mắt Nữ Thần'],
+  'Trái Tim Kiên Định': ['Giáp Lưới', 'Găng Đấu Tập']
+};
+
+const BASE_COMPONENT_META = {
+  'Kiếm B.F.': ['bfsword', '1038', 'TFT_Item_BFSword'],
+  'Cung Gỗ': ['recurvebow', '1043', 'TFT_Item_RecurveBow'],
+  'Gậy Quá Khổ': ['needlesslylargerod', '1058', 'TFT_Item_NeedlesslyLargeRod'],
+  'Nước Mắt Nữ Thần': ['tearofthegoddess', '3070', 'TFT_Item_TearOfTheGoddess'],
+  'Giáp Lưới': ['chainvest', '1031', 'TFT_Item_ChainVest'],
+  'Áo Choàng Bạc': ['negatroncloak', '1057', 'TFT_Item_NegatronCloak'],
+  'Đai Khổng Lồ': ['giantsbelt', '1011', 'TFT_Item_GiantsBelt'],
+  'Găng Đấu Tập': ['sparringgloves', '1018', 'TFT_Item_SparringGloves']
+};
+
+function normalizeTraitKey(str) {
+  return String(str || '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/^da[_\s]+/, '')
+    .replace(/^tft\d*[_\s]+/, '')
+    .replace(/(1[5-9]|2\d)$/, '')
+    .replace(/[^a-z0-9]/g, '');
+}
+
+function renderStarsSvg(count, compact = false) {
+  const n = Math.max(1, Math.min(3, Number(count) || 2));
+  const fill = n === 3 ? '#fbbf24' : (n === 2 ? '#e2e8f0' : '#d97706');
+  const size = compact ? (n === 3 ? 10 : 9) : (n === 3 ? 12 : 10);
+  const glow = n === 3
+    ? 'drop-shadow(0 0 5px rgba(251,191,36,0.85))'
+    : 'drop-shadow(0 1px 2px rgba(0,0,0,0.85))';
+  let out = `<span class="inline-flex items-center gap-[0.5px]" style="filter:${glow}" title="${n} sao">`;
+  for (let i = 0; i < n; i++) {
+    out += `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill}" stroke="#090d16" stroke-width="2.1" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
   }
   return out + '</span>';
+}
+
+function getTraitIconCandidates(rawName, cleanName) {
+  const urls = [];
+  const slug = TRAIT_SLUG[cleanName] || TRAIT_SLUG[rawName] || '';
+  const keys = [
+    normalizeTraitKey(rawName),
+    normalizeTraitKey(cleanName),
+    normalizeTraitKey(slug)
+  ].filter(Boolean);
+  for (const k of keys) {
+    if (DDRAGON_TRAIT_ICONS[k] && !urls.includes(DDRAGON_TRAIT_ICONS[k])) {
+      urls.push(DDRAGON_TRAIT_ICONS[k]);
+    }
+  }
+  const rawCompact = normalizeTraitKey(rawName) || normalizeTraitKey(slug);
+  if (rawCompact) {
+    urls.push(`https://cdn.metatft.com/cdn-cgi/image/width=32,height=32,format=auto/https://cdn.metatft.com/file/metatft/traits/da_${rawCompact}19.png`);
+    urls.push(`https://cdn.metatft.com/file/metatft/traits/da_${rawCompact}19.png`);
+    urls.push(`https://cdn.metatft.com/file/metatft/traits/${rawCompact}.png`);
+  }
+  const kebabSlug = cleanName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  if (kebabSlug) urls.push(`https://metatft.cc/tft/set19/traits/${kebabSlug}.svg`);
+  return urls;
 }
 
 function renderTraitPill(traitStr, compact = false) {
@@ -768,16 +966,10 @@ function renderTraitPill(traitStr, compact = false) {
   const name = cleanDisplayName(rawName);
   const count = match ? parseInt(match[2], 10) : 1;
   const tierClass = count >= 7 ? 'trait-prismatic' : count >= 4 ? 'trait-gold' : count >= 3 ? 'trait-silver' : 'trait-bronze';
-  const slug = TRAIT_SLUG[name] || TRAIT_SLUG[rawName];
-  const rawCompact = rawName.toLowerCase().replace(/^da[_\s]+/, '').replace(/[^a-z0-9]/g, '');
-  const rawComSlug = rawCompact.endsWith('19')
-    ? rawCompact
-    : (slug ? slug.replace(/-/g, '') + '19' : (rawCompact ? rawCompact + '19' : ''));
-  const kebabSlug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const fbSlug = `https://metatft.cc/tft/set19/traits/${kebabSlug}.svg`;
+  const candidates = getTraitIconCandidates(rawName, name);
   const traitFallbackSvg = `<svg viewBox="0 0 24 24" class="w-2.5 h-2.5 text-slate-950/90" fill="currentColor"><polygon points="12 2 15.5 8.5 22 12 15.5 15.5 12 22 8.5 15.5 2 12 8.5 8.5"/></svg>`;
-  const iconHtml = rawComSlug
-    ? `<img src="https://cdn.metatft.com/file/metatft/traits/da_${rawComSlug}.png" data-fb="${fbSlug}" alt="" class="w-2.5 h-2.5 brightness-0 opacity-90" onerror="if(!this.dataset.tried && this.dataset.fb){this.dataset.tried='1';this.src=this.dataset.fb;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" /><span class="hidden items-center justify-center">${traitFallbackSvg}</span>`
+  const iconHtml = candidates.length
+    ? `<img src="${candidates[0]}" data-fbs="${escapeHtml(candidates.slice(1).join('|'))}" alt="" class="w-3 h-3 object-contain brightness-0 opacity-90" onerror="const list=(this.dataset.fbs||'').split('|').filter(Boolean);if(list.length){this.src=list.shift();this.dataset.fbs=list.join('|');}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" /><span class="hidden items-center justify-center">${traitFallbackSvg}</span>`
     : `<span class="inline-flex items-center justify-center">${traitFallbackSvg}</span>`;
   if (compact) {
     return `
@@ -1574,8 +1766,9 @@ const state = {
   totalBoards: 0,
   comps: loadStoredComps(),
   pinned: loadPinned(),
-  expandedCompId: null,
-  expandedTab: 'items',
+  expandedCompId: 's19-ionic-gwen-zeri',
+  expandedTab: 'options',
+  expandedOption: 'early',
   expandedStage: 'late',
   expandedLevel: 9,
   expandedFlip: false,
@@ -1773,23 +1966,31 @@ function renderHexBoardHtml(units, flip = false, interactive = false) {
       const cellClass = u ? `occupied cost-${cost}-hex` : '';
       const dataAttr = interactive ? `data-hex-rc="${r}-${c}"` : '';
       let inner = '';
+      let overlay = '';
+      const dispName = u ? cleanDisplayName(u.name) : '';
       if (u) {
         const url = getChampIconUrl(u.name);
         inner = `
           ${url
-            ? `<img src="${url}" alt="${escapeHtml(u.name)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-               <span class="hidden w-full h-full items-center justify-center text-[11px] font-bold text-white bg-slate-800">${getChampInitials(u.name)}</span>`
-            : `<span class="w-full h-full flex items-center justify-center text-[11px] font-bold text-white bg-slate-800">${getChampInitials(u.name)}</span>`
+            ? `<img src="${url}" alt="${escapeHtml(dispName)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+               <span class="hidden w-full h-full items-center justify-center text-[11px] font-bold text-white bg-slate-800">${getChampInitials(dispName)}</span>`
+            : `<span class="w-full h-full flex items-center justify-center text-[11px] font-bold text-white bg-slate-800">${getChampInitials(dispName)}</span>`
           }
-          <span class="absolute top-0.5 left-1/2 -translate-x-1/2 pointer-events-none z-20">${renderStarsSvg(u.stars || 2)}</span>
           ${u.slots === 2 ? `<span class="absolute top-1.5 right-0.5 text-[8px] px-1 rounded bg-purple-600 text-white font-bold z-20">2 Ô</span>` : ''}
-          <span class="absolute bottom-0.5 inset-x-0 text-center text-[8px] font-semibold text-white bg-black/80 px-0.5 truncate z-20">${escapeHtml(u.name)}</span>
+          <span class="absolute bottom-2.5 inset-x-0 text-center text-[8px] font-semibold text-white bg-black/75 px-0.5 truncate z-20">${escapeHtml(dispName)}</span>
+        `;
+        const hexItems = (u.items || []).slice(0, 3).map(it => renderItemBadge(it, 'sm')).join('');
+        const showHexStars = interactive || Number(u.stars) === 3;
+        overlay = `
+          ${showHexStars ? `<span class="absolute -top-2.5 left-1/2 -translate-x-1/2 px-1 py-[1px] rounded-full bg-[#090d16]/90 border border-white/10 pointer-events-none z-30 shadow">${renderStarsSvg(u.stars || 2, true)}</span>` : ''}
+          ${hexItems ? `<div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 flex items-center justify-center gap-[2px] z-30">${hexItems}</div>` : ''}
         `;
       }
       html += `
-        <div class="hex-cell ${cellClass}" ${dataAttr} title="${u ? escapeHtml(u.name + (u.items && u.items.length ? ' · ' + u.items.join(', ') : '')) : 'Ô trống'}">
+        <div class="hex-cell ${cellClass}" ${dataAttr} title="${u ? escapeHtml(dispName + (u.items && u.items.length ? ' · ' + u.items.map(formatItemName).join(', ') : '')) : 'Ô trống'}">
           <div class="hex-shape"></div>
           <div class="hex-shape-inner">${inner}</div>
+          ${overlay}
         </div>
       `;
     }
@@ -1834,7 +2035,7 @@ const LOCK_SVG = `<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stro
 function renderUnitStrip(unit, isFlex = false) {
   return `
     <div class="flex flex-col items-center w-[56px] shrink-0 transition-opacity duration-150 ${isFlex ? 'opacity-80 hover:opacity-100' : ''}">
-      <div class="h-3 flex items-center justify-center mb-0.5">${renderStarsSvg(unit.stars || 2)}</div>
+      <div class="h-4 flex items-center justify-center mb-1">${renderStarsSvg(unit.stars || 2)}</div>
       <div class="relative">
         ${renderChampAvatar(unit.name, 'w-10 h-10', 'rounded-full')}
         ${unit.unlock ? `<span title="Cần mở khóa" class="absolute -top-0.5 -left-0.5 w-[17px] h-[17px] rounded-full bg-[#0a0f1a] border border-amber-400/90 text-amber-300 flex items-center justify-center shadow-md">${LOCK_SVG}</span>` : ''}
@@ -1982,12 +2183,268 @@ function getUnitsForLevel(comp, lvl) {
   return getStageUnits(comp, lvl <= 5 ? 'early' : lvl <= 7 ? 'mid' : 'late');
 }
 
+
+const LATE_5COST_FLEX = ['Mel', 'Gwen', 'Thresh', 'Aurora', 'Kayle', 'Smeech', 'Vladimir', 'Jinx'];
+
+function buildCompLevelData(comp) {
+  const all = [...(comp.core || []), ...(comp.flex || [])];
+  const byCost = [...all].sort((a, b) => (CHAMP_COST[cleanDisplayName(a.name)] || 3) - (CHAMP_COST[cleanDisplayName(b.name)] || 3));
+  const coreNames = new Set(all.map(u => cleanDisplayName(u.name)));
+
+  // Early Def boards (Lv4, 5, 6, 7): use explicit levelBoards if present, else assemble lowest-cost synergy curve
+  const earlyRows = [4, 5, 6, 7].map((lv, idx) => {
+    let units = [];
+    if (comp.levelBoards && comp.levelBoards[lv]) {
+      units = comp.levelBoards[lv].map(n => {
+        const f = all.find(u => cleanDisplayName(u.name) === cleanDisplayName(n));
+        return f || { name: n, stars: lv <= 5 ? 1 : 2 };
+      });
+    } else {
+      units = byCost.slice(0, lv).map(u => ({
+        name: u.name,
+        stars: lv <= 5 ? Math.min(u.stars || 2, 2) : (u.stars || 2),
+        items: lv >= 6 ? (u.items || []).slice(0, 1) : []
+      }));
+    }
+    const estWin = [46.4, 58.2, 54.8, 57.5][idx];
+    return { lv, units, estWin };
+  });
+
+  // Lv7 / Lv8 / Lv9 / Lv10 variants: prefer real Riot API levelVariants if available
+  const isFast9 = (comp.playstyle || '').includes('9');
+  const isReroll = (comp.playstyle || '').includes('Cấp 6') || (comp.playstyle || '').includes('Cấp 7') || (comp.playstyle || '').includes('Reroll');
+  const defaultPcts = isFast9 ? { 7: 1.8, 8: 26.4, 9: 56.2, 10: 15.6 } : isReroll ? { 7: 28.5, 8: 44.2, 9: 22.8, 10: 4.5 } : { 7: 3.2, 8: 38.5, 9: 47.1, 10: 11.2 };
+  const baseAvg = (comp.stats && comp.stats.avg) || 3.95;
+
+  const variants = {};
+  [7, 8, 9, 10].forEach(lv => {
+    const apiV = comp.levelVariants && comp.levelVariants[String(lv)];
+    if (apiV && Array.isArray(apiV.units) && apiV.units.length > 0) {
+      variants[String(lv)] = {
+        pct: apiV.pct,
+        avg: apiV.avg,
+        fromApi: true,
+        units: apiV.units.map((u, idx) => {
+          const match = all.find(x => cleanDisplayName(x.name) === cleanDisplayName(u.name));
+          return {
+            name: u.name,
+            stars: u.stars || (match && match.stars) || 2,
+            items: (match && match.items) || [],
+            rate: u.rate || 80,
+            isCapAdd: lv >= 9 && idx >= 8,
+            row: match && typeof match.row === 'number' ? match.row : (idx < 4 ? 0 : 3),
+            col: match && typeof match.col === 'number' ? match.col : (idx % 7)
+          };
+        })
+      };
+    } else {
+      let units = all.slice(0, Math.min(lv, all.length)).map((u, idx) => ({ ...u, isCapAdd: lv >= 9 && idx >= 8 }));
+      if (units.length < lv) {
+        const extras = LATE_5COST_FLEX.filter(n => !coreNames.has(n));
+        let ei = 0;
+        while (units.length < lv && ei < extras.length) {
+          units.push({
+            name: extras[ei++],
+            stars: 2,
+            items: [],
+            rate: lv === 10 ? 52 : 64,
+            isCapAdd: true,
+            row: units.length % 2 === 0 ? 0 : 3,
+            col: units.length % 7
+          });
+        }
+      }
+      const delta = lv === 7 ? 0.65 : lv === 8 ? 0.15 : lv === 9 ? -0.25 : -0.78;
+      variants[String(lv)] = {
+        pct: defaultPcts[lv],
+        avg: Math.max(1.8, +(baseAvg + delta).toFixed(2)),
+        fromApi: false,
+        units
+      };
+    }
+  });
+
+  // Horizontal MetaTFT leveling curve
+  const timeline = isFast9
+    ? [['Cấp 4', '2-1'], ['Cấp 5', '2-5'], ['Cấp 6', '3-2'], ['Cấp 7', '3-5'], ['Cấp 8', '4-2'], ['Cấp 9', '5-1'], ['Cấp 10', '6-2']]
+    : isReroll
+    ? [['Cấp 4', '2-1'], ['Cấp 5', '2-5'], ['Cấp 6', '3-2'], ['Cấp 7', '4-1'], ['Cấp 8', '5-1'], ['Cấp 9', '6-1'], ['Cấp 10', '7-1']]
+    : [['Cấp 4', '-'], ['Cấp 5', '2-5'], ['Cấp 6', '3-2'], ['Cấp 7', '3-6'], ['Cấp 8', '4-2'], ['Cấp 9', '5-3'], ['Cấp 10', '7-1']];
+
+  return { earlyRows, variants, timeline };
+}
+
+function renderMiniSquareChamp(u, highlightCap = false) {
+  const disp = cleanDisplayName(u.name);
+  const cost = CHAMP_COST[disp] || 3;
+  const costBorder = cost === 5 ? 'border-amber-400' : cost === 4 ? 'border-fuchsia-500' : cost === 3 ? 'border-sky-400' : cost === 2 ? 'border-emerald-400' : 'border-slate-500';
+  const url = getChampIconUrl(u.name);
+  const isThreeStar = Number(u.stars) === 3;
+  const itemIcons = (u.items || []).slice(0, 3).map(it => renderItemBadge(it, 'sm')).join('');
+  return `
+    <div class="flex flex-col items-center w-[54px] shrink-0">
+      <div class="h-3.5 flex items-center justify-center mb-0.5">${isThreeStar ? renderStarsSvg(3, true) : ''}</div>
+      <div class="relative w-10 h-10 rounded-md overflow-hidden border-2 ${costBorder} bg-slate-900 shadow-sm ${highlightCap ? 'ring-2 ring-amber-400/70' : ''}">
+        <img src="${url}" alt="${escapeHtml(disp)}" class="w-full h-full object-cover" onerror="const fb=getChampFallbackUrl('${escapeHtml(disp)}');if(!this.dataset.fb && fb){this.dataset.fb='1';this.src=fb;}else{this.style.display='none';}" />
+        ${highlightCap ? `<span class="absolute top-0 right-0 bg-amber-400 text-slate-950 text-[8px] font-black px-1 leading-tight rounded-bl">+Lv</span>` : ''}
+      </div>
+      <div class="flex items-center justify-center gap-[2px] -mt-1.5 z-10 min-h-[16px]">${itemIcons}</div>
+      <span class="text-[9.5px] text-slate-300 truncate w-full text-center mt-0.5 leading-tight" title="${escapeHtml(disp)}">${escapeHtml(disp)}</span>
+    </div>
+  `;
+}
+
+function computeRealCarouselPriority(comp) {
+  const counts = {};
+  (comp.core || []).forEach(u => {
+    (u.items || []).forEach(rawIt => {
+      const vi = formatItemName(rawIt);
+      const parts = ITEM_RECIPES[vi];
+      if (parts) {
+        parts.forEach(p => { counts[p] = (counts[p] || 0) + 1; });
+      }
+    });
+  });
+  const sorted = Object.entries(counts)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([name, count]) => ({ name, count }));
+  if (sorted.length) return sorted;
+  if (comp.componentPriority && comp.componentPriority.length) return comp.componentPriority;
+  return [{ name: 'Kiếm B.F.', count: 3 }, { name: 'Cung Gỗ', count: 2 }, { name: 'Gậy Quá Khổ', count: 2 }, { name: 'Giáp Lưới', count: 2 }, { name: 'Đai Khổng Lồ', count: 2 }];
+}
+
+function renderComponentPriorityStrip(comp) {
+  const list = computeRealCarouselPriority(comp);
+  return list.map((cp, idx) => {
+    const meta = BASE_COMPONENT_META[cp.name];
+    const iconEl = meta
+      ? `<span class="inline-flex items-center justify-center w-7 h-7 rounded-[5px] border border-white/20 overflow-hidden bg-[#0c1220] shadow-md"><img src="https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/tft_item_${meta[0]}.png" data-fb1="https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_${meta[0]}.png" data-fb2="https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VER}/img/item/${meta[1]}.png" data-fb3="https://metatft.cc/art/items/${meta[2]}.webp" alt="${escapeHtml(cp.name)}" class="w-full h-full object-cover" onerror="if(!this.dataset.t){this.dataset.t='1';this.src=this.dataset.fb1;}else if(this.dataset.t==='1'){this.dataset.t='2';this.src=this.dataset.fb2;}else if(this.dataset.t==='2'){this.dataset.t='3';this.src=this.dataset.fb3;}" /></span>`
+      : renderItemBadge(cp.name, 'md');
+    return `
+      <div class="inline-flex items-center gap-1.5">
+        <div class="tooltip-trigger relative inline-flex items-center justify-center">
+          ${iconEl}
+          <span class="absolute -bottom-1 -right-1 px-1 rounded bg-[#070b14] border border-white/25 text-[9px] font-extrabold text-amber-300 leading-tight shadow">×${cp.count}</span>
+          <span class="tooltip-box">${escapeHtml(cp.name)} (cần ${cp.count} mảnh)</span>
+        </div>
+        ${idx < list.length - 1 ? `<span class="text-slate-600 text-[11px] font-bold">›</span>` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
 function renderExpandedPanel(comp) {
   const tab = state.expandedTab;
   const stageUnits = comp.levelBoards ? getUnitsForLevel(comp, state.expandedLevel) : getStageUnits(comp, state.expandedStage);
 
   let bodyHtml = '';
-  if (tab === 'quickstart') {
+  if (tab === 'options') {
+    const lvData = buildCompLevelData(comp);
+    const activeOpt = state.expandedOption || 'early';
+    const previewUnits = activeOpt === 'early'
+      ? (lvData.variants['9'] ? lvData.variants['9'].units.slice(0, 8) : [...(comp.core || []), ...(comp.flex || [])].slice(0, 8))
+      : ((lvData.variants[activeOpt] && lvData.variants[activeOpt].units) || []);
+
+    let leftPanelHtml = '';
+    if (activeOpt === 'early') {
+      leftPanelHtml = `
+        <div class="divide-y divide-white/[0.06]">
+          ${lvData.earlyRows.map(row => `
+            <div class="py-2.5 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="w-11 text-xs font-bold text-slate-200 shrink-0">Cấp ${row.lv}</span>
+                <div class="flex flex-wrap items-start gap-1.5">
+                  ${row.units.map(u => renderMiniSquareChamp(u, false)).join('')}
+                </div>
+              </div>
+              <div class="text-right shrink-0 pl-2">
+                <div class="text-sm font-extrabold text-white tabular">${row.estWin.toFixed(1)}%</div>
+                <div class="text-[10px] text-slate-400">Def gợi ý</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <div class="mt-2 pt-2 border-t border-white/[0.06] text-[11px] text-slate-400 flex items-center gap-1.5">
+          <i data-lucide="info" class="w-3.5 h-3.5 text-sky-400 shrink-0"></i>
+          <span>Riot API chỉ trả bàn cờ cuối trận nên khung def Cấp 4–7 được gợi ý tự động theo tướng rẻ cùng Tộc/Hệ; bấm <strong>Cấp 7–10</strong> để xem biến thể lên cấp thực tế.</span>
+        </div>
+      `;
+    } else {
+      const v = lvData.variants[activeOpt];
+      const lvNum = parseInt(activeOpt, 10);
+      const capAdvice = lvNum === 10
+        ? 'Lên Cấp 10 (6-2 / 7-1) kẹp thêm 5 tiền đa dụng hoặc kích mốc Tộc/Hệ cao nhất để tối đa trần sức mạnh.'
+        : lvNum === 9
+        ? 'Lên Cấp 9 (5-1 / 5-3) bổ sung 5 tiền gánh sát thương phụ hoặc khống chế diện rộng.'
+        : lvNum === 8
+        ? 'Khung bài tiêu chuẩn ở Cấp 8 (4-2): ổn định tướng 4 tiền 2★ trước khi tích tiền lên Cấp 9.'
+        : 'Khung bài giữ máu/reroll ở Cấp 7: nâng các tướng 3 tiền chủ lực hoặc giữ chuỗi thắng để lên cấp.';
+      leftPanelHtml = `
+        <div class="space-y-3 pt-1">
+          <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-lg bg-white/[0.03] border border-white/[0.07]">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-extrabold text-white">Khung bài Cấp ${lvNum}</span>
+              <span class="text-[10px] px-2 py-0.5 rounded-full ${v.fromApi ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-sky-500/15 text-sky-300 border border-sky-500/30'} font-semibold">${v.fromApi ? 'Dữ liệu Riot API VN2' : 'Biến thể chuẩn'}</span>
+            </div>
+            <div class="flex items-center gap-3 text-xs tabular">
+              <span class="text-slate-400">Tỷ lệ gặp: <strong class="text-white">${v.pct}%</strong></span>
+              <span class="text-slate-400">Hạng TB: <strong class="text-amber-300">${v.avg !== null ? v.avg.toFixed(2) : '—'}</strong></span>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-start gap-2 py-1">
+            ${v.units.map(u => renderMiniSquareChamp(u, !!u.isCapAdd)).join('')}
+          </div>
+          <div class="p-2.5 rounded-lg bg-sky-500/[0.07] border border-sky-400/20 text-[11px] text-sky-100 leading-relaxed">
+            <strong class="text-sky-300">Cách def lên Cấp ${lvNum}:</strong> ${capAdvice}
+          </div>
+        </div>
+      `;
+    }
+
+    bodyHtml = `
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 bg-[#080c14]/85 border border-white/[0.07] rounded-xl p-3.5">
+          <div class="flex flex-wrap items-center gap-1 border-b border-white/[0.08] pb-2.5 mb-1">
+            <button data-exp-opt="early" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${activeOpt === 'early' ? 'bg-white/[0.1] text-white border border-sky-400/50' : 'text-slate-400 hover:text-white'}">
+              Đầu Trận
+            </button>
+            ${['7', '8', '9', '10'].map(lv => `
+              <button data-exp-opt="${lv}" class="px-3 py-1 rounded-lg text-center transition ${activeOpt === lv ? 'bg-white/[0.1] text-white border border-sky-400/50' : 'text-slate-400 hover:text-white'}">
+                <div class="text-xs font-bold leading-tight">Cấp ${lv}</div>
+                <div class="text-[10px] ${activeOpt === lv ? 'text-sky-300' : 'text-slate-500'} tabular">${lvData.variants[lv].pct}%</div>
+              </button>
+            `).join('')}
+          </div>
+          ${leftPanelHtml}
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col justify-center">
+          <div class="bg-[#080c14]/85 border border-white/[0.07] rounded-xl p-4 space-y-4">
+            <div>
+              <div class="text-center text-xs font-bold text-slate-200 mb-2">Lên Cấp: <span class="text-sky-300">${escapeHtml(comp.playstyle)}</span></div>
+              <div class="grid grid-cols-7 gap-1 text-center">
+                ${lvData.timeline.map(([lvLabel, stage]) => `
+                  <div class="py-1">
+                    <div class="text-[10px] font-semibold text-slate-400">${lvLabel}</div>
+                    <div class="text-[11px] font-bold text-slate-100 mt-0.5 inline-flex items-center justify-center gap-0.5 tabular">
+                      ${stage === '-' ? '<span class="text-slate-500">-</span>' : `<svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>${stage}`}
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-2.5 border-t border-white/[0.06]">
+              <div class="text-center text-[11px] font-semibold text-slate-300 mb-2.5">Ưu Tiên Vòng Đi Chợ</div>
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                ${renderComponentPriorityStrip(comp)}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  } else if (tab === 'quickstart') {
     bodyHtml = `
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-7 space-y-3">
@@ -2068,11 +2525,11 @@ function renderExpandedPanel(comp) {
             ${renderChampAvatar(u.name, 'w-12 h-12', 'rounded-full')}
             <div class="min-w-0 flex-1">
               <div class="flex items-center gap-2">
-                <span class="font-bold text-sm text-white">${escapeHtml(u.name)}</span>
+                <span class="font-bold text-sm text-white">${escapeHtml(cleanDisplayName(u.name))}</span>
                 ${renderStarsSvg(u.stars || 2)}
               </div>
               <div class="flex flex-wrap gap-1.5 mt-1.5">
-                ${u.items.map(it => `<span class="inline-flex items-center gap-1.5 text-[11px] px-2 py-0.5 rounded-md bg-white/[0.05] border border-white/[0.08] text-slate-200">${renderItemBadge(it, 'sm')} ${escapeHtml(it)}</span>`).join('')}
+                ${u.items.map(it => `<span class="inline-flex items-center gap-1.5 text-[11px] px-2 py-0.5 rounded-md bg-white/[0.05] border border-white/[0.08] text-slate-200">${renderItemBadge(it, 'sm')} ${escapeHtml(formatItemName(it))}</span>`).join('')}
               </div>
             </div>
           </div>
@@ -2129,6 +2586,7 @@ function renderExpandedPanel(comp) {
     <div class="relative z-10 border-t border-white/[0.08] bg-[#0c111d]/95 px-4 pb-4 pt-2">
       <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.07] mb-3.5">
         <div class="flex items-center gap-1 overflow-x-auto">
+          <button data-exp-tab="options" class="sub-tab ${tab === 'options' ? 'active' : ''}">Tùy Chọn &amp; Lên Cấp</button>
           <button data-exp-tab="items" class="sub-tab ${tab === 'items' ? 'active' : ''}">Trang bị</button>
           <button data-exp-tab="positioning" class="sub-tab ${tab === 'positioning' ? 'active' : ''}">Gợi ý xếp vị trí</button>
           <button data-exp-tab="gold" class="sub-tab ${tab === 'gold' ? 'active' : ''}">Tiêu vàng</button>
@@ -2211,7 +2669,7 @@ function renderCompsView() {
         </div>
         <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-xs text-slate-300 self-start sm:self-auto">
           <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
-          <span>Bản ${escapeHtml(state.patchVersion)} · ${escapeHtml(state.updatedLabel)}${state.totalBoards ? ' · ' + state.totalBoards.toLocaleString('vi-VN') + ' bàn đấu (72h)' : ''}</span>
+          <span>Bản ${escapeHtml(state.patchVersion)} · ${escapeHtml(state.updatedLabel)}${state.totalBoards ? ' · ' + state.totalBoards.toLocaleString('vi-VN') + ' bàn đấu' : ''}</span>
         </div>
       </div>
 
@@ -2414,7 +2872,7 @@ function renderDetailView() {
                   ${renderChampAvatar(u.name, 'w-11 h-11', 'rounded-full')}
                   <div>
                     <div class="flex items-center gap-1.5">
-                      <span class="font-bold text-sm text-white">${escapeHtml(u.name)}</span>
+                      <span class="font-bold text-sm text-white">${escapeHtml(cleanDisplayName(u.name))}</span>
                       ${renderStarsSvg(u.stars || 2)}
                       ${u.unlock ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">Cần mở khóa</span>` : ''}
                     </div>
@@ -2422,7 +2880,7 @@ function renderDetailView() {
                   </div>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                  ${(u.items || []).length ? u.items.map(it => `<span class="inline-flex items-center gap-1.5 text-[11px] px-2 py-1 rounded-md bg-white/[0.05] border border-white/[0.08] text-slate-200">${renderItemBadge(it, 'sm')} ${escapeHtml(it)}</span>`).join('') : '<span class="text-xs text-slate-500">Đồ linh hoạt / hỗ trợ</span>'}
+                  ${(u.items || []).length ? u.items.map(it => `<span class="inline-flex items-center gap-1.5 text-[11px] px-2 py-1 rounded-md bg-white/[0.05] border border-white/[0.08] text-slate-200">${renderItemBadge(it, 'sm')} ${escapeHtml(formatItemName(it))}</span>`).join('') : '<span class="text-xs text-slate-500">Đồ linh hoạt / hỗ trợ</span>'}
                 </div>
               </div>
             `).join('')}
@@ -2470,15 +2928,32 @@ const AUG_EN_SLUG = {
   'cau-hoi-phuc-1': 'harmacist1'
 };
 
+function getAugmentIconUrl(aug) {
+  if (aug && aug.icon) return aug.icon;
+  const keys = [
+    normalizeTraitKey(aug && aug.id),
+    normalizeTraitKey(aug && aug.name),
+    normalizeTraitKey(aug && AUG_EN_SLUG[aug.id])
+  ].filter(Boolean);
+  for (const k of keys) {
+    if (DDRAGON_AUGMENT_ICONS[k]) return DDRAGON_AUGMENT_ICONS[k];
+  }
+  const slug = (aug && AUG_EN_SLUG[aug.id]) || ((aug && (aug.iconSlug || aug.id)) || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  return slug ? `https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/${slug}.png` : '';
+}
+
 function renderAugmentIcon(aug, st) {
   const svg = AUG_CAT_SVG[aug.cat] || AUG_CAT_SVG['Giao tranh'];
   const slug = AUG_EN_SLUG[aug.id] || (aug.iconSlug || aug.id || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const imgUrl = `https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/${slug}.png`;
+  const primaryUrl = getAugmentIconUrl(aug);
+  const fbUrl = slug ? `https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/${slug}.png` : '';
   return `
     <span class="w-9 h-10 shrink-0 p-[2px] flex items-center justify-center relative" style="clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);${st.hex}">
       <span class="w-full h-full flex items-center justify-center bg-[#0c1220]" style="clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);color:${aug.rarity === 'Kim Cương' ? '#bae6fd' : aug.rarity === 'Vàng' ? '#fde047' : '#cbd5e1'};">
-        <img src="${imgUrl}" alt="" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.style.display='inline-flex';" />
-        <span class="hidden w-full h-full items-center justify-center">${svg}</span>
+        ${primaryUrl
+          ? `<img src="${primaryUrl}" data-fb="${fbUrl}" alt="" class="w-full h-full object-cover" onerror="if(!this.dataset.t && this.dataset.fb && this.src!==this.dataset.fb){this.dataset.t='1';this.src=this.dataset.fb;}else{this.style.display='none';this.nextElementSibling.style.display='inline-flex';}" /><span class="hidden w-full h-full items-center justify-center">${svg}</span>`
+          : `<span class="w-full h-full flex items-center justify-center">${svg}</span>`
+        }
       </span>
     </span>
   `;
@@ -2711,7 +3186,7 @@ function renderDataView() {
       ` : `
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
           ${(state.apiItems.length ? state.apiItems.filter(x => !q || cleanDisplayName(x.name).toLowerCase().includes(q)) : items.map(it => ({ id: it, name: it, avg: null, top4: null, games: null }))).map(it => {
-            const disp = cleanDisplayName(it.name);
+            const disp = formatItemName(it.name);
             const m = getItemMeta(disp);
             return `
               <button data-quick-search-champ="${escapeHtml(disp)}" class="p-3 rounded-xl glass-bar hover:border-sky-400/50 flex items-center justify-between gap-2.5 text-left transition">
@@ -2854,7 +3329,8 @@ function attachViewListeners() {
     el.addEventListener('click', () => {
       const id = el.dataset.toggleComp;
       state.expandedCompId = state.expandedCompId === id ? null : id;
-      state.expandedTab = 'items';
+      state.expandedTab = 'options';
+      state.expandedOption = 'early';
       state.expandedStage = 'late';
       renderApp();
     });
@@ -2893,6 +3369,9 @@ function attachViewListeners() {
   document.querySelectorAll('[data-exp-tab]').forEach(el => {
     el.addEventListener('click', () => { state.expandedTab = el.dataset.expTab; renderApp(); });
   });
+  document.querySelectorAll('[data-exp-opt]').forEach(el => {
+    el.addEventListener('click', () => { state.expandedOption = el.dataset.expOpt; renderApp(); });
+  });
   document.querySelectorAll('[data-exp-stage]').forEach(el => {
     el.addEventListener('click', () => { state.expandedStage = el.dataset.expStage; renderApp(); });
   });
@@ -2903,7 +3382,8 @@ function attachViewListeners() {
     el.addEventListener('click', () => {
       const id = el.dataset.jumpComp;
       state.expandedCompId = id;
-      state.expandedTab = 'items';
+      state.expandedTab = 'options';
+      state.expandedOption = 'early';
       state.expandedLevel = 9;
       renderApp();
       const card = document.querySelector(`[data-comp-card="${id}"]`);
@@ -3102,7 +3582,39 @@ function renderModalSearchResults(query) {
   });
 }
 
+function getDefaultApiUrl() {
+  if (window.location.protocol !== 'file:' && window.location.origin && window.location.origin !== 'null') {
+    const base = window.location.href.split('?')[0].split('#')[0].replace(/index\.html$/i, '');
+    return (base.endsWith('/') ? base : base + '/') + 'comps.json';
+  }
+  return 'https://hips61003.github.io/data/comps.json';
+}
+
+function getActiveApiUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const qApi = params.get('api');
+  if (qApi && /^https?:\/\//i.test(qApi)) return qApi.trim();
+  const saved = localStorage.getItem('datatft_custom_api_url');
+  if (saved && /^https?:\/\//i.test(saved)) return saved.trim();
+  return getDefaultApiUrl();
+}
+
 function openJsonModal() {
+  const apiUrl = getActiveApiUrl();
+  const isCustom = apiUrl !== getDefaultApiUrl();
+  const disp = document.getElementById('apiEndpointDisplay');
+  const openLink = document.getElementById('openApiUrlLink');
+  const badge = document.getElementById('apiSourceBadge');
+  const customInp = document.getElementById('customApiUrlInput');
+  if (disp) disp.value = apiUrl;
+  if (openLink) openLink.href = apiUrl;
+  if (badge) {
+    badge.textContent = isCustom ? 'API Tùy chỉnh' : 'API Mặc định';
+    badge.className = isCustom
+      ? 'text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 font-semibold'
+      : 'text-[10px] px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold';
+  }
+  if (customInp) customInp.value = isCustom ? apiUrl : '';
   document.getElementById('jsonTextarea').value = JSON.stringify(state.comps, null, 2);
   document.getElementById('jsonModal').classList.remove('hidden');
 }
@@ -3155,12 +3667,9 @@ document.querySelectorAll('[data-footer-view]').forEach(btn => {
   btn.addEventListener('click', () => { state.view = btn.dataset.footerView; window.scrollTo({ top: 0, behavior: 'smooth' }); renderApp(); });
 });
 
-document.getElementById('openSearchModalBtn').addEventListener('click', openSearchModal);
 document.getElementById('closeSearchModalBtn').addEventListener('click', () => document.getElementById('searchModal').classList.add('hidden'));
 document.getElementById('modalSearchInput').addEventListener('input', e => renderModalSearchResults(e.target.value));
 
-document.getElementById('openJsonModalBtn').addEventListener('click', openJsonModal);
-document.getElementById('footerJsonBtn').addEventListener('click', openJsonModal);
 document.getElementById('closeJsonModalBtn').addEventListener('click', () => document.getElementById('jsonModal').classList.add('hidden'));
 document.getElementById('copyJsonBtn').addEventListener('click', () => copyText(document.getElementById('jsonTextarea').value, 'Đã sao chép comps.json'));
 document.getElementById('downloadJsonBtn').addEventListener('click', () => {
@@ -3172,22 +3681,97 @@ document.getElementById('downloadJsonBtn').addEventListener('click', () => {
   URL.revokeObjectURL(a.href);
   showToast('Đã tải xuống comps.json');
 });
+function applyApiPayload(data, sourceLabel = '') {
+  const list = Array.isArray(data) ? data : (Array.isArray(data && data.comps) ? data.comps : []);
+  if (!list.length) return false;
+  if (!Array.isArray(data) && data.assets) {
+    if (data.assets.traits) Object.assign(DDRAGON_TRAIT_ICONS, data.assets.traits);
+    if (data.assets.champions) Object.assign(API_CHAMP_DD_ICONS, data.assets.champions);
+    if (data.assets.augments) Object.assign(DDRAGON_AUGMENT_ICONS, data.assets.augments);
+    if (data.assets.viNames) {
+      ['champions', 'traits', 'items', 'augments'].forEach(k => {
+        if (data.assets.viNames[k]) Object.assign(DDRAGON_VI_NAMES[k], data.assets.viNames[k]);
+      });
+    }
+  }
+  list.forEach(c => {
+    [...(c.core || []), ...(c.flex || [])].forEach(u => {
+      const nk = normalizeTraitKey(u.name);
+      if (nk && u.icon) API_CHAMP_ICONS[nk] = u.icon;
+      if (nk && u.ddragonIcon) API_CHAMP_DD_ICONS[nk] = u.ddragonIcon;
+    });
+  });
+  if (!Array.isArray(data) && Array.isArray(data.items)) state.apiItems = data.items;
+  if (!Array.isArray(data) && Array.isArray(data.augments)) state.apiAugments = data.augments;
+  if (!Array.isArray(data) && data.totalBoards) state.totalBoards = Number(data.totalBoards) || 0;
+  state.comps = list;
+  const detectedPatch = (!Array.isArray(data) && data.patch) || (list[0] && list[0].patch);
+  if (detectedPatch) {
+    state.patchVersion = String(detectedPatch);
+    const major = String(detectedPatch).split('.')[0];
+    if (/^\d+$/.test(major)) state.seasonLabel = 'Mùa ' + major;
+  }
+  if (!Array.isArray(data) && data.updatedAt) {
+    state.updatedLabel = 'Cập nhật ' + data.updatedAt;
+  } else if (sourceLabel) {
+    state.updatedLabel = sourceLabel;
+  }
+  if (state.expandedCompId && !state.comps.some(c => c.id === state.expandedCompId)) {
+    state.expandedCompId = state.comps[0] ? state.comps[0].id : null;
+  }
+  renderApp();
+  return true;
+}
+
+document.getElementById('copyApiUrlBtn').addEventListener('click', () => {
+  copyText(document.getElementById('apiEndpointDisplay').value, 'Đã sao chép link API');
+});
+
+document.getElementById('connectApiUrlBtn').addEventListener('click', async () => {
+  const url = (document.getElementById('customApiUrlInput').value || '').trim();
+  if (!url) {
+    localStorage.removeItem('datatft_custom_api_url');
+    showToast('Đã chuyển về API mặc định, đang tải lại...');
+    openJsonModal();
+    await loadExternalCompsJson(true);
+    return;
+  }
+  if (!/^https?:\/\//i.test(url)) {
+    showToast('Link API phải bắt đầu bằng https://');
+    return;
+  }
+  try {
+    showToast('Đang kết nối API...');
+    const res = await fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    if (!applyApiPayload(data, 'Đồng bộ API ngoài')) throw new Error('Không tìm thấy danh sách đội hình');
+    localStorage.setItem('datatft_custom_api_url', url);
+    document.getElementById('jsonModal').classList.add('hidden');
+    showToast(`Đã kết nối API (${state.comps.length} đội hình)`);
+  } catch (err) {
+    showToast('Không tải được API: ' + err.message);
+  }
+});
+
 document.getElementById('resetJsonBtn').addEventListener('click', () => {
+  localStorage.removeItem('datatft_custom_api_url');
   state.comps = JSON.parse(JSON.stringify(DEFAULT_COMPS));
   saveComps();
-  document.getElementById('jsonTextarea').value = JSON.stringify(state.comps, null, 2);
-  showToast('Đã khôi phục dữ liệu mặc định Bản 19.1');
+  openJsonModal();
+  showToast('Đã khôi phục dữ liệu & API mặc định');
   renderApp();
 });
+
 document.getElementById('applyJsonBtn').addEventListener('click', () => {
   try {
     const parsed = JSON.parse(document.getElementById('jsonTextarea').value);
-    if (!Array.isArray(parsed)) throw new Error('JSON phải là mảng đội hình');
-    state.comps = parsed;
+    const list = Array.isArray(parsed) ? parsed : (Array.isArray(parsed && parsed.comps) ? parsed.comps : null);
+    if (!list) throw new Error('JSON phải là mảng đội hình hoặc object có trường comps');
+    applyApiPayload(parsed, 'Dữ liệu JSON tùy chỉnh');
     saveComps();
     document.getElementById('jsonModal').classList.add('hidden');
-    showToast(`Đã cập nhật ${parsed.length} đội hình từ comps.json`);
-    renderApp();
+    showToast(`Đã cập nhật ${list.length} đội hình từ JSON`);
   } catch (err) {
     showToast('Lỗi JSON: ' + err.message);
   }
@@ -3217,33 +3801,91 @@ if (window.location.hash.startsWith('#comp=')) {
 
 renderApp();
 
-(async function loadExternalCompsJson() {
-  if (window.location.protocol === 'file:' || window.location.origin === 'null') return;
+async function loadExternalCompsJson(forceCustom = false) {
+  if (!forceCustom && (window.location.protocol === 'file:' || window.location.origin === 'null')) return;
   try {
-    const res = await fetch('./comps.json?t=' + Math.floor(Date.now() / 300000));
+    const apiUrl = getActiveApiUrl();
+    const target = apiUrl === getDefaultApiUrl() ? './comps.json' : apiUrl;
+    const sep = target.includes('?') ? '&' : '?';
+    const res = await fetch(target + sep + 't=' + Math.floor(Date.now() / 300000));
     if (!res.ok) return;
     const data = await res.json();
-    const list = Array.isArray(data) ? data : (Array.isArray(data.comps) ? data.comps : []);
-    if (!Array.isArray(data) && Array.isArray(data.items)) state.apiItems = data.items;
-    if (!Array.isArray(data) && Array.isArray(data.augments)) state.apiAugments = data.augments;
-    if (!Array.isArray(data) && data.totalBoards) state.totalBoards = Number(data.totalBoards) || 0;
-    if (list.length > 0) {
-      state.comps = list;
-      const detectedPatch = (!Array.isArray(data) && data.patch) || (list[0] && list[0].patch);
-      if (detectedPatch) {
-        state.patchVersion = String(detectedPatch);
-        const major = String(detectedPatch).split('.')[0];
-        if (/^\d+$/.test(major)) state.seasonLabel = 'Mùa ' + major;
-      }
-      if (!Array.isArray(data) && data.updatedAt) {
-        state.updatedLabel = 'Cập nhật ' + data.updatedAt;
-      } else {
-        state.updatedLabel = 'Đồng bộ Riot API VN2';
-      }
-      renderApp();
-    }
+    applyApiPayload(data, 'Đồng bộ Riot API VN2');
   } catch (e) {}
-})();
+}
+
+async function loadDDragonTraitIcons() {
+  if (window.location.protocol === 'file:' || window.location.origin === 'null') return;
+  try {
+    let ver = '16.23.1';
+    try {
+      const vRes = await fetch('https://ddragon.leagueoflegends.com/api/versions.json');
+      if (vRes.ok) {
+        const vers = await vRes.json();
+        if (Array.isArray(vers) && vers[0]) ver = vers[0];
+      }
+    } catch (e) {}
+    const [enRes, viRes, augEnRes, augViRes] = await Promise.allSettled([
+      fetch(`https://ddragon.leagueoflegends.com/cdn/${ver}/data/en_US/tft-trait.json`).then(r => r.ok ? r.json() : null),
+      fetch(`https://ddragon.leagueoflegends.com/cdn/${ver}/data/vi_VN/tft-trait.json`).then(r => r.ok ? r.json() : null),
+      fetch(`https://ddragon.leagueoflegends.com/cdn/${ver}/data/en_US/tft-augments.json`).then(r => r.ok ? r.json() : null),
+      fetch(`https://ddragon.leagueoflegends.com/cdn/${ver}/data/vi_VN/tft-augments.json`).then(r => r.ok ? r.json() : null),
+    ]);
+    let loaded = 0;
+    const traitIdToVi = {};
+    if (viRes.status === 'fulfilled' && viRes.value && viRes.value.data) {
+      Object.values(viRes.value.data).forEach(entry => {
+        if (entry && entry.id && entry.name) {
+          traitIdToVi[entry.id] = entry.name;
+          const nk = normalizeTraitKey(entry.id);
+          if (nk) DDRAGON_VI_NAMES.traits[nk] = entry.name;
+        }
+      });
+    }
+    if (enRes.status === 'fulfilled' && enRes.value && enRes.value.data) {
+      Object.values(enRes.value.data).forEach(entry => {
+        if (entry && entry.id && entry.name && traitIdToVi[entry.id]) {
+          const nk = normalizeTraitKey(entry.name);
+          if (nk) DDRAGON_VI_NAMES.traits[nk] = traitIdToVi[entry.id];
+        }
+      });
+    }
+    [enRes, viRes].forEach(result => {
+      if (result.status !== 'fulfilled' || !result.value || !result.value.data) return;
+      Object.values(result.value.data).forEach(entry => {
+        const full = entry && entry.image && entry.image.full;
+        if (!full) return;
+        const iconUrl = `https://ddragon.leagueoflegends.com/cdn/${ver}/img/tft-trait/${full}`;
+        [entry.id, entry.name].forEach(k => {
+          const nk = normalizeTraitKey(k);
+          if (nk) {
+            DDRAGON_TRAIT_ICONS[nk] = iconUrl;
+            loaded++;
+          }
+        });
+      });
+    });
+    [augEnRes, augViRes].forEach(result => {
+      if (result.status !== 'fulfilled' || !result.value || !result.value.data) return;
+      Object.values(result.value.data).forEach(entry => {
+        const full = entry && entry.image && entry.image.full;
+        if (!full) return;
+        const iconUrl = `https://ddragon.leagueoflegends.com/cdn/${ver}/img/tft-augment/${full}`;
+        [entry.id, entry.name].forEach(k => {
+          const nk = normalizeTraitKey(k);
+          if (nk) {
+            DDRAGON_AUGMENT_ICONS[nk] = iconUrl;
+            loaded++;
+          }
+        });
+      });
+    });
+    if (loaded > 0) renderApp();
+  } catch (e) {}
+}
+
+loadExternalCompsJson();
+loadDDragonTraitIcons();
 </script>
 </body>
 </html>

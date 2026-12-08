@@ -153,6 +153,76 @@ def assign_tier(avg_place: float, pick_rate: float) -> str:
     return "D"
 
 
+
+def norm_key(s: str) -> str:
+    cleaned = re.sub(r"^(da|tft\d*)[_\s]+", "", str(s or "").lower())
+    cleaned = re.sub(r"[^a-z0-9]", "", cleaned)
+    return re.sub(r"(1[5-9]|2\d)$", "", cleaned)
+
+def fetch_ddragon_assets():
+    """Fetch official Riot Data Dragon TFT icons AND official Vietnamese (vi_VN) names for all future sets."""
+    ver = "16.23.1"
+    champs, traits, items, augments = {}, {}, {}, {}
+    vi_names = {"champions": {}, "traits": {}, "items": {}, "augments": {}}
+    try:
+        req = urllib.request.Request("https://ddragon.leagueoflegends.com/api/versions.json", headers={"User-Agent": "DataTFT-MetaBot/2.0"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            vers = json.loads(r.read().decode("utf-8"))
+            if isinstance(vers, list) and vers:
+                ver = vers[0]
+    except Exception:
+        pass
+
+    for kind, target, folder, vi_bucket in (
+        ("tft-champion.json", champs, "tft-champion", "champions"),
+        ("tft-trait.json", traits, "tft-trait", "traits"),
+        ("tft-item.json", items, "tft-item", "items"),
+        ("tft-augments.json", augments, "tft-augment", "augments"),
+    ):
+        id_to_vi = {}
+        for lang in ("vi_VN", "en_US"):
+            url = f"https://ddragon.leagueoflegends.com/cdn/{ver}/data/{lang}/{kind}"
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "DataTFT-MetaBot/2.0"})
+                with urllib.request.urlopen(req, timeout=15) as r:
+                    payload = json.loads(r.read().decode("utf-8")).get("data", {})
+                for _, entry in payload.items():
+                    eid = str(entry.get("id") or "")
+                    ename = str(entry.get("name") or "").strip()
+                    full = (entry.get("image") or {}).get("full")
+                    if lang == "vi_VN" and ename:
+                        if eid:
+                            id_to_vi[eid] = ename
+                            vi_names[vi_bucket][norm_key(eid)] = ename
+                        vi_names[vi_bucket][norm_key(ename)] = ename
+                    elif lang == "en_US" and eid in id_to_vi and ename:
+                        vi_names[vi_bucket][norm_key(ename)] = id_to_vi[eid]
+                    if full:
+                        icon_url = f"https://ddragon.leagueoflegends.com/cdn/{ver}/img/{folder}/{full}"
+                        for raw_k in (eid, ename):
+                            nk = norm_key(raw_k)
+                            if nk and nk not in target:
+                                target[nk] = icon_url
+            except Exception:
+                continue
+    return {"ddragonVersion": ver, "champions": champs, "traits": traits, "items": items, "augments": augments, "viNames": vi_names}
+
+def translate_vi(raw: str, bucket: str, dd_assets: dict) -> str:
+    nk = norm_key(raw)
+    vi = (dd_assets.get("viNames") or {}).get(bucket, {}).get(nk)
+    return vi if vi else clean_name(raw)
+
+def build_champ_icons(uname: str, dd_champs: dict, season_num: str = "19"):
+    slug = norm_key(uname)
+    metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_{slug}{season_num}.png" if slug else ""
+    dd_url = dd_champs.get(slug, "")
+    return metatft_url or dd_url, dd_url
+
+def build_item_icon(raw_it: str, dd_items: dict):
+    slug = norm_key(re.sub(r"^(DA|TFT\d*)_Item_", "", str(raw_it or ""), flags=re.I))
+    metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_{slug}.png" if slug else ""
+    return metatft_url or dd_items.get(slug, "")
+
 def main():
     if not API_KEY:
         print("Missing RIOT_API_KEY environment variable.", file=sys.stderr)
@@ -256,6 +326,9 @@ def main():
 
     total_boards = len(all_boards)
     print(f"4/4 Clustering {total_boards} boards across {len(matches_db)} matches (Patch {detected_patch})...")
+    dd_assets = fetch_ddragon_assets()
+    season_num = str(detected_patch).split(".")[0] if "." in str(detected_patch) else "19"
+    print(f"Loaded Data Dragon {dd_assets['ddragonVersion']} (Set {season_num}): {len(dd_assets['champions'])} champs, {len(dd_assets['traits'])} traits, {len(dd_assets['items'])} items, {len(dd_assets['augments'])} augments.")
 
     # Greedy prototype clustering by Jaccard unit overlap
     clusters = []  # each: { proto: set, boards: [], ranks: set }
@@ -294,8 +367,9 @@ def main():
 
         for b in cl["boards"]:
             for tname, tnum, tstyle in b["tr"]:
-                trait_counter[f"{tname} {tnum}"] += 1
-                trait_style_score[tname] += tstyle * tnum
+                vi_tr = translate_vi(tname, "traits", dd_assets)
+                trait_counter[f"{vi_tr} {tnum}"] += 1
+                trait_style_score[vi_tr] += tstyle * tnum
             for uname, ustar, urar, uitems in b["un"]:
                 unit_counter[uname] += 1
                 unit_stars[uname].append(ustar)
@@ -321,9 +395,12 @@ def main():
             stars = max(set(unit_stars[uname]), key=unit_stars[uname].count)
             items = [it for it, _ in unit_items[uname].most_common(3)]
             is_core = idx < 4
+            c_icon, c_dd = build_champ_icons(uname, dd_assets["champions"], season_num)
             u_obj = {
                 "name": uname,
                 "stars": stars,
+                "icon": c_icon,
+                "ddragonIcon": c_dd,
                 "items": items if is_core else [],
                 "row": 0 if idx % 2 == 0 else 3,
                 "col": idx % 7,
@@ -339,6 +416,39 @@ def main():
         if comp_name in used_names and carry2:
             comp_name = f"{top_trait_name} {carry1} {carry2}"
         used_names.add(comp_name)
+
+        # Build real Riot API level variants (Cấp 7 / 8 / 9 / 10) from actual VN2 boards
+        level_variants = {}
+        for target_lv in (7, 8, 9, 10):
+            lv_boards = [b for b in cl["boards"] if (b["lv"] <= 7 if target_lv == 7 else (b["lv"] >= 10 if target_lv == 10 else b["lv"] == target_lv))]
+            lv_n = len(lv_boards)
+            lv_pct = round((lv_n / max(n, 1)) * 100, 1)
+            if lv_n > 0:
+                lv_avg = round(sum(b["pl"] for b in lv_boards) / lv_n, 2)
+                lv_uc = Counter()
+                lv_us = defaultdict(list)
+                for b in lv_boards:
+                    for uname, ustar, urar, _ in b["un"]:
+                        lv_uc[uname] += 1
+                        lv_us[uname].append(ustar)
+                lv_units = []
+                for un, uc in lv_uc.most_common(target_lv):
+                    u_ic, u_dd = build_champ_icons(un, dd_assets["champions"], season_num)
+                    lv_units.append({
+                        "name": un,
+                        "stars": max(set(lv_us[un]), key=lv_us[un].count),
+                        "icon": u_ic,
+                        "ddragonIcon": u_dd,
+                        "rate": int(round((uc / lv_n) * 100)),
+                    })
+                level_variants[str(target_lv)] = {
+                    "pct": lv_pct,
+                    "avg": lv_avg,
+                    "count": lv_n,
+                    "units": lv_units,
+                }
+            else:
+                level_variants[str(target_lv)] = {"pct": 0.0, "avg": None, "count": 0, "units": []}
 
         top_traits = [t for t, _ in trait_counter.most_common(8)]
         top_augs = [a for a, _ in aug_counter.most_common(3)]
@@ -366,6 +476,7 @@ def main():
                 {"stage": "3-2", "lvl": 6, "gold": "50v", "hp": "70+ máu", "note": "Tích lợi tức 50 vàng"},
                 {"stage": "4-2", "lvl": 8, "gold": "30+v", "hp": "55+ máu", "note": "Roll ổn định khung bài chính"},
             ],
+            "levelVariants": level_variants,
             "tips": f"Tổng hợp tự động từ {n} bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản {detected_patch}).",
         })
 
@@ -379,7 +490,8 @@ def main():
         top4 = round((sum(1 for x in idata["placements"] if x <= 4) / cnt) * 100, 1)
         items_out.append({
             "id": raw_it,
-            "name": clean_name(raw_it),
+            "name": translate_vi(raw_it, "items", dd_assets),
+            "icon": build_item_icon(raw_it, dd_assets["items"]),
             "games": cnt,
             "avg": avg,
             "top4": top4,
@@ -395,9 +507,12 @@ def main():
             continue
         avg = round(sum(adata["placements"]) / cnt, 2)
         top4 = round((sum(1 for x in adata["placements"] if x <= 4) / cnt) * 100, 1)
+        aug_slug = norm_key(adata["raw"]) or norm_key(aname)
+        aug_icon = dd_assets["augments"].get(aug_slug) or (f"https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/{aug_slug}.png" if aug_slug else "")
         augs_out.append({
             "id": adata["raw"],
-            "name": aname,
+            "name": translate_vi(adata["raw"] or aname, "augments", dd_assets),
+            "icon": aug_icon,
             "games": cnt,
             "avg": avg,
             "top4": top4,
@@ -461,6 +576,14 @@ def main():
         "patch": detected_patch,
         "updatedAt": updated_str,
         "totalBoards": total_boards,
+        "assets": {
+            "ddragonVersion": dd_assets["ddragonVersion"],
+            "champions": dd_assets["champions"],
+            "traits": dd_assets["traits"],
+            "items": dd_assets["items"],
+            "augments": dd_assets["augments"],
+            "viNames": dd_assets["viNames"],
+        },
         "comps": comps_out[:45],
         "items": items_out[:60],
         "augments": augs_out[:60],
