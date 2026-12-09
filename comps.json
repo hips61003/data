@@ -1,6 +1,6 @@
 {
   "patch": "19.1",
-  "updatedAt": "11:19 09/12",
+  "updatedAt": "14:34 09/12",
   "totalBoards": 3965,
   "assets": {
     "ddragonVersion": "16.24.1",
@@ -3064,12 +3064,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -3226,7 +3220,7 @@
       },
       "tips": "Tổng hợp tự động từ 8 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-k-da-qiyana19-evelynn19",
@@ -3406,23 +3400,23 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 14.3,
-          "avg": 6.0,
-          "count": 1,
+        "8": {
+          "pct": 42.9,
+          "avg": 2.67,
+          "count": 3,
           "units": [
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 100
-            },
             {
               "name": "Qiyana19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Kennen19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
               "rate": 100
             },
             {
@@ -3458,70 +3452,14 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_twistedfate19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 28.6,
-          "avg": 1.0,
-          "count": 2,
-          "units": [
-            {
-              "name": "Qiyana19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Evelynn19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gragas19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
+              "rate": 67
             },
             {
               "name": "Graves19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_graves19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19_Splash.png",
-              "rate": 50
-            },
-            {
-              "name": "TwistedFate19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_twistedfate19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19_Splash.png",
-              "rate": 50
+              "rate": 33
             }
           ]
         },
@@ -3854,23 +3792,16 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 20.0,
-          "avg": 4.0,
-          "count": 1,
+        "8": {
+          "pct": 60.0,
+          "avg": 2.33,
+          "count": 3,
           "units": [
             {
-              "name": "Kaisa19",
+              "name": "Viego19",
               "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
               "rate": 100
             },
             {
@@ -3878,6 +3809,20 @@
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Gnar19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Braum19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
               "rate": 100
             },
             {
@@ -3892,55 +3837,6 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vayne19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gnar19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Viego19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 40.0,
-          "avg": 1.5,
-          "count": 2,
-          "units": [
-            {
-              "name": "Viego19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Draven19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gnar19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
               "rate": 100
             },
             {
@@ -3948,28 +3844,14 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_twistedfate19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yorick19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Vayne19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vayne19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19_Splash.png",
-              "rate": 100
+              "rate": 67
             },
             {
               "name": "Amumu19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 50
+              "rate": 33
             }
           ]
         },
@@ -4123,7 +4005,7 @@
       },
       "tips": "Tổng hợp tự động từ 5 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-k-da-19-ahri",
@@ -4303,12 +4185,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -4465,7 +4341,7 @@
       },
       "tips": "Tổng hợp tự động từ 32 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-edm-zeri19-drmundo19",
@@ -4645,12 +4521,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -4807,7 +4677,7 @@
       },
       "tips": "Tổng hợp tự động từ 13 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-v-s-jax19-seraphine19-indie",
@@ -4988,23 +4858,23 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 9.4,
-          "avg": 8.0,
-          "count": 3,
+        "8": {
+          "pct": 31.2,
+          "avg": 4.6,
+          "count": 10,
           "units": [
-            {
-              "name": "Jax19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
             {
               "name": "Nasus19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Jax19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
               "rate": 100
             },
             {
@@ -5015,10 +4885,10 @@
               "rate": 100
             },
             {
-              "name": "Seraphine19 Indie",
+              "name": "KSante19",
               "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
               "rate": 100
             },
             {
@@ -5026,84 +4896,28 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
+              "rate": 90
             },
             {
               "name": "Kennen19",
-              "stars": 1,
+              "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 100
+              "rate": 80
             },
             {
-              "name": "KSante19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 21.9,
-          "avg": 3.14,
-          "count": 7,
-          "units": [
-            {
-              "name": "Nasus19",
+              "name": "Seraphine19 Indie",
               "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Jax19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lillia19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 86
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
+              "rate": 80
             },
             {
               "name": "Vi19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vi19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19_Splash.png",
-              "rate": 86
-            },
-            {
-              "name": "Kennen19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 71
-            },
-            {
-              "name": "Seraphine19 Indie",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
-              "rate": 71
+              "rate": 60
             }
           ]
         },
@@ -5257,7 +5071,7 @@
       },
       "tips": "Tổng hợp tự động từ 32 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-jazz-missfortune19",
@@ -5436,12 +5250,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -5598,7 +5406,7 @@
       },
       "tips": "Tổng hợp tự động từ 10 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-k-da-qiyana19-evelynn19",
@@ -5777,10 +5585,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 20.0,
-          "avg": 4.0,
-          "count": 1,
+        "8": {
+          "pct": 40.0,
+          "avg": 3.5,
+          "count": 2,
           "units": [
             {
               "name": "Kennen19",
@@ -5829,70 +5637,14 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_pyke19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Pyke19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 20.0,
-          "avg": 3.0,
-          "count": 1,
-          "units": [
-            {
-              "name": "Gragas19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Qiyana19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lillia19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Evelynn19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 100
+              "rate": 50
             },
             {
               "name": "Leona19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "19 Ahri",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_19ahri19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_19_Ahri_Splash.png",
-              "rate": 100
+              "rate": 50
             }
           ]
         },
@@ -6225,12 +5977,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -6387,7 +6133,7 @@
       },
       "tips": "Tổng hợp tự động từ 6 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-d-ng-s-annie19",
@@ -6563,66 +6309,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 20.0,
-          "avg": 2.0,
-          "count": 1,
-          "units": [
-            {
-              "name": "Karthus19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_karthus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Karthus19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Annie19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Olaf19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_olaf19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Olaf19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Seraphine19 Indie",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yorick19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Zac19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_zac19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
         "8": {
-          "pct": 60.0,
-          "avg": 3.67,
-          "count": 3,
+          "pct": 80.0,
+          "avg": 3.25,
+          "count": 4,
           "units": [
             {
               "name": "Olaf19",
@@ -6661,7 +6351,7 @@
             },
             {
               "name": "Zac19",
-              "stars": 2,
+              "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_zac19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19_Splash.png",
               "rate": 100
@@ -6678,7 +6368,7 @@
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 33
+              "rate": 50
             }
           ]
         },
@@ -6761,7 +6451,7 @@
       },
       "tips": "Tổng hợp tự động từ 5 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-c-i-n-thresh19",
@@ -6942,12 +6632,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 8.8,
           "avg": 5.6,
@@ -7161,7 +6845,7 @@
       },
       "tips": "Tổng hợp tự động từ 113 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up"
+      "trend": ""
     },
     {
       "id": "vn-t-c-k-ch-kayle19",
@@ -7342,12 +7026,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 23.0,
           "avg": 5.06,
@@ -7561,7 +7239,7 @@
       },
       "tips": "Tổng hợp tự động từ 74 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-k-da-qiyana19-evelynn19",
@@ -7741,18 +7419,11 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 20.0,
-          "avg": 8.0,
-          "count": 1,
+        "8": {
+          "pct": 80.0,
+          "avg": 4.0,
+          "count": 4,
           "units": [
-            {
-              "name": "Lillia19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 100
-            },
             {
               "name": "Qiyana19",
               "stars": 3,
@@ -7768,6 +7439,13 @@
               "rate": 100
             },
             {
+              "name": "Gragas19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
+              "rate": 100
+            },
+            {
               "name": "Ekko19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
@@ -7775,88 +7453,32 @@
               "rate": 100
             },
             {
-              "name": "Gragas19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
+              "name": "Leona19",
+              "stars": 1,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
               "rate": 100
+            },
+            {
+              "name": "Lillia19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
+              "rate": 75
             },
             {
               "name": "Neeko19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_neeko19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 60.0,
-          "avg": 2.67,
-          "count": 3,
-          "units": [
-            {
-              "name": "Qiyana19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Evelynn19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gragas19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lillia19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 67
+              "rate": 50
             },
             {
               "name": "Akali TrueDamage19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_akalitruedamage19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
-              "rate": 67
-            },
-            {
-              "name": "Samira19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_samira19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Samira19_Splash.png",
-              "rate": 67
+              "rate": 50
             }
           ]
         },
@@ -7939,7 +7561,7 @@
       },
       "tips": "Tổng hợp tự động từ 5 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-hyperpop-teemo19",
@@ -8118,12 +7740,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 50.0,
           "avg": 4.8,
@@ -8323,7 +7939,7 @@
       },
       "tips": "Tổng hợp tự động từ 10 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-r-b-mel19",
@@ -8501,7 +8117,7 @@
         }
       ],
       "levelVariants": {
-        "7": {
+        "8": {
           "pct": 16.7,
           "avg": 7.0,
           "count": 1,
@@ -8556,12 +8172,6 @@
               "rate": 100
             }
           ]
-        },
-        "8": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
         },
         "9": {
           "pct": 83.3,
@@ -8823,12 +8433,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -9166,121 +8770,65 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 21.7,
-          "avg": 4.8,
-          "count": 5,
+        "8": {
+          "pct": 56.5,
+          "avg": 4.46,
+          "count": 13,
           "units": [
+            {
+              "name": "Yasuo19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yasuo19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19_Splash.png",
+              "rate": 108
+            },
             {
               "name": "Senna19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_senna19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19_Splash.png",
               "rate": 100
+            },
+            {
+              "name": "Ekko19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
+              "rate": 85
             },
             {
               "name": "Kennen19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yasuo19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yasuo19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 80
+              "rate": 85
             },
             {
               "name": "Amumu19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 80
+              "rate": 85
+            },
+            {
+              "name": "Akali TrueDamage19",
+              "stars": 1,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_akalitruedamage19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
+              "rate": 85
             },
             {
               "name": "Yone19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
-              "rate": 80
-            },
-            {
-              "name": "Akali TrueDamage19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_akalitruedamage19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
-              "rate": 80
-            }
-          ]
-        },
-        "8": {
-          "pct": 34.8,
-          "avg": 4.25,
-          "count": 8,
-          "units": [
-            {
-              "name": "Yasuo19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yasuo19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19_Splash.png",
-              "rate": 112
-            },
-            {
-              "name": "Senna19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_senna19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Akali TrueDamage19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_akalitruedamage19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
-              "rate": 88
-            },
-            {
-              "name": "Amumu19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 88
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 88
+              "rate": 69
             },
             {
               "name": "MissFortune19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_missfortune19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_MissFortune19_Splash.png",
-              "rate": 75
-            },
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 75
-            },
-            {
-              "name": "Yone19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
               "rate": 62
             }
           ]
@@ -9616,12 +9164,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -9778,7 +9320,7 @@
       },
       "tips": "Tổng hợp tự động từ 72 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-edm-zeri19-smeech19",
@@ -9959,12 +9501,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -10301,12 +9837,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -10643,12 +10173,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 30.0,
           "avg": 5.67,
@@ -10970,12 +10494,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 60.0,
           "avg": 5.0,
@@ -11370,12 +10888,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 3.1,
           "avg": 8.0,
@@ -11770,12 +11282,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 21.7,
           "avg": 6.2,
@@ -11989,7 +11495,7 @@
       },
       "tips": "Tổng hợp tự động từ 281 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-t-c-k-ch-kayle19-yorick19",
@@ -12168,12 +11674,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 28.0,
           "avg": 5.14,
@@ -12567,66 +12067,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 7.1,
-          "avg": 8.0,
-          "count": 1,
-          "units": [
-            {
-              "name": "Senna19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_senna19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Senna19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Amumu19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yasuo19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yasuo19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yasuo19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yone19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Akali TrueDamage19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_akalitruedamage19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Akali_TrueDamage19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
         "8": {
-          "pct": 78.6,
-          "avg": 4.0,
-          "count": 11,
+          "pct": 85.7,
+          "avg": 4.33,
+          "count": 12,
           "units": [
             {
               "name": "Ekko19",
@@ -12661,28 +12105,28 @@
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_xayah19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Xayah19_Splash.png",
-              "rate": 91
+              "rate": 83
             },
             {
               "name": "Amumu19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 82
+              "rate": 83
             },
             {
               "name": "Yone19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
-              "rate": 73
+              "rate": 75
             },
             {
               "name": "Jinx19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jinx19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jinx19_Splash.png",
-              "rate": 27
+              "rate": 25
             }
           ]
         },
@@ -13015,11 +12459,25 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 37.5,
-          "avg": 5.67,
-          "count": 3,
+        "8": {
+          "pct": 100.0,
+          "avg": 4.0,
+          "count": 8,
           "units": [
+            {
+              "name": "Viego19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Draven19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
+              "rate": 100
+            },
             {
               "name": "Braum19",
               "stars": 3,
@@ -13028,109 +12486,39 @@
               "rate": 100
             },
             {
-              "name": "Viego19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
+              "name": "Yorick19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
               "rate": 100
+            },
+            {
+              "name": "Yone19",
+              "stars": 1,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
+              "rate": 88
             },
             {
               "name": "Gnar19",
-              "stars": 1,
+              "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Draven19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yorick19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yone19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
-              "rate": 67
-            },
-            {
-              "name": "Kaisa19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19_Splash.png",
-              "rate": 67
-            }
-          ]
-        },
-        "8": {
-          "pct": 62.5,
-          "avg": 3.0,
-          "count": 5,
-          "units": [
-            {
-              "name": "Viego19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_viego19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Viego19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Draven19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yorick19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yorick19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yorick19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yone19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yone19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yone19_Splash.png",
-              "rate": 100
+              "rate": 88
             },
             {
               "name": "Garen19",
-              "stars": 2,
+              "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_garen19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gnar19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
-              "rate": 80
+              "rate": 75
             },
             {
               "name": "TwistedFate19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_twistedfate19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_TwistedFate19_Splash.png",
-              "rate": 40
+              "rate": 25
             }
           ]
         },
@@ -13328,44 +12716,23 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 16.7,
-          "avg": 7.0,
-          "count": 1,
+        "8": {
+          "pct": 83.3,
+          "avg": 4.6,
+          "count": 5,
           "units": [
+            {
+              "name": "Sett19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_sett19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19_Splash.png",
+              "rate": 100
+            },
             {
               "name": "Ezreal19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ezreal19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Jax19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Nasus19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yuumi19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yuumi19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19_Splash.png",
               "rate": 100
             },
             {
@@ -13376,31 +12743,10 @@
               "rate": 100
             },
             {
-              "name": "Sett19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_sett19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 66.7,
-          "avg": 4.0,
-          "count": 4,
-          "units": [
-            {
-              "name": "Sett19",
+              "name": "KSante19",
               "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_sett19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Sett19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ezreal19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ezreal19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ezreal19_Splash.png",
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
               "rate": 100
             },
             {
@@ -13408,42 +12754,28 @@
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lucian19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19_Splash.png",
-              "rate": 100
+              "rate": 80
             },
             {
-              "name": "Galio19",
+              "name": "Nasus19",
               "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
+              "rate": 80
             },
             {
               "name": "Jhin19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jhin19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jhin19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Nasus19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
-              "rate": 75
+              "rate": 80
             },
             {
               "name": "Yuumi19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yuumi19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19_Splash.png",
-              "rate": 75
+              "rate": 80
             }
           ]
         },
@@ -13705,30 +13037,37 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 33.3,
-          "avg": 6.5,
-          "count": 2,
+        "8": {
+          "pct": 50.0,
+          "avg": 6.67,
+          "count": 3,
           "units": [
             {
-              "name": "Nasus19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
-              "rate": 100
-            },
-            {
               "name": "Lillia19",
-              "stars": 2,
+              "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
               "rate": 100
             },
             {
+              "name": "Jax19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
+              "rate": 100
+            },
+            {
               "name": "Seraphine19 Indie",
-              "stars": 2,
+              "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Nasus19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
               "rate": 100
             },
             {
@@ -13739,59 +13078,10 @@
               "rate": 100
             },
             {
-              "name": "Jax19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
               "name": "Vi19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vi19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 50
-            }
-          ]
-        },
-        "8": {
-          "pct": 16.7,
-          "avg": 7.0,
-          "count": 1,
-          "units": [
-            {
-              "name": "Lillia19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Jax19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Seraphine19 Indie",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_seraphine19indie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Seraphine19_Indie_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Nasus19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
               "rate": 100
             },
             {
@@ -13799,28 +13089,14 @@
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Vi19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vi19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vi19_Splash.png",
-              "rate": 100
+              "rate": 33
             },
             {
               "name": "Vladimir19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vladimir19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19_Splash.png",
-              "rate": 100
+              "rate": 33
             }
           ]
         },
@@ -14154,12 +13430,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -14497,31 +13767,31 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 62.5,
-          "avg": 5.1,
-          "count": 10,
+        "8": {
+          "pct": 87.5,
+          "avg": 4.5,
+          "count": 14,
           "units": [
             {
               "name": "Draven19",
-              "stars": 2,
+              "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
-              "rate": 120
+              "rate": 114
             },
             {
               "name": "Kaisa19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19_Splash.png",
-              "rate": 120
+              "rate": 114
             },
             {
               "name": "Braum19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 120
+              "rate": 114
             },
             {
               "name": "Illaoi19",
@@ -14535,84 +13805,28 @@
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 60
+              "rate": 71
             },
             {
               "name": "Vayne19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vayne19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19_Splash.png",
-              "rate": 60
+              "rate": 71
             },
             {
               "name": "Swain19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19_Splash.png",
-              "rate": 30
-            }
-          ]
-        },
-        "8": {
-          "pct": 25.0,
-          "avg": 3.0,
-          "count": 4,
-          "units": [
-            {
-              "name": "Draven19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_draven19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Draven19_Splash.png",
-              "rate": 100
+              "rate": 29
             },
             {
-              "name": "Illaoi19",
+              "name": "Gnar19",
               "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_illaoi19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Kaisa19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kaisa19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kaisa19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gragas19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Vayne19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vayne19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vayne19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Yuumi19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_yuumi19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Yuumi19_Splash.png",
-              "rate": 25
-            },
-            {
-              "name": "Nunu19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nunu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nunu19_Splash.png",
-              "rate": 25
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gnar19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gnar19_Splash.png",
+              "rate": 29
             }
           ]
         },
@@ -14695,7 +13909,7 @@
       },
       "tips": "Tổng hợp tự động từ 16 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-bi-n-o-19-ahri-garen19",
@@ -14874,12 +14088,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 34.5,
           "avg": 6.0,
@@ -15093,7 +14301,7 @@
       },
       "tips": "Tổng hợp tự động từ 29 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-t-c-k-ch-renekton19",
@@ -15274,10 +14482,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 50.0,
-          "avg": 5.07,
-          "count": 14,
+        "8": {
+          "pct": 89.3,
+          "avg": 4.32,
+          "count": 25,
           "units": [
             {
               "name": "Renekton19",
@@ -15294,102 +14502,46 @@
               "rate": 100
             },
             {
-              "name": "Jax19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
               "name": "Galio19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
               "rate": 100
+            },
+            {
+              "name": "Jax19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
+              "rate": 92
+            },
+            {
+              "name": "Bard19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
+              "rate": 88
             },
             {
               "name": "KSante19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Bard19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
-              "rate": 86
+              "rate": 84
             },
             {
               "name": "Taric19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_taric19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19_Splash.png",
-              "rate": 71
-            }
-          ]
-        },
-        "8": {
-          "pct": 39.3,
-          "avg": 3.36,
-          "count": 11,
-          "units": [
-            {
-              "name": "Renekton19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_renekton19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Renekton19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ashe19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ashe19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ashe19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Galio19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Bard19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
-              "rate": 91
-            },
-            {
-              "name": "Jax19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 82
+              "rate": 60
             },
             {
               "name": "Zac19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_zac19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Zac19_Splash.png",
-              "rate": 82
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 64
-            },
-            {
-              "name": "Taric19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_taric19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Taric19_Splash.png",
-              "rate": 45
+              "rate": 48
             }
           ]
         },
@@ -15472,7 +14624,7 @@
       },
       "tips": "Tổng hợp tự động từ 28 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-qu-n-l-19-ahri-garen19",
@@ -15652,12 +14804,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 40.0,
           "avg": 5.75,
@@ -16052,18 +15198,11 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 50.3,
-          "avg": 5.5,
-          "count": 72,
+        "8": {
+          "pct": 86.0,
+          "avg": 4.51,
+          "count": 123,
           "units": [
-            {
-              "name": "Evelynn19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
-              "rate": 103
-            },
             {
               "name": "Qiyana19",
               "stars": 3,
@@ -16079,11 +15218,11 @@
               "rate": 100
             },
             {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 99
+              "name": "Evelynn19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
+              "rate": 100
             },
             {
               "name": "Ekko19",
@@ -16091,83 +15230,34 @@
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
               "rate": 99
+            },
+            {
+              "name": "Kennen19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
+              "rate": 94
             },
             {
               "name": "KSante19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 85
+              "rate": 80
             },
             {
               "name": "Graves19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_graves19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19_Splash.png",
-              "rate": 47
-            }
-          ]
-        },
-        "8": {
-          "pct": 35.7,
-          "avg": 3.12,
-          "count": 51,
-          "units": [
-            {
-              "name": "Qiyana19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_qiyana19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Qiyana19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gragas19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gragas19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gragas19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Evelynn19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_evelynn19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Evelynn19_Splash.png",
-              "rate": 96
-            },
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 88
+              "rate": 58
             },
             {
               "name": "Aurora19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_aurora19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Aurora19_Splash.png",
-              "rate": 75
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 75
-            },
-            {
-              "name": "Graves19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_graves19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Graves19_Splash.png",
-              "rate": 73
+              "rate": 51
             }
           ]
         },
@@ -16502,12 +15592,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 24.0,
           "avg": 5.33,
@@ -16721,7 +15805,7 @@
       },
       "tips": "Tổng hợp tự động từ 25 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-hyperpop-kobuko19-teemo19",
@@ -16900,10 +15984,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 16.7,
-          "avg": 6.0,
-          "count": 1,
+        "8": {
+          "pct": 33.3,
+          "avg": 5.5,
+          "count": 2,
           "units": [
             {
               "name": "Ziggs19",
@@ -16921,14 +16005,14 @@
             },
             {
               "name": "Tristana19",
-              "stars": 3,
+              "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_tristana19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19_Splash.png",
               "rate": 100
             },
             {
               "name": "Lulu19",
-              "stars": 3,
+              "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lulu19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19_Splash.png",
               "rate": 100
@@ -16952,48 +16036,6 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_teemo19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 16.7,
-          "avg": 5.0,
-          "count": 1,
-          "units": [
-            {
-              "name": "Ziggs19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ziggs19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ziggs19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Kobuko19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kobuko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kobuko19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Swain19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lulu19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lulu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lulu19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Tristana19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_tristana19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tristana19_Splash.png",
               "rate": 100
             },
             {
@@ -17001,21 +16043,7 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Teemo19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_teemo19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Teemo19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Garen19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_garen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Garen19_Splash.png",
-              "rate": 100
+              "rate": 50
             }
           ]
         },
@@ -17169,7 +16197,7 @@
       },
       "tips": "Tổng hợp tự động từ 6 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "down"
+      "trend": ""
     },
     {
       "id": "vn-ionic-spark-shyvana19-annie19",
@@ -17347,18 +16375,11 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 20.0,
-          "avg": 7.0,
-          "count": 1,
+        "8": {
+          "pct": 80.0,
+          "avg": 4.0,
+          "count": 4,
           "units": [
-            {
-              "name": "Annie19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19_Splash.png",
-              "rate": 100
-            },
             {
               "name": "Elise19",
               "stars": 2,
@@ -17367,10 +16388,24 @@
               "rate": 100
             },
             {
+              "name": "Annie19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19_Splash.png",
+              "rate": 100
+            },
+            {
               "name": "Tibbers19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_tibbers19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19_Splash.png",
+              "rate": 100
+            },
+            {
+              "name": "Lux19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lux19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19_Splash.png",
               "rate": 100
             },
             {
@@ -17378,55 +16413,6 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gwen19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lux19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lux19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19_Splash.png",
-              "rate": 100
-            }
-          ]
-        },
-        "8": {
-          "pct": 60.0,
-          "avg": 3.0,
-          "count": 3,
-          "units": [
-            {
-              "name": "Elise19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_elise19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Elise19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Annie19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_annie19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Annie19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Tibbers19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_tibbers19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lux19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lux19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lux19_Splash.png",
               "rate": 100
             },
             {
@@ -17434,28 +16420,21 @@
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_shyvana19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Shyvana19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Gwen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_gwen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Gwen19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Briar19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_briar19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19_Splash.png",
-              "rate": 67
+              "rate": 75
             },
             {
               "name": "KSante19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 67
+              "rate": 75
+            },
+            {
+              "name": "Briar19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_briar19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Briar19_Splash.png",
+              "rate": 50
             }
           ]
         },
@@ -17716,66 +16695,10 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 40.0,
-          "avg": 6.5,
-          "count": 2,
-          "units": [
-            {
-              "name": "Jax19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Lillia19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lillia19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lillia19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Nasus19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_nasus19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Nasus19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Tibbers19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_tibbers19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Tibbers19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Mel19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19_Splash.png",
-              "rate": 50
-            },
-            {
-              "name": "Kennen19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_kennen19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Kennen19_Splash.png",
-              "rate": 50
-            }
-          ]
-        },
         "8": {
-          "pct": 60.0,
-          "avg": 2.67,
-          "count": 3,
+          "pct": 100.0,
+          "avg": 4.2,
+          "count": 5,
           "units": [
             {
               "name": "Lillia19",
@@ -17817,21 +16740,21 @@
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
+              "rate": 80
             },
             {
               "name": "Mel19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19_Splash.png",
-              "rate": 67
+              "rate": 60
             },
             {
               "name": "Vladimir19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_vladimir19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Vladimir19_Splash.png",
-              "rate": 67
+              "rate": 40
             }
           ]
         },
@@ -17850,7 +16773,7 @@
       },
       "tips": "Tổng hợp tự động từ 5 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": false,
-      "trend": "up2"
+      "trend": ""
     },
     {
       "id": "vn-qu-n-l-19-ahri",
@@ -18031,12 +16954,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 31.9,
           "avg": 6.14,
@@ -18431,18 +17348,11 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 53.1,
-          "avg": 5.58,
-          "count": 26,
+        "8": {
+          "pct": 95.9,
+          "avg": 4.26,
+          "count": 47,
           "units": [
-            {
-              "name": "Galio19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
-              "rate": 100
-            },
             {
               "name": "Bard19",
               "stars": 3,
@@ -18458,25 +17368,32 @@
               "rate": 100
             },
             {
+              "name": "Galio19",
+              "stars": 2,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
+              "rate": 100
+            },
+            {
               "name": "Swain19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19_Splash.png",
-              "rate": 96
+              "rate": 98
             },
             {
               "name": "Mel19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19_Splash.png",
-              "rate": 96
+              "rate": 98
             },
             {
               "name": "KSante19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 88
+              "rate": 94
             },
             {
               "name": "Amumu19",
@@ -18484,69 +17401,13 @@
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
               "rate": 85
-            }
-          ]
-        },
-        "8": {
-          "pct": 42.9,
-          "avg": 2.62,
-          "count": 21,
-          "units": [
-            {
-              "name": "Bard19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_bard19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Bard19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Swain19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_swain19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Swain19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "KSante19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ksante19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_KSante19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Jax19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_jax19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Jax19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Galio19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_galio19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Galio19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Mel19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_mel19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Mel19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Amumu19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 86
             },
             {
               "name": "Lucian19",
               "stars": 1,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_lucian19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Lucian19_Splash.png",
-              "rate": 43
+              "rate": 21
             }
           ]
         },
@@ -18809,12 +17670,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 44.4,
           "avg": 5.06,
@@ -19209,12 +18064,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 0.0,
           "avg": null,
@@ -19371,7 +18220,7 @@
       },
       "tips": "Tổng hợp tự động từ 18 bàn đấu trong 3 ngày gần nhất tại máy chủ Việt Nam (Bản 19.1).",
       "hot": true,
-      "trend": "down2"
+      "trend": ""
     },
     {
       "id": "vn-beach-pop-graves19",
@@ -19551,12 +18400,6 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 0.0,
-          "avg": null,
-          "count": 0,
-          "units": []
-        },
         "8": {
           "pct": 30.8,
           "avg": 6.38,
@@ -19949,87 +18792,24 @@
         }
       ],
       "levelVariants": {
-        "7": {
-          "pct": 42.9,
-          "avg": 5.0,
-          "count": 3,
-          "units": [
-            {
-              "name": "Malzahar19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_malzahar19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19_Splash.png",
-              "rate": 133
-            },
-            {
-              "name": "Ekko19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 133
-            },
-            {
-              "name": "Amumu19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Alune19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_alune19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Alune19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Leona19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_leona19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Leona19_Splash.png",
-              "rate": 100
-            },
-            {
-              "name": "Braum19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 67
-            },
-            {
-              "name": "DrMundo19",
-              "stars": 1,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_drmundo19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19_Splash.png",
-              "rate": 33
-            }
-          ]
-        },
         "8": {
-          "pct": 42.9,
-          "avg": 4.33,
-          "count": 3,
+          "pct": 85.7,
+          "avg": 4.67,
+          "count": 6,
           "units": [
             {
               "name": "Malzahar19",
               "stars": 3,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_malzahar19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Malzahar19_Splash.png",
-              "rate": 167
+              "rate": 150
             },
             {
               "name": "Ekko19",
               "stars": 2,
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_ekko19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Ekko19_Splash.png",
-              "rate": 167
-            },
-            {
-              "name": "Braum19",
-              "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
-              "rate": 100
+              "rate": 150
             },
             {
               "name": "Alune19",
@@ -20046,18 +18826,18 @@
               "rate": 100
             },
             {
-              "name": "Amumu19",
-              "stars": 2,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
-              "rate": 67
+              "name": "Braum19",
+              "stars": 3,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_braum19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Braum19_Splash.png",
+              "rate": 83
             },
             {
-              "name": "Illaoi19",
+              "name": "Amumu19",
               "stars": 3,
-              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_illaoi19.png",
-              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Illaoi19_Splash.png",
-              "rate": 33
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_amumu19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Amumu19_Splash.png",
+              "rate": 83
             },
             {
               "name": "Neeko19",
@@ -20065,6 +18845,13 @@
               "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_neeko19.png",
               "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_Neeko19_Splash.png",
               "rate": 33
+            },
+            {
+              "name": "DrMundo19",
+              "stars": 1,
+              "icon": "https://cdn.metatft.com/cdn-cgi/image/width=96,height=96,format=auto/https://cdn.metatft.com/file/metatft/champions/da_drmundo19.png",
+              "ddragonIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-champion/DA_DrMundo19_Splash.png",
+              "rate": 17
             }
           ]
         },
@@ -20193,7 +18980,7 @@
     {
       "id": "DA_Artifact_ZhonyasParadox",
       "name": "Lưỡng Cực Zhonya",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactzhonyasparadox.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ZhonyasParadox.png",
       "games": 16,
       "avg": 3.44,
       "top4": 75.0,
@@ -20219,7 +19006,7 @@
     {
       "id": "DA_Artifact_HellfireHatchet",
       "name": "Rìu Hỏa Ngục",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifacthellfirehatchet.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HellfireHatchet.png",
       "games": 21,
       "avg": 3.52,
       "top4": 71.4,
@@ -20297,7 +19084,7 @@
     {
       "id": "DA_Artifact_GoldCollector",
       "name": "Đại Bác Hải Tặc",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactgoldcollector.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GoldCollector.png",
       "games": 169,
       "avg": 3.75,
       "top4": 62.7,
@@ -20310,7 +19097,7 @@
     {
       "id": "DA_Artifact_LudensTempest",
       "name": "Bão Tố Luden",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactludenstempest.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LudensTempest.png",
       "games": 20,
       "avg": 3.75,
       "top4": 70.0,
@@ -20362,7 +19149,7 @@
     {
       "id": "DA_Artifact_TheIndomitable",
       "name": "Bất Khuất",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifacttheindomitable.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TheIndomitable.png",
       "games": 38,
       "avg": 3.76,
       "top4": 60.5,
@@ -20388,7 +19175,7 @@
     {
       "id": "DA_Artifact_VoidGauntlet",
       "name": "Găng Hư Không",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactvoidgauntlet.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_VoidGauntlet.png",
       "games": 19,
       "avg": 3.79,
       "top4": 73.7,
@@ -20427,7 +19214,7 @@
     {
       "id": "DA_Artifact_BlightingJewel",
       "name": "Đá Hắc Hóa",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactblightingjewel.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_BlightingJewel.png",
       "games": 30,
       "avg": 3.83,
       "top4": 66.7,
@@ -20531,7 +19318,7 @@
     {
       "id": "DA_Artifact_GamblersBlade",
       "name": "Kiếm Của Tay Bạc",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactgamblersblade.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GamblersBlade.png",
       "games": 57,
       "avg": 3.91,
       "top4": 64.9,
@@ -20544,7 +19331,7 @@
     {
       "id": "DA_Artifact_InfinityForce",
       "name": "Tam Luyện Kiếm",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactinfinityforce.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_InfinityForce.png",
       "games": 33,
       "avg": 3.91,
       "top4": 57.6,
@@ -20804,7 +19591,7 @@
     {
       "id": "DA_Artifact_ForbiddenIdol",
       "name": "Dị Vật Tai Ương",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifactforbiddenidol.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ForbiddenIdol.png",
       "games": 11,
       "avg": 4.09,
       "top4": 54.5,
@@ -20843,7 +19630,7 @@
     {
       "id": "DA_Artifact_TitanicHydra",
       "name": "Rìu Đại Mãng Xà",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifacttitanichydra.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TitanicHydra.png",
       "games": 21,
       "avg": 4.1,
       "top4": 66.7,
@@ -20921,7 +19708,7 @@
     {
       "id": "DA_Item_Artifact_TalismanOfAscension",
       "name": "Bùa Thăng Hoa",
-      "icon": "https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifacttalismanofascension.png",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Item_Artifact_TalismanOfAscension.png",
       "games": 7,
       "avg": 4.14,
       "top4": 42.9,
