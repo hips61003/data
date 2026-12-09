@@ -221,12 +221,18 @@ def build_champ_icons(uname: str, dd_champs: dict, season_num: str = "19"):
 
 def build_item_icon(raw_it: str, dd_items: dict, season_num: str = "19"):
     s = str(raw_it or "")
-    if "emblem" in s.lower():
-        raw_slug = re.sub(r"^(da|tft\d*)[_\s]+", "", s.lower())
+    sl = s.lower()
+    if "emblem" in sl:
+        raw_slug = re.sub(r"^(da|tft\d*)[_\s]+", "", sl)
         raw_slug = re.sub(r"^item[_\s]+", "", raw_slug)
         raw_slug = re.sub(r"[^a-z0-9_]", "", raw_slug)
         metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_{raw_slug}.png" if raw_slug else ""
         return dd_items.get(norm_key(s)) or metatft_url
+    if "artifact" in sl or "ornn" in sl:
+        art_core = re.sub(r"^(da|tft\d*)[_\s]+(item[_\s]+)?(artifact|ornn)[_\s]*", "", sl)
+        art_slug = re.sub(r"[^a-z0-9]", "", art_core)
+        metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_artifact_{art_slug}.png" if art_slug else ""
+        return dd_items.get(norm_key(s)) or dd_items.get(art_slug) or metatft_url
     slug = norm_key(re.sub(r"^(DA|TFT\d*)_Item_", "", s, flags=re.I))
     metatft_url = f"https://cdn.metatft.com/cdn-cgi/image/width=48,height=48,format=auto/https://cdn.metatft.com/file/metatft/items/da_{slug}.png" if slug else ""
     return metatft_url or dd_items.get(slug, "")
@@ -425,10 +431,10 @@ def main():
             comp_name = f"{top_trait_name} {carry1} {carry2}"
         used_names.add(comp_name)
 
-        # Build real Riot API level variants (Cấp 7 / 8 / 9 / 10) from actual VN2 boards
+        # Build real Riot API level variants (Cấp 8 / 9 / 10) from actual VN2 boards
         level_variants = {}
-        for target_lv in (7, 8, 9, 10):
-            lv_boards = [b for b in cl["boards"] if (b["lv"] <= 7 if target_lv == 7 else (b["lv"] >= 10 if target_lv == 10 else b["lv"] == target_lv))]
+        for target_lv in (8, 9, 10):
+            lv_boards = [b for b in cl["boards"] if (b["lv"] <= 8 if target_lv == 8 else (b["lv"] >= 10 if target_lv == 10 else b["lv"] == target_lv))]
             lv_n = len(lv_boards)
             lv_pct = round((lv_n / max(n, 1)) * 100, 1)
             if lv_n > 0:
