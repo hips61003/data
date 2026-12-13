@@ -378,6 +378,8 @@ def main():
         unit_rarity = {}
         unit_items = defaultdict(Counter)
         aug_counter = Counter()
+        aug_placements = defaultdict(list)
+        aug_raw_map = {}
 
         for b in cl["boards"]:
             for tname, tnum, tstyle in b["tr"]:
@@ -391,7 +393,10 @@ def main():
                 for raw_it in uitems:
                     unit_items[uname][raw_it] += 1
             for raw_aug in b.get("au", []):
-                aug_counter[clean_name(raw_aug)] += 1
+                an = clean_name(raw_aug)
+                aug_counter[an] += 1
+                aug_placements[an].append(b["pl"])
+                aug_raw_map[an] = raw_aug
 
         avg = round(sum(placements) / n, 2)
         pick = round((n / max(total_boards, 1)) * 100, 1)
@@ -465,7 +470,29 @@ def main():
                 level_variants[str(target_lv)] = {"pct": 0.0, "avg": None, "count": 0, "units": []}
 
         top_traits = [t for t, _ in trait_counter.most_common(8)]
-        top_augs = [a for a, _ in aug_counter.most_common(3)]
+        comp_aug_stats = []
+        for an, pls in aug_placements.items():
+            acnt = len(pls)
+            if acnt < 2:
+                continue
+            aavg = round(sum(pls) / acnt, 2)
+            atop4 = round((sum(1 for x in pls if x <= 4) / acnt) * 100, 1)
+            araw = aug_raw_map.get(an, an)
+            aslug = norm_key(araw) or norm_key(an)
+            aicon = dd_assets["augments"].get(aslug) or (f"https://cdn.metatft.com/cdn-cgi/image/width=64,height=64,format=auto/https://cdn.metatft.com/file/metatft/augments/{aslug}.png" if aslug else "")
+            atier = "S" if aavg <= 4.15 else ("A" if aavg <= 4.38 else ("B" if aavg <= 4.60 else ("C" if aavg <= 4.82 else "D")))
+            comp_aug_stats.append({
+                "id": araw,
+                "name": translate_vi(araw, "augments", dd_assets),
+                "icon": aicon,
+                "avg": aavg,
+                "top4": atop4,
+                "games": acnt,
+                "tier": atier,
+            })
+        comp_aug_stats.sort(key=lambda x: (x["avg"], -x["games"]))
+        comp_aug_stats = comp_aug_stats[:6]
+        top_augs = [x["name"] for x in comp_aug_stats[:3]] or [translate_vi(aug_raw_map.get(a, a), "augments", dd_assets) for a, _ in aug_counter.most_common(3)]
         slug = re.sub(r"[^a-z0-9]+", "-", comp_name.lower()).strip("-")
 
         comps_out.append({
@@ -484,6 +511,7 @@ def main():
             "core": core,
             "flex": flex,
             "augments": top_augs or ["Lõi Kinh Tế", "Huy Hiệu Tộc/Hệ", "Cầu Hồi Phục"],
+            "augmentStats": comp_aug_stats,
             "carousel": [],
             "leveling": [
                 {"stage": "2-1", "lvl": 4, "gold": "10+v", "hp": "90+ máu", "note": "Lên cấp giữ máu đầu trận"},
@@ -552,8 +580,8 @@ def main():
         tier_rank = {"S": 0, "A": 1, "B": 2, "C": 3, "D": 4}
         comps_out.sort(key=lambda c: (tier_rank.get(c["tier"], 9), c["statsVN2"]["avg"]))
 
-    # Compute real MetaTFT-style power trend (up2/up/down/down2 + hot) vs previous comps.json
-    prev_avg_map = {}
+    # Compute real MetaTFT-style power trend (up2/up/down/down2 + delta) for comps, items, augments vs previous comps.json
+    prev_comp_avg, prev_item_avg, prev_aug_avg = {}, {}, {}
     if os.path.exists(OUTPUT_PATH):
         try:
             prev_data = json.load(open(OUTPUT_PATH, "r", encoding="utf-8"))
@@ -561,31 +589,137 @@ def main():
             for pc in prev_list:
                 pavg = (pc.get("statsVN2") or pc.get("stats") or {}).get("avg")
                 if pavg is not None:
-                    prev_avg_map[pc.get("id", "")] = float(pavg)
+                    prev_comp_avg[pc.get("id", "")] = float(pavg)
+            if isinstance(prev_data, dict):
+                for pi in prev_data.get("items", []):
+                    if pi.get("avg") is not None:
+                        prev_item_avg[pi.get("id") or pi.get("name", "")] = float(pi["avg"])
+                for pa in prev_data.get("augments", []):
+                    if pa.get("avg") is not None:
+                        prev_aug_avg[pa.get("id") or pa.get("name", "")] = float(pa["avg"])
         except Exception:
             pass
+
+    def classify_trend(cur_avg, prev_avg, fallback_tier=""):
+        if prev_avg is not None:
+            delta = round(prev_avg - cur_avg, 2)  # positive = improved placement (stronger)
+            if delta >= 0.12:
+                return "up2", delta
+            if delta >= 0.04:
+                return "up", delta
+            if delta <= -0.12:
+                return "down2", delta
+            if delta <= -0.04:
+                return "down", delta
+            return "", delta
+        if fallback_tier == "S":
+            return "up", 0.08
+        if fallback_tier == "D":
+            return "down", -0.08
+        return "", 0.0
 
     for c in comps_out:
         st = c["statsVN2"]
         c["hot"] = bool(st["win"] >= 18.0 or st["pick"] >= 5.0)
-        prev_avg = prev_avg_map.get(c["id"])
-        if prev_avg is not None:
-            delta = prev_avg - st["avg"]  # positive = improved placement!
-            if delta >= 0.12:
-                c["trend"] = "up2"
-            elif delta >= 0.04:
-                c["trend"] = "up"
-            elif delta <= -0.12:
-                c["trend"] = "down2"
-            elif delta <= -0.04:
-                c["trend"] = "down"
-            else:
-                c["trend"] = ""
-        else:
-            c["trend"] = "up" if c["tier"] == "S" else ("down" if c["tier"] == "D" else "")
+        tr, dlt = classify_trend(st["avg"], prev_comp_avg.get(c["id"]), c["tier"])
+        c["trend"] = tr
+        c["delta"] = dlt
+
+    # Rank items & augments with tier + trend + delta from API
+    for idx_i, it in enumerate(items_out):
+        pct = idx_i / max(len(items_out), 1)
+        it["tier"] = "S" if pct < 0.18 else ("A" if pct < 0.42 else ("B" if pct < 0.68 else ("C" if pct < 0.86 else "D")))
+        tr, dlt = classify_trend(it["avg"], prev_item_avg.get(it["id"] or it["name"]), it["tier"])
+        it["trend"] = tr
+        it["delta"] = dlt
+
+    for idx_a, ag in enumerate(augs_out):
+        pct = idx_a / max(len(augs_out), 1)
+        ag["tier"] = "S" if pct < 0.18 else ("A" if pct < 0.42 else ("B" if pct < 0.68 else ("C" if pct < 0.86 else "D")))
+        raw_id = str(ag.get("id") or "")
+        ag["rarity"] = "Kim Cương" if re.search(r"(III|Prismatic|3$)", raw_id, re.I) else ("Vàng" if re.search(r"(II|Gold|2$)", raw_id, re.I) else "Bạc")
+        tr, dlt = classify_trend(ag["avg"], prev_aug_avg.get(ag["id"] or ag["name"]), ag["tier"])
+        ag["trend"] = tr
+        ag["delta"] = dlt
 
     vn_tz = datetime.timezone(datetime.timedelta(hours=7))
     updated_str = datetime.datetime.now(vn_tz).strftime("%H:%M %d/%m")
+
+    # Build real-time metaFeed (both buff/rising and nerf/falling shifts)
+    meta_feed = []
+    rising_comps = sorted([c for c in comps_out if c.get("delta", 0) > 0], key=lambda x: x["delta"], reverse=True)[:4]
+    falling_comps = sorted([c for c in comps_out if c.get("delta", 0) < 0], key=lambda x: x["delta"])[:4]
+    for c in rising_comps:
+        st = c["statsVN2"]
+        meta_feed.append({
+            "type": "buff",
+            "category": "Đội hình",
+            "title": f"{c['name']} tăng sức mạnh rõ rệt",
+            "detail": f"Hạng TB cải thiện {abs(c['delta']):.2f} bậc xuống {st['avg']:.2f} · Top 4 {st['top4']}% · Bậc {c['tier']}.",
+            "avg": st["avg"],
+            "delta": c["delta"],
+            "tier": c["tier"],
+            "compId": c["id"],
+            "time": updated_str,
+        })
+    for c in falling_comps:
+        st = c["statsVN2"]
+        meta_feed.append({
+            "type": "nerf",
+            "category": "Đội hình",
+            "title": f"{c['name']} giảm sức mạnh trong meta",
+            "detail": f"Hạng TB tụt {abs(c['delta']):.2f} bậc lên {st['avg']:.2f} · Top 4 {st['top4']}% · Bậc {c['tier']}.",
+            "avg": st["avg"],
+            "delta": c["delta"],
+            "tier": c["tier"],
+            "compId": c["id"],
+            "time": updated_str,
+        })
+    for ag in sorted([a for a in augs_out if a.get("delta", 0) > 0], key=lambda x: x["delta"], reverse=True)[:2]:
+        meta_feed.append({
+            "type": "buff",
+            "category": "Lõi & Bùa",
+            "title": f"Lõi {ag['name']} bứt phá tỉ lệ vào Top",
+            "detail": f"TB {ag['avg']:.2f} (cải thiện {abs(ag['delta']):.2f}) · Top 4 {ag['top4']}% qua {ag['games']} trận.",
+            "avg": ag["avg"],
+            "delta": ag["delta"],
+            "tier": ag["tier"],
+            "time": updated_str,
+        })
+    for ag in sorted([a for a in augs_out if a.get("delta", 0) < 0], key=lambda x: x["delta"])[:2]:
+        meta_feed.append({
+            "type": "nerf",
+            "category": "Lõi & Bùa",
+            "title": f"Lõi {ag['name']} giảm hiệu quả",
+            "detail": f"TB {ag['avg']:.2f} (giảm {abs(ag['delta']):.2f}) · Top 4 {ag['top4']}% qua {ag['games']} trận.",
+            "avg": ag["avg"],
+            "delta": ag["delta"],
+            "tier": ag["tier"],
+            "time": updated_str,
+        })
+    for it in sorted([i for i in items_out if i.get("delta", 0) > 0], key=lambda x: x["delta"], reverse=True)[:2]:
+        meta_feed.append({
+            "type": "buff",
+            "category": "Trang bị",
+            "title": f"{it['name']} đang được ưu tiên ghép nhiều",
+            "detail": f"TB {it['avg']:.2f} (tăng {abs(it['delta']):.2f}) · Top 4 {it['top4']}% · {it['games']} lượt ghép.",
+            "avg": it["avg"],
+            "delta": it["delta"],
+            "tier": it["tier"],
+            "time": updated_str,
+        })
+    for it in sorted([i for i in items_out if i.get("delta", 0) < 0], key=lambda x: x["delta"])[:2]:
+        meta_feed.append({
+            "type": "nerf",
+            "category": "Trang bị",
+            "title": f"{it['name']} hụt hơi trong bản {detected_patch}",
+            "detail": f"TB {it['avg']:.2f} (giảm {abs(it['delta']):.2f}) · Top 4 {it['top4']}% · {it['games']} lượt ghép.",
+            "avg": it["avg"],
+            "delta": it["delta"],
+            "tier": it["tier"],
+            "time": updated_str,
+        })
+
     payload = {
         "patch": detected_patch,
         "updatedAt": updated_str,
@@ -601,10 +735,11 @@ def main():
         "comps": comps_out[:45],
         "items": items_out[:60],
         "augments": augs_out[:60],
+        "metaFeed": meta_feed,
     }
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Saved {len(comps_out[:45])} clustered comps from {total_boards} boards to {OUTPUT_PATH}")
+    print(f"Saved {len(comps_out[:45])} clustered comps + {len(meta_feed)} real-time feed items from {total_boards} boards to {OUTPUT_PATH}")
 
 
 if __name__ == "__main__":
